@@ -1,0 +1,10 @@
+.singleSelectFilter {
+    .checkbox {
+        width: 240px;
+    }
+    :global(.select-control) {
+        width: 100%;
+        max-width: 200px;
+        
+    }
+}

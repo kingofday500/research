@@ -1,0 +1,88 @@
+@use "../shared/variables";
+
+#beginner {
+
+  img {
+    height: auto;
+    max-width: 100%;
+  }
+
+  svg {
+    max-width: 100%;
+  }
+
+  .center-image {
+    margin-bottom: 0.625rem;
+  }
+
+  p {
+    font-size: 0.8125rem;
+
+    @media only screen and (max-width: variables.$xl) {
+      text-align: justify;
+      line-height: 22px;
+    }
+  }
+
+  .description {
+    text-align: justify;
+  }
+
+  .title {
+    font-size: 0.875rem;
+    font-weight: bold;
+    margin-bottom: 0.3125rem;
+  }
+
+  .middle-text {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100%;
+
+    @media (max-width: variables.$xl) {
+      display: none;
+    }
+  }
+
+  .text-disabled {
+    color: var(--disabledText);
+  }
+  :global {
+    .select-control {
+    width: 100%;
+
+      &.disabled {
+        label {
+          color: var(--disabledText);
+        }
+
+        .input-wrapper {
+          background: var(--disabledBg);
+          border-color: var(--disabledBorder);
+          color: var(--disabledText);
+        }
+      }
+
+      label {
+        .dropdown-info {
+          display: flex;
+          align-items: center;
+          gap: 0.3125rem;
+        }
+      }
+    }
+  }
+
+  .view-funds-btn {
+    margin-top: 1.875rem;
+  }
+
+  @media (max-width: variables.$xl) {
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+  }
+
+}
+//@import "../shared/per-page";

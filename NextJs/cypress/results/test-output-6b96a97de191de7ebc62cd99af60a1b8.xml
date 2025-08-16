@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="10.683" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:45:48" tests="0" file="cypress\integration\Fund\MutualScreener\strategies.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="A types of strategies" timestamp="2025-03-15T13:45:48" tests="1" time="10.681" failures="0">
+    <testcase name="A types of strategies Data Screener filtering based on fund strategy" time="8.966" classname="Data Screener filtering based on fund strategy">
+    </testcase>
+  </testsuite>
+</testsuites>

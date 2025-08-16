@@ -1,0 +1,98 @@
+@use "../../shared/variables";
+
+#top-filter {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 1rem;
+    .title {
+        font-size: .8125rem !important;
+        font-weight: 400;
+    }
+
+    .btn {
+        white-space: nowrap;
+    }
+
+    .modal-controls {
+        display: none;
+        gap: 0.625rem;
+
+        button {
+            width: 2rem;
+            height: 2rem;
+
+            &.active {
+                background-color: var(--blue);
+                color: var(--bg);
+
+                svg {
+                    color: var(--bg);
+                }
+            }
+        }
+
+        #btn-toggle-filters {
+            position: relative;
+
+            .badge {
+                position: absolute;
+                bottom: 0px;
+                left: -10px;
+            }
+        }
+
+        &:before {
+            content: "";
+            width: 1px;
+            background-color: var(--border);
+            height: 26px;
+        }
+    }
+
+    #btn-filter-desktop {
+        color: var(--text);
+        position: relative;
+
+        .badge {
+            position: absolute;
+            left: -19px;
+            bottom: -2px;
+        }
+        // &:hover {
+        //     color: var(--blue);
+        // }
+    }
+
+    @media(min-width:variables.$xl) {
+        .tab-buttons {
+            height: auto;
+        }
+    }
+
+    @media(max-width:variables.$xl) {
+        width: 100%;
+        justify-content: space-between;
+
+        #btn-filter-desktop,
+        .desktop-separator {
+            display: none;
+        }
+
+        .title {
+            display: none;
+        }
+
+        .modal-controls {
+            display: flex;
+            align-items: center;
+
+            #btn-toggle-filters {
+                .badge {
+                    left: auto;
+                    right: -4px;
+                }
+            }
+        }
+    }
+}

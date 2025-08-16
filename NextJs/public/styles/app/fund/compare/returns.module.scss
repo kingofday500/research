@@ -1,0 +1,32 @@
+@use '../../shared/variables';
+
+.returns {
+  .date-range {
+    .input-group {
+      &:first-child {
+        display: none;
+      }
+    }
+  }
+
+  @media only screen and (max-width: variables.$xl) {
+    .returns {
+      .anpicker {
+        .input-wrapper {
+          max-width: 100%;
+
+          input {
+            text-align: right;
+          }
+        }
+      }
+    }
+    :global {
+      [class^='custom-legends'] {
+        justify-content: flex-end;
+      }
+    }
+  }
+}
+
+// @import "../../shared/operation";

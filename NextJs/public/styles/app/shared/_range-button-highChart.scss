@@ -1,0 +1,45 @@
+@use '../shared/variables';
+
+:global {
+  .highcharts-button {
+    direction: rtl;
+    &.highcharts-button-hover {
+      text {
+        color: var(--blue) !important;
+        fill: var(--blue) !important;
+      }
+      .highcharts-button-box {
+        fill: var(--bg) !important;
+        rx: 6;
+        ry: 6;
+      }
+    }
+    &.highcharts-button-pressed {
+      text {
+        color: var(--blue) !important;
+        fill: var(--blue) !important;
+      }
+      .highcharts-button-box {
+        fill: var(--bg) !important;
+        rx: 6;
+        ry: 6;
+      }
+    }
+    .highcharts-button-box {
+      width: 85px;
+      height: 32px;
+    }
+    text {
+      transform: translate(54px, 4px);
+    }
+    @media (max-width: variables.$lg) {
+      .highcharts-button-box {
+        width: 60px;
+        height: 32px;
+      }
+      text {
+        transform: translate(40px, 2px);
+      }
+    }
+  }
+}

@@ -1,0 +1,3498 @@
+{
+  "pageProps": {},
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "fundStrategyFundStrategyGroup": [
+      {
+        "strategyGroupModelId": 1,
+        "strategyModelId": 1
+      },
+      {
+        "strategyGroupModelId": 1,
+        "strategyModelId": 2
+      },
+      {
+        "parentStrategyModelId": 1,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 5
+      },
+      {
+        "parentStrategyModelId": 2,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 5
+      },
+      {
+        "parentStrategyModelId": 1,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 6
+      },
+      {
+        "parentStrategyModelId": 2,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 6
+      },
+      {
+        "parentStrategyModelId": 1,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 7
+      },
+      {
+        "parentStrategyModelId": 2,
+        "strategyGroupModelId": 2,
+        "strategyModelId": 7
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 3
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 3
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 4
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 4
+      },
+      {
+        "parentStrategyModelId": 7,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 4
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 8
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 8
+      },
+      {
+        "parentStrategyModelId": 7,
+        "strategyGroupModelId": 3,
+        "strategyModelId": 8
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 9
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 9
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 10
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 10
+      },
+      {
+        "parentStrategyModelId": 5,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 11
+      },
+      {
+        "parentStrategyModelId": 6,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 11
+      },
+      {
+        "parentStrategyModelId": 7,
+        "strategyGroupModelId": 4,
+        "strategyModelId": 10
+      }
+    ],
+    "fundStrategyGroups": [
+      {
+        "id": 1,
+        "title": "قصد دارید از میان صندوق‌های آگاه انتخاب کنید یا همه صندوق‌ها؟",
+        "viewType": 1,
+        "order": 1
+      },
+      {
+        "id": 2,
+        "title": "در مورد ریسک و بازدهی صندوق چه خواسته‌ای دارید؟ ",
+        "viewType": 1,
+        "order": 2
+      },
+      {
+        "id": 3,
+        "title": "آیا دریافت سود نقدی برای‌تان مهم است؟",
+        "viewType": 1,
+        "order": 3
+      },
+      {
+        "id": 4,
+        "title": "نحوه خرید و فروش آن چگونه باشد؟",
+        "viewType": 1,
+        "order": 4
+      }
+    ],
+    "fundStrategies": [
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "تامین سرمایه بانک ملت",
+                "Value": "تامین سرمایه بانک ملت"
+              },
+              {
+                "Key": "سبدگردان آرمان آتی",
+                "Value": "سبدگردان آرمان آتی"
+              },
+              {
+                "Key": "تامین سرمایه تمدن",
+                "Value": "تامین سرمایه تمدن"
+              },
+              {
+                "Key": "کارگزاری بانک کار آفرین",
+                "Value": "کارگزاری بانک کار آفرین"
+              },
+              {
+                "Key": "سبد گردان آسمان",
+                "Value": "سبد گردان آسمان"
+              },
+              {
+                "Key": "سبد گردان زاگرس",
+                "Value": "سبد گردان زاگرس"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری معیار",
+                "Value": "مشاور سرمایه گذاری معیار"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری پرتو آفتاب کیان",
+                "Value": "مشاور سرمایه گذاری پرتو آفتاب کیان"
+              },
+              {
+                "Key": "سبد گردان آرمان اقتصاد",
+                "Value": "سبد گردان آرمان اقتصاد"
+              },
+              {
+                "Key": "سبد گردان اقتصاد بیدار",
+                "Value": "سبد گردان اقتصاد بیدار"
+              },
+              {
+                "Key": "کارگزاری سهم اندیش",
+                "Value": "کارگزاری سهم اندیش"
+              },
+              {
+                "Key": "تامین سرمایه نوین",
+                "Value": "تامین سرمایه نوین"
+              },
+              {
+                "Key": "سبد گردان نوین نگر آسیا",
+                "Value": "سبد گردان نوین نگر آسیا"
+              },
+              {
+                "Key": "سبدگردان اعتبار",
+                "Value": "سبدگردان اعتبار"
+              },
+              {
+                "Key": "تامین سرمایه لوتوس پارسیان",
+                "Value": "تامین سرمایه لوتوس پارسیان"
+              },
+              {
+                "Key": "سبدگردان داریک پارس",
+                "Value": "سبدگردان داریک پارس"
+              },
+              {
+                "Key": "کارگزاری بانک ملی ایران",
+                "Value": "کارگزاری بانک ملی ایران"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری ترنج",
+                "Value": "مشاور سرمایه گذاری ترنج"
+              },
+              {
+                "Key": "سبدگردان کوروش",
+                "Value": "سبدگردان کوروش"
+              },
+              {
+                "Key": "سبدگردان سهم آشنا",
+                "Value": "سبدگردان سهم آشنا"
+              },
+              {
+                "Key": "تامین سرمایه امین",
+                "Value": "تامین سرمایه امین"
+              },
+              {
+                "Key": "سبدگردان تدبیر",
+                "Value": "سبدگردان تدبیر"
+              },
+              {
+                "Key": "سبدگردان آمیتیس",
+                "Value": "سبدگردان آمیتیس"
+              },
+              {
+                "Key": "تامین سرمایه سپهر",
+                "Value": "تامین سرمایه سپهر"
+              },
+              {
+                "Key": "سبدگردان هامرز",
+                "Value": "سبدگردان هامرز"
+              },
+              {
+                "Key": "سبد گردان کاریزما",
+                "Value": "سبد گردان کاریزما"
+              },
+              {
+                "Key": "تامین سرمایه امید",
+                "Value": "تامین سرمایه امید"
+              },
+              {
+                "Key": "سبدگردان تصمیم",
+                "Value": "سبدگردان تصمیم"
+              },
+              {
+                "Key": "سبدگردان آبان",
+                "Value": "سبدگردان آبان"
+              },
+              {
+                "Key": "سبدگردان مانی",
+                "Value": "سبدگردان مانی"
+              },
+              {
+                "Key": "کارگزاری بانک کشاورزی",
+                "Value": "کارگزاری بانک کشاورزی"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری هدف حافظ",
+                "Value": "مشاور سرمایه گذاری هدف حافظ"
+              },
+              {
+                "Key": "کارگزاری بانک رفاه کارگران",
+                "Value": "کارگزاری بانک رفاه کارگران"
+              },
+              {
+                "Key": "سبد گردان کارآمد",
+                "Value": "سبد گردان کارآمد"
+              },
+              {
+                "Key": "سبد گردان پاداش سرمایه",
+                "Value": "سبد گردان پاداش سرمایه"
+              },
+              {
+                "Key": "تأمین سرمایه کاردان",
+                "Value": "تأمین سرمایه کاردان"
+              },
+              {
+                "Key": "کارگزاری بانک آینده",
+                "Value": "کارگزاری بانک آینده"
+              },
+              {
+                "Key": "سبدگردان مفید",
+                "Value": "سبدگردان مفید"
+              },
+              {
+                "Key": "سبدگردان اندیشه صبا",
+                "Value": "سبدگردان اندیشه صبا"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری نیکی گستر",
+                "Value": "مشاور سرمایه گذاری نیکی گستر"
+              },
+              {
+                "Key": "سبد گردان ویستا",
+                "Value": "سبد گردان ویستا"
+              },
+              {
+                "Key": "سبدگردان داریوش",
+                "Value": "سبدگردان داریوش"
+              },
+              {
+                "Key": "سبد گردان ایساتیس پویا کیش",
+                "Value": "سبد گردان ایساتیس پویا کیش"
+              },
+              {
+                "Key": "سبدگردان الگوریتم",
+                "Value": "سبدگردان الگوریتم"
+              },
+              {
+                "Key": "تامین سرمایه بانک مسکن",
+                "Value": "تامین سرمایه بانک مسکن"
+              },
+              {
+                "Key": "سبدگردان آگاه",
+                "Value": "سبدگردان آگاه"
+              },
+              {
+                "Key": "سبد گردان نو ویرا",
+                "Value": "سبد گردان نو ویرا"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری امین نیکان آفاق",
+                "Value": "مشاور سرمایه گذاری امین نیکان آفاق"
+              },
+              {
+                "Key": "سبدگردان سینا",
+                "Value": "سبدگردان سینا"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری فراز ایده نوآفرین تک",
+                "Value": "مشاور سرمایه گذاری فراز ایده نوآفرین تک"
+              },
+              {
+                "Key": "سبدگردان آسال",
+                "Value": "سبدگردان آسال"
+              },
+              {
+                "Key": "سبدگردان خبره پارس",
+                "Value": "سبدگردان خبره پارس"
+              },
+              {
+                "Key": "کارگزاری بانک خاورمیانه",
+                "Value": "کارگزاری بانک خاورمیانه"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری ارزش پرداز آریان",
+                "Value": "مشاور سرمایه گذاری ارزش پرداز آریان"
+              },
+              {
+                "Key": "سبدگردان سورین",
+                "Value": "سبدگردان سورین"
+              },
+              {
+                "Key": "سبد گردان امید نهایت نگر",
+                "Value": "سبد گردان امید نهایت نگر"
+              },
+              {
+                "Key": "سبدگردان کیهان ارزش",
+                "Value": "سبدگردان کیهان ارزش"
+              },
+              {
+                "Key": "سبد گردان هدف",
+                "Value": "سبد گردان هدف"
+              },
+              {
+                "Key": "کارگزاری بانک صنعت و معدن",
+                "Value": "کارگزاری بانک صنعت و معدن"
+              },
+              {
+                "Key": "سبد گردان الماس",
+                "Value": "سبد گردان الماس"
+              },
+              {
+                "Key": "سبدگردان مروارید",
+                "Value": "سبدگردان مروارید"
+              },
+              {
+                "Key": "تامین سرمایه دماوند",
+                "Value": "تامین سرمایه دماوند"
+              },
+              {
+                "Key": "سبدگردان توسعه فیروزه",
+                "Value": "سبدگردان توسعه فیروزه"
+              },
+              {
+                "Key": "سبدگردان فارابی",
+                "Value": "سبدگردان فارابی"
+              },
+              {
+                "Key": "سبدگردان فراز",
+                "Value": "سبدگردان فراز"
+              },
+              {
+                "Key": "سبدگردان آرکا",
+                "Value": "سبدگردان آرکا"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری ابن سینا مدبر",
+                "Value": "مشاور سرمایه گذاری ابن سینا مدبر"
+              },
+              {
+                "Key": "سبدگردان داناک",
+                "Value": "سبدگردان داناک"
+              },
+              {
+                "Key": "سبدگردان آریا",
+                "Value": "سبدگردان آریا"
+              },
+              {
+                "Key": "سبدگردان سرمایه و دانش",
+                "Value": "سبدگردان سرمایه و دانش"
+              },
+              {
+                "Key": "سبدگردان بها بازار پارس",
+                "Value": "سبدگردان بها بازار پارس"
+              },
+              {
+                "Key": "سبد گردان کارا",
+                "Value": "سبد گردان کارا"
+              },
+              {
+                "Key": "تامین سرمایه خلیج فارس",
+                "Value": "تامین سرمایه خلیج فارس"
+              },
+              {
+                "Key": "سبدگردان بازده",
+                "Value": "سبدگردان بازده"
+              },
+              {
+                "Key": "سبد گردان برلیان",
+                "Value": "سبد گردان برلیان"
+              },
+              {
+                "Key": "سبدگردان هیوا",
+                "Value": "سبدگردان هیوا"
+              },
+              {
+                "Key": "سبدگردان نوید",
+                "Value": "سبدگردان نوید"
+              },
+              {
+                "Key": "سبدگردان ثروت پویا",
+                "Value": "سبدگردان ثروت پویا"
+              },
+              {
+                "Key": "سبد گردان پایش",
+                "Value": "سبد گردان پایش"
+              },
+              {
+                "Key": "سبدگردان توازن بازار",
+                "Value": "سبدگردان توازن بازار"
+              },
+              {
+                "Key": "سبد گردان اکسیژن",
+                "Value": "سبد گردان اکسیژن"
+              },
+              {
+                "Key": "سبد گردان سورنا",
+                "Value": "سبد گردان سورنا"
+              },
+              {
+                "Key": "سبدگردان هوشمند رابین",
+                "Value": "سبدگردان هوشمند رابین"
+              },
+              {
+                "Key": "سبدگردان رایا سهم",
+                "Value": "سبدگردان رایا سهم"
+              },
+              {
+                "Key": "سبدگردان آتیه توکا",
+                "Value": "سبدگردان آتیه توکا"
+              },
+              {
+                "Key": "تامین سرمایه کیمیا",
+                "Value": "تامین سرمایه کیمیا"
+              },
+              {
+                "Key": "شرکت سبدگردان سودآفرین",
+                "Value": "شرکت سبدگردان سودآفرین"
+              },
+              {
+                "Key": "سبدگردان مهرگان",
+                "Value": "سبدگردان مهرگان"
+              },
+              {
+                "Key": "سبد گردان هامون ایرانیان",
+                "Value": "سبد گردان هامون ایرانیان"
+              },
+              {
+                "Key": "سبدگردان توانا",
+                "Value": "سبدگردان توانا"
+              },
+              {
+                "Key": "سبدگردان سپینود",
+                "Value": "سبدگردان سپینود"
+              },
+              {
+                "Key": "سبدگردان دیبا",
+                "Value": "سبدگردان دیبا"
+              },
+              {
+                "Key": "سبدگردان پیشرفت و توسعه صبا",
+                "Value": "سبدگردان پیشرفت و توسعه صبا"
+              },
+              {
+                "Key": "سبدگردان البرز",
+                "Value": "سبدگردان البرز"
+              },
+              {
+                "Key": "مشاور سرمایه گذاری خط ارزش",
+                "Value": "مشاور سرمایه گذاری خط ارزش"
+              },
+              {
+                "Key": "سبدگردان گندم",
+                "Value": "سبدگردان گندم"
+              },
+              {
+                "Key": "سبدگردان میلاد شهر",
+                "Value": "سبدگردان میلاد شهر"
+              }
+            ],
+            "filterType": 3,
+            "title": "مدیر صندوق",
+            "columnId": 56,
+            "value": "[\"سبدگردان آگاه\",\"شرکت سبدگردان آگاه\"]"
+          }
+        ],
+        "id": 1,
+        "title": "فقط صندوق‌های آگاه",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [],
+        "id": 2,
+        "title": "همه صندوق‌ها",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "filterType": 4,
+            "title": "وضعیت تقسیم سود",
+            "columnId": 81,
+            "value": "[true]"
+          }
+        ],
+        "id": 3,
+        "title": "بله",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "filterType": 4,
+            "title": "وضعیت تقسیم سود",
+            "columnId": 81,
+            "value": "[false]"
+          }
+        ],
+        "id": 4,
+        "title": "خیر",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"4\"]"
+          }
+        ],
+        "id": 5,
+        "title": "کم‌ریسک باشد و بازدهی معقولی داشته باشد.",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"6\",\"7\"]"
+          }
+        ],
+        "id": 6,
+        "title": "آمادگی پذیرش نوسانات را دارم و می‌خواهم صندوق در بلند‌مدت رشد کند.",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"5\"]"
+          }
+        ],
+        "id": 7,
+        "title": "آمادگی پذیرش نوسانات را دارم و می‌خواهم در صندوق‌های کالایی (زعفران، طلا و …) سرمایه‌گذاری کنم.",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "filterType": 4,
+            "title": "وضعیت تقسیم سود",
+            "columnId": 81,
+            "value": "[true,false]"
+          }
+        ],
+        "id": 8,
+        "title": "تفاوتی ندارد",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "filterType": 4,
+            "title": "شیوه سرمایه گذاری",
+            "columnId": 7,
+            "value": "[false]"
+          }
+        ],
+        "id": 9,
+        "title": "از طریق شعب یا وبسایت صندوق (صدور و ابطال)",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "filterType": 4,
+            "title": "شیوه سرمایه گذاری",
+            "columnId": 7,
+            "value": "[true]"
+          }
+        ],
+        "id": 10,
+        "title": "از طریق کد بورسی و سامانه‌ معاملاتی کارگزاری‌ها (قابل معامله یا etf)",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "",
+        "preDefinedValues": [],
+        "id": 11,
+        "title": "تفاوتی ندارد.",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/coins.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"4\"]"
+          },
+          {
+            "data": {},
+            "filterType": 5,
+            "title": "آغاز فعالیت",
+            "columnId": 83,
+            "value": "[null, \"2024-01-11\"]"
+          },
+          {
+            "data": {},
+            "filterType": 2,
+            "title": "بازدهی سالانه",
+            "columnId": 18,
+            "value": "[20.5,null]"
+          }
+        ],
+        "id": 14,
+        "title": "سود بالاتر از بانک",
+        "description": "این صندوق ها تقریبا بدون ریسک هستند و سود سالانه آنها از نرخ سود سالانه بانک بیشتر است.",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/stockExposure.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-99BBD7F",
+                "Value": "اهرمی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              },
+              {
+                "Key": "TG-VCP15SO",
+                "Value": "کالایی"
+              }
+            ],
+            "filterType": 4,
+            "title": "رویکرد صندوق",
+            "columnId": 60,
+            "value": "[\"TG-4A0401F\"]"
+          }
+        ],
+        "id": 16,
+        "title": "شاخصی",
+        "description": "بخش عمده دارایی این صندوق ها از سهام های شاخص ساز تشکیل شده است و هر صندوق از شاخص خاصی پیروی می کند.",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/currencyExposure.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"5\"]"
+          }
+        ],
+        "id": 15,
+        "title": "دلاری",
+        "description": "عمده دارایی این صندوق ها در «اوراق بهادار مبتنی بر کالا» است که هر صندوق در اوراق کالایی خاص (طلا یا کشاورزی مانند زعفران و ...) سرمایه گذاری می کند و به علت ماهیت ترکیب دارایی آنها، تحت تاثیر مستقیم نوسانات ارزی هستند.",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/industry.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"6\"]"
+          },
+          {
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-99BBD7F",
+                "Value": "اهرمی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              },
+              {
+                "Key": "TG-VCP15SO",
+                "Value": "کالایی"
+              }
+            ],
+            "filterType": 4,
+            "title": "رویکرد صندوق",
+            "columnId": 60,
+            "value": "[\"TG-CC8215A\"]"
+          }
+        ],
+        "id": 35,
+        "title": "صنعت محور",
+        "description": "",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/monthlyCosts.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "4",
+                "Value": "درآمد ثابت"
+              },
+              {
+                "Key": "6",
+                "Value": "سهامی"
+              },
+              {
+                "Key": "5",
+                "Value": "کالایی"
+              },
+              {
+                "Key": "7",
+                "Value": "مختلط"
+              },
+              {
+                "Key": "17",
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "filterType": 4,
+            "title": "نوع صندوق",
+            "columnId": 4,
+            "value": "[\"4\"]"
+          },
+          {
+            "data": [
+              {
+                "Key": 1,
+                "Value": "1 ماهه"
+              },
+              {
+                "Key": 3,
+                "Value": "3 ماهه"
+              },
+              {
+                "Key": 6,
+                "Value": "6 ماهه"
+              },
+              {
+                "Key": 12,
+                "Value": "12 ماهه"
+              }
+            ],
+            "filterType": 3,
+            "title": "دوره تقسیم سود",
+            "columnId": 80,
+            "value": "[1]"
+          },
+          {
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "filterType": 7,
+            "title": "استمرار پرداخت سود",
+            "columnId": 55,
+            "value": "true"
+          },
+          {
+            "data": {},
+            "filterType": 5,
+            "title": "آغاز فعالیت",
+            "columnId": 83,
+            "value": "[\"\", \"2024-01-11\"]"
+          },
+          {
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-99BBD7F",
+                "Value": "اهرمی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              },
+              {
+                "Key": "TG-VCP15SO",
+                "Value": "کالایی"
+              }
+            ],
+            "filterType": 4,
+            "title": "رویکرد صندوق",
+            "columnId": 60,
+            "value": "[\"\"]"
+          }
+        ],
+        "id": 13,
+        "title": "واریز سود ماهانه",
+        "description": "این صندوق ها تقریبا بدون ریسک هستند و به صورت ماهانه مبلغی را به عنوان سود برای شما واریز می کنند که طبیعتا مبلغ سود پرداختی، وابسته به حجم سرمایه گذاری شما متغیر است.",
+        "sortType": 0
+      },
+      {
+        "imageUrl": "/public/strategies/charity.png",
+        "preDefinedValues": [
+          {
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-99BBD7F",
+                "Value": "اهرمی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              },
+              {
+                "Key": "TG-VCP15SO",
+                "Value": "کالایی"
+              }
+            ],
+            "filterType": 4,
+            "title": "رویکرد صندوق",
+            "columnId": 60,
+            "value": "[\"TG-2A9ADE2\"]"
+          }
+        ],
+        "id": 17,
+        "title": "نیکوکاری",
+        "description": "در راستای مسئولیت اجتماعی، سرمایه گذاران این صندوق ها با هدف امور نیکوکارانه در سه روش مشارکت می کنند:\r\n1-اصل مبلغ و تمام منافع حاصل از سرمایه گذاری\r\n2-تمام منافع حاصل از سرمایه گذاری\r\n3-بخشی از منافع حاصل از سرمایه گذاری",
+        "sortType": 0
+      }
+    ],
+    "columns": [
+      {
+        "id": 107,
+        "name": "AssetDate",
+        "title": "به روزرسانی",
+        "filterTitle": "",
+        "filterOrder": 0,
+        "filterType": 10,
+        "data": {},
+        "dataType": 11,
+        "dataTypeParams": [],
+        "minWidth": 133,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 132,
+        "name": "TradingStartTime",
+        "title": "شروع معاملات",
+        "filterTitle": " ",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": true,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 150,
+        "name": "IsComingSoon",
+        "title": "ب زودی",
+        "filterTitle": " ",
+        "filterOrder": 0,
+        "filterType": 4,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 161,
+        "name": "PageUrl",
+        "title": " ",
+        "filterTitle": " ",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 166,
+        "name": "NickName",
+        "title": "نیک نیم",
+        "filterTitle": "نیک نیم",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 170,
+        "name": "IsLeverage",
+        "title": "IsLeverage",
+        "filterTitle": "IsLeverage",
+        "filterOrder": 0,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": false,
+            "Value": "000"
+          },
+          {
+            "Key": true,
+            "Value": "0000"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 175,
+        "subTitle": "",
+        "name": "BusinessKey",
+        "title": "BusinessKey",
+        "filterTitle": "BusinessKey",
+        "filterOrder": 0,
+        "suffix": "",
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 190,
+        "subTitle": "",
+        "unit": "",
+        "name": "MutualMaximumProfitPercentForEtf",
+        "title": "حداکثر سود متعلق به واحد عادی",
+        "filterTitle": "حداکثر سود متعلق به واحد عادی",
+        "filterOrder": 0,
+        "suffix": "",
+        "filterType": 1,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 220,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "درصورتی که عملکرد صندوق بیش تر از این نرخ باشد ، مابه التفاوت آن کاملا متعلق به سرمایه گذاران ممتاز خواهد بود .",
+        "isFixed": false
+      },
+      {
+        "id": 191,
+        "subTitle": "",
+        "name": "LeverageRatio",
+        "title": "نسبت اهرم",
+        "filterTitle": "نسبت اهرم",
+        "filterOrder": 0,
+        "filterType": 1,
+        "data": {},
+        "dataType": 4,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ارزش واحدهای عادی به ممتاز",
+        "isFixed": false
+      },
+      {
+        "id": 195,
+        "name": "NullValue",
+        "title": "نال",
+        "filterTitle": "نال2",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 202,
+        "name": "InstrumentIsin",
+        "title": "",
+        "filterTitle": "",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 1,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 204,
+        "name": "BuyUrl",
+        "title": "",
+        "filterTitle": "",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 30,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 209,
+        "name": "Color",
+        "title": "رنگ",
+        "filterTitle": "رنگ",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 1,
+        "name": "Name",
+        "title": "نام صندوق",
+        "filterTitle": "نام صندوق",
+        "filterOrder": 99,
+        "filterType": 0,
+        "data": {},
+        "dataType": 17,
+        "dataTypeParams": [
+          3,
+          56,
+          161,
+          166,
+          115,
+          195,
+          195
+        ],
+        "minWidth": 330,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 2,
+        "name": "NationalCode",
+        "title": "شناسه ملی صندوق",
+        "filterTitle": "شناسه ملی صندوق",
+        "filterOrder": 99,
+        "filterType": 3,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 3,
+        "name": "Icon",
+        "title": "Icon",
+        "filterTitle": "Icon",
+        "filterOrder": 99,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 57,
+        "name": "BelongToAgah",
+        "title": "مدیر صندوق",
+        "filterTitle": "مدیر صندوق",
+        "filterOrder": 99,
+        "filterType": 7,
+        "data": [
+          {
+            "Key": true,
+            "Value": "سبدگردان آگاه"
+          },
+          {
+            "Key": false,
+            "Value": "خیر (صدور و ابطالی) "
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 58,
+        "name": "HasManager",
+        "title": "بازارگردان",
+        "filterTitle": "بازارگردان",
+        "filterOrder": 99,
+        "filterType": 7,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 65,
+        "name": "WebSite",
+        "title": "وبسایت",
+        "filterTitle": "وبسایت",
+        "filterOrder": 99,
+        "filterType": 10,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 77,
+        "name": "FundType",
+        "title": "نوع صندوق",
+        "filterTitle": "نوع صندوق",
+        "filterOrder": 99,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [
+          183,
+          7
+        ],
+        "minWidth": 177,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 96,
+        "name": "IndustryStructure5MostPercent",
+        "title": "مجموع درصد 5 صنعت",
+        "filterTitle": "مجموع درصد 5 صنعت",
+        "filterOrder": 99,
+        "categoryId": 6,
+        "filterType": 0,
+        "data": {
+          "color": "#9575CD"
+        },
+        "dataType": 28,
+        "dataTypeParams": [
+          94
+        ],
+        "minWidth": 200,
+        "maxWidth": 205,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 115,
+        "name": "Symbol",
+        "title": "نام صندوق",
+        "filterTitle": "نام صندوق",
+        "filterOrder": 99,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 122,
+        "name": "LastUpdateDateTime",
+        "title": "به روزرسانی",
+        "filterTitle": "به روزرسانی",
+        "filterOrder": 99,
+        "filterType": 5,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 133,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 4,
+        "mainPageOrder": 10,
+        "name": "FundTypeCode",
+        "title": "نوع صندوق",
+        "filterTitle": "نوع صندوق",
+        "filterOrder": 101,
+        "categoryId": 1,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": "4",
+            "Value": "درآمد ثابت"
+          },
+          {
+            "Key": "6",
+            "Value": "سهامی"
+          },
+          {
+            "Key": "5",
+            "Value": "کالایی"
+          },
+          {
+            "Key": "7",
+            "Value": "مختلط"
+          },
+          {
+            "Key": "17",
+            "Value": "صندوق در صندوق"
+          }
+        ],
+        "dataType": 22,
+        "dataTypeParams": [
+          183,
+          7,
+          209
+        ],
+        "minWidth": 160,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 60,
+        "mainPageOrder": 20,
+        "name": "TagCode",
+        "title": "رویکرد صندوق",
+        "filterTitle": "رویکرد صندوق",
+        "filterOrder": 102,
+        "categoryId": 1,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": "",
+            "Value": "سرمایه گذاری عادی"
+          },
+          {
+            "Key": "TG-99BBD7F",
+            "Value": "اهرمی"
+          },
+          {
+            "Key": "TG-4A0401F",
+            "Value": "شاخصی"
+          },
+          {
+            "Key": "TG-2A9ADE2",
+            "Value": "نیکوکاری"
+          },
+          {
+            "Key": "TG-CC8215A",
+            "Value": "بخشی"
+          },
+          {
+            "Key": "TG-VCP15SO",
+            "Value": "کالایی"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 183,
+        "mainPageOrder": 20,
+        "name": "TagName",
+        "title": "رویکرد صندوق",
+        "filterTitle": "رویکرد صندوق",
+        "filterOrder": 102,
+        "filterType": 0,
+        "data": [],
+        "dataType": 1,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 7,
+        "mainPageOrder": 30,
+        "name": "IsEtf",
+        "title": "شیوه سرمایه گذاری",
+        "filterTitle": "شیوه سرمایه گذاری",
+        "filterOrder": 103,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": false,
+            "Value": "صدور و ابطال"
+          },
+          {
+            "Key": true,
+            "Value": "ETF"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [
+          [
+            22,
+            [
+              true
+            ]
+          ],
+          [
+            71,
+            [
+              true
+            ]
+          ],
+          [
+            117,
+            [
+              false
+            ]
+          ],
+          [
+            118,
+            [
+              false
+            ]
+          ],
+          [
+            119,
+            [
+              false
+            ]
+          ],
+          [
+            120,
+            [
+              false
+            ]
+          ],
+          [
+            141,
+            [
+              false
+            ]
+          ]
+        ],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 192,
+        "name": "SectorCode",
+        "title": "صنعت مبنا",
+        "filterTitle": "صنعت مبنا (ویژه صندوق‌های بخشی)",
+        "filterOrder": 103,
+        "categoryId": 1,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": 44,
+            "Value": "محصولات شیمیایی"
+          },
+          {
+            "Key": 27,
+            "Value": "فلزات اساسی"
+          },
+          {
+            "Key": 53,
+            "Value": "سیمان، اهک و گچ"
+          },
+          {
+            "Key": 34,
+            "Value": "خودرو و ساخت قطعات"
+          },
+          {
+            "Key": 43,
+            "Value": "مواد و محصولات دارویی"
+          },
+          {
+            "Key": 66,
+            "Value": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی"
+          },
+          {
+            "Key": 13,
+            "Value": "استخراج کانه های فلزی"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 193,
+        "name": "BaseCommodityCode",
+        "title": "دارایی پایه",
+        "filterTitle": "دارایی پایه (ویژه صندوق‌های کالایی)",
+        "filterOrder": 103,
+        "categoryId": 1,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": "26",
+            "Value": "طلا"
+          },
+          {
+            "Key": "28",
+            "Value": "چند کالایی به جز طلا"
+          },
+          {
+            "Key": "27",
+            "Value": "کشاورزی"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 194,
+        "name": "IndexIsin",
+        "title": "شاخص مبنا",
+        "filterTitle": "شاخص مبنا (ویژه صندوق‌های شاخصی)",
+        "filterOrder": 103,
+        "categoryId": 1,
+        "filterType": 17,
+        "data": [
+          {
+            "Key": "IRX6XTPI0006",
+            "Value": "شاخص کل"
+          },
+          {
+            "Key": "IRX6XS300006",
+            "Value": "شاخص 30 شرکت بزرگ"
+          },
+          {
+            "Key": "IRX6XTPI0026",
+            "Value": "شاخص کل (هم وزن)"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 83,
+        "name": "ActivityStartDate",
+        "title": "آغاز فعالیت",
+        "filterTitle": "آغاز فعالیت",
+        "filterOrder": 104,
+        "categoryId": 1,
+        "filterType": 5,
+        "data": {},
+        "dataType": 21,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 19,
+        "name": "EarlyExitPenalty",
+        "title": "جریمه خروج سرمایه گذاری کوتاه مدت",
+        "filterTitle": "جریمه خروج سرمایه گذاری کوتاه مدت",
+        "filterOrder": 106,
+        "filterType": 7,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": true,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 22,
+        "subTitle": "ویژه صندوق های صدور و ابطال",
+        "unit": "(ویژه صندوق صدور و ابطال)",
+        "name": "CorporationPercent",
+        "title": "تملک سرمایه گذار حقوقی",
+        "filterTitle": "درصد تملک سرمایه گذار حقوقی",
+        "filterOrder": 107,
+        "categoryId": 1,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 160,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 9,
+        "mainPageOrder": 2,
+        "unit": "",
+        "name": "Day",
+        "title": "بازده روز گذشته",
+        "filterTitle": "بازده روز گذشته ",
+        "filterOrder": 201,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 120,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 203,
+        "name": "Week",
+        "title": "بازده 1 هفته",
+        "filterTitle": "بازده 1 هفته",
+        "filterOrder": 202,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 8,
+        "mainPageOrder": 2,
+        "unit": "",
+        "name": "Month",
+        "title": "بازده ماهانه",
+        "filterTitle": "بازده ماهانه ",
+        "filterOrder": 203,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 14,
+        "mainPageOrder": 2,
+        "unit": "",
+        "name": "ThreeMonth",
+        "title": "بازده 3 ماهه",
+        "filterTitle": "بازده 3 ماهه ",
+        "filterOrder": 204,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 12,
+        "mainPageOrder": 2,
+        "unit": "",
+        "name": "SixMonth",
+        "title": "بازده 6 ماه",
+        "filterTitle": "بازده 6 ماه ",
+        "filterOrder": 205,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 18,
+        "name": "Year",
+        "title": "بازدهی سالانه",
+        "filterTitle": "بازدهی سالانه ",
+        "filterOrder": 206,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 13,
+        "name": "FiveYear",
+        "title": "\tبازده 5 ساله",
+        "filterTitle": " بازده 5 ساله ",
+        "filterOrder": 208,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 17,
+        "name": "TenYear",
+        "title": "بازده 10 ساله",
+        "filterTitle": " بازده 10 ساله ",
+        "filterOrder": 209,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 10,
+        "name": "AllTime",
+        "title": "بازده از ابتدای فعالیت",
+        "filterTitle": "بازده از ابتدای فعالیت ",
+        "filterOrder": 210,
+        "categoryId": 2,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 140,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 109,
+        "mainPageOrder": 2,
+        "unit": "(ریال)",
+        "name": "PurchaseNavPerShare",
+        "title": "قیمت صدور",
+        "filterTitle": "قیمت صدور",
+        "filterOrder": 300,
+        "categoryId": 3,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 103,
+        "unit": "(میلیون ریال)",
+        "name": "NavDevidedByMillion",
+        "title": "خالص ارزش دارایی",
+        "filterTitle": "خالص ارزش دارایی",
+        "filterOrder": 301,
+        "categoryId": 3,
+        "suffix": "میلیون ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 111,
+        "mainPageOrder": 4,
+        "unit": "(ریال)",
+        "name": "SellNavPerShare",
+        "title": "قیمت ابطال",
+        "filterTitle": "قیمت ابطال",
+        "filterOrder": 301,
+        "categoryId": 3,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": true,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 85,
+        "unit": "(واحد)",
+        "name": "TotalNumberOfInvestmentUnits",
+        "title": "سقف واحدهای صندوق",
+        "filterTitle": "سقف واحدهای صندوق ",
+        "filterOrder": 302,
+        "categoryId": 3,
+        "suffix": "واحد",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 190,
+        "disabled": true,
+        "disabledFilters": [],
+        "tooltip": "حداکثر تعداد واحدهای قابل سرمایه گذاری درصندوق",
+        "isFixed": false
+      },
+      {
+        "id": 101,
+        "name": "CompletedCapacityPercent",
+        "title": "ظرفیت تکمیل شده",
+        "filterTitle": "ظرفیت تکمیل شده",
+        "filterOrder": 303,
+        "categoryId": 3,
+        "suffix": "%",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 150,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "نسبت کلیه واحد های سرمایه گذاری شده به سقف واحدهای صندوق",
+        "isFixed": false
+      },
+      {
+        "id": 98,
+        "unit": "(میلیون ریال)",
+        "name": "RemainingInvestmentCapacity",
+        "title": "ظرفیت باقی مانده",
+        "filterTitle": "ظرفیت باقی مانده برای سرمایه گذاری ",
+        "filterOrder": 304,
+        "categoryId": 3,
+        "suffix": "(میلیون ریال)",
+        "filterType": 2,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 99,
+        "name": "SellStatisticalNavDifferencePercent",
+        "title": "تفاوت NAV آماری با ابطال",
+        "filterTitle": "تفاوت NAV آماری با ابطال",
+        "filterOrder": 306,
+        "categoryId": 3,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 14,
+        "dataTypeParams": [],
+        "minWidth": 200,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "هر میزان این عدد بزرگتر باشد، به معنای آن است که مدیر صندوق قیمت اوراق موجود در پورتفو صندوق را بیشتر از قیمت تابلو آن ها برای محاسبه بازدهی صندوق درنظر گرفته است",
+        "isFixed": false
+      },
+      {
+        "id": 56,
+        "name": "Manager",
+        "title": "مدیر صندوق",
+        "filterTitle": "مدیر صندوق",
+        "filterOrder": 410,
+        "categoryId": 4,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": "تامین سرمایه بانک ملت",
+            "Value": "تامین سرمایه بانک ملت"
+          },
+          {
+            "Key": "سبدگردان آرمان آتی",
+            "Value": "سبدگردان آرمان آتی"
+          },
+          {
+            "Key": "تامین سرمایه تمدن",
+            "Value": "تامین سرمایه تمدن"
+          },
+          {
+            "Key": "کارگزاری بانک کار آفرین",
+            "Value": "کارگزاری بانک کار آفرین"
+          },
+          {
+            "Key": "سبد گردان آسمان",
+            "Value": "سبد گردان آسمان"
+          },
+          {
+            "Key": "سبد گردان زاگرس",
+            "Value": "سبد گردان زاگرس"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری معیار",
+            "Value": "مشاور سرمایه گذاری معیار"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری پرتو آفتاب کیان",
+            "Value": "مشاور سرمایه گذاری پرتو آفتاب کیان"
+          },
+          {
+            "Key": "سبد گردان آرمان اقتصاد",
+            "Value": "سبد گردان آرمان اقتصاد"
+          },
+          {
+            "Key": "سبد گردان اقتصاد بیدار",
+            "Value": "سبد گردان اقتصاد بیدار"
+          },
+          {
+            "Key": "کارگزاری سهم اندیش",
+            "Value": "کارگزاری سهم اندیش"
+          },
+          {
+            "Key": "تامین سرمایه نوین",
+            "Value": "تامین سرمایه نوین"
+          },
+          {
+            "Key": "سبد گردان نوین نگر آسیا",
+            "Value": "سبد گردان نوین نگر آسیا"
+          },
+          {
+            "Key": "سبدگردان اعتبار",
+            "Value": "سبدگردان اعتبار"
+          },
+          {
+            "Key": "تامین سرمایه لوتوس پارسیان",
+            "Value": "تامین سرمایه لوتوس پارسیان"
+          },
+          {
+            "Key": "سبدگردان داریک پارس",
+            "Value": "سبدگردان داریک پارس"
+          },
+          {
+            "Key": "کارگزاری بانک ملی ایران",
+            "Value": "کارگزاری بانک ملی ایران"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری ترنج",
+            "Value": "مشاور سرمایه گذاری ترنج"
+          },
+          {
+            "Key": "سبدگردان کوروش",
+            "Value": "سبدگردان کوروش"
+          },
+          {
+            "Key": "سبدگردان سهم آشنا",
+            "Value": "سبدگردان سهم آشنا"
+          },
+          {
+            "Key": "تامین سرمایه امین",
+            "Value": "تامین سرمایه امین"
+          },
+          {
+            "Key": "سبدگردان تدبیر",
+            "Value": "سبدگردان تدبیر"
+          },
+          {
+            "Key": "سبدگردان آمیتیس",
+            "Value": "سبدگردان آمیتیس"
+          },
+          {
+            "Key": "تامین سرمایه سپهر",
+            "Value": "تامین سرمایه سپهر"
+          },
+          {
+            "Key": "سبدگردان هامرز",
+            "Value": "سبدگردان هامرز"
+          },
+          {
+            "Key": "سبد گردان کاریزما",
+            "Value": "سبد گردان کاریزما"
+          },
+          {
+            "Key": "تامین سرمایه امید",
+            "Value": "تامین سرمایه امید"
+          },
+          {
+            "Key": "سبدگردان تصمیم",
+            "Value": "سبدگردان تصمیم"
+          },
+          {
+            "Key": "سبدگردان آبان",
+            "Value": "سبدگردان آبان"
+          },
+          {
+            "Key": "سبدگردان مانی",
+            "Value": "سبدگردان مانی"
+          },
+          {
+            "Key": "کارگزاری بانک کشاورزی",
+            "Value": "کارگزاری بانک کشاورزی"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری هدف حافظ",
+            "Value": "مشاور سرمایه گذاری هدف حافظ"
+          },
+          {
+            "Key": "کارگزاری بانک رفاه کارگران",
+            "Value": "کارگزاری بانک رفاه کارگران"
+          },
+          {
+            "Key": "سبد گردان کارآمد",
+            "Value": "سبد گردان کارآمد"
+          },
+          {
+            "Key": "سبد گردان پاداش سرمایه",
+            "Value": "سبد گردان پاداش سرمایه"
+          },
+          {
+            "Key": "تأمین سرمایه کاردان",
+            "Value": "تأمین سرمایه کاردان"
+          },
+          {
+            "Key": "کارگزاری بانک آینده",
+            "Value": "کارگزاری بانک آینده"
+          },
+          {
+            "Key": "سبدگردان مفید",
+            "Value": "سبدگردان مفید"
+          },
+          {
+            "Key": "سبدگردان اندیشه صبا",
+            "Value": "سبدگردان اندیشه صبا"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری نیکی گستر",
+            "Value": "مشاور سرمایه گذاری نیکی گستر"
+          },
+          {
+            "Key": "سبد گردان ویستا",
+            "Value": "سبد گردان ویستا"
+          },
+          {
+            "Key": "سبدگردان داریوش",
+            "Value": "سبدگردان داریوش"
+          },
+          {
+            "Key": "سبد گردان ایساتیس پویا کیش",
+            "Value": "سبد گردان ایساتیس پویا کیش"
+          },
+          {
+            "Key": "سبدگردان الگوریتم",
+            "Value": "سبدگردان الگوریتم"
+          },
+          {
+            "Key": "تامین سرمایه بانک مسکن",
+            "Value": "تامین سرمایه بانک مسکن"
+          },
+          {
+            "Key": "سبدگردان آگاه",
+            "Value": "سبدگردان آگاه"
+          },
+          {
+            "Key": "سبد گردان نو ویرا",
+            "Value": "سبد گردان نو ویرا"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری امین نیکان آفاق",
+            "Value": "مشاور سرمایه گذاری امین نیکان آفاق"
+          },
+          {
+            "Key": "سبدگردان سینا",
+            "Value": "سبدگردان سینا"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری فراز ایده نوآفرین تک",
+            "Value": "مشاور سرمایه گذاری فراز ایده نوآفرین تک"
+          },
+          {
+            "Key": "سبدگردان آسال",
+            "Value": "سبدگردان آسال"
+          },
+          {
+            "Key": "سبدگردان خبره پارس",
+            "Value": "سبدگردان خبره پارس"
+          },
+          {
+            "Key": "کارگزاری بانک خاورمیانه",
+            "Value": "کارگزاری بانک خاورمیانه"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری ارزش پرداز آریان",
+            "Value": "مشاور سرمایه گذاری ارزش پرداز آریان"
+          },
+          {
+            "Key": "سبدگردان سورین",
+            "Value": "سبدگردان سورین"
+          },
+          {
+            "Key": "سبد گردان امید نهایت نگر",
+            "Value": "سبد گردان امید نهایت نگر"
+          },
+          {
+            "Key": "سبدگردان کیهان ارزش",
+            "Value": "سبدگردان کیهان ارزش"
+          },
+          {
+            "Key": "سبد گردان هدف",
+            "Value": "سبد گردان هدف"
+          },
+          {
+            "Key": "کارگزاری بانک صنعت و معدن",
+            "Value": "کارگزاری بانک صنعت و معدن"
+          },
+          {
+            "Key": "سبد گردان الماس",
+            "Value": "سبد گردان الماس"
+          },
+          {
+            "Key": "سبدگردان مروارید",
+            "Value": "سبدگردان مروارید"
+          },
+          {
+            "Key": "تامین سرمایه دماوند",
+            "Value": "تامین سرمایه دماوند"
+          },
+          {
+            "Key": "سبدگردان توسعه فیروزه",
+            "Value": "سبدگردان توسعه فیروزه"
+          },
+          {
+            "Key": "سبدگردان فارابی",
+            "Value": "سبدگردان فارابی"
+          },
+          {
+            "Key": "سبدگردان فراز",
+            "Value": "سبدگردان فراز"
+          },
+          {
+            "Key": "سبدگردان آرکا",
+            "Value": "سبدگردان آرکا"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری ابن سینا مدبر",
+            "Value": "مشاور سرمایه گذاری ابن سینا مدبر"
+          },
+          {
+            "Key": "سبدگردان داناک",
+            "Value": "سبدگردان داناک"
+          },
+          {
+            "Key": "سبدگردان آریا",
+            "Value": "سبدگردان آریا"
+          },
+          {
+            "Key": "سبدگردان سرمایه و دانش",
+            "Value": "سبدگردان سرمایه و دانش"
+          },
+          {
+            "Key": "سبدگردان بها بازار پارس",
+            "Value": "سبدگردان بها بازار پارس"
+          },
+          {
+            "Key": "سبد گردان کارا",
+            "Value": "سبد گردان کارا"
+          },
+          {
+            "Key": "تامین سرمایه خلیج فارس",
+            "Value": "تامین سرمایه خلیج فارس"
+          },
+          {
+            "Key": "سبدگردان بازده",
+            "Value": "سبدگردان بازده"
+          },
+          {
+            "Key": "سبد گردان برلیان",
+            "Value": "سبد گردان برلیان"
+          },
+          {
+            "Key": "سبدگردان هیوا",
+            "Value": "سبدگردان هیوا"
+          },
+          {
+            "Key": "سبدگردان نوید",
+            "Value": "سبدگردان نوید"
+          },
+          {
+            "Key": "سبدگردان ثروت پویا",
+            "Value": "سبدگردان ثروت پویا"
+          },
+          {
+            "Key": "سبد گردان پایش",
+            "Value": "سبد گردان پایش"
+          },
+          {
+            "Key": "سبدگردان توازن بازار",
+            "Value": "سبدگردان توازن بازار"
+          },
+          {
+            "Key": "سبد گردان اکسیژن",
+            "Value": "سبد گردان اکسیژن"
+          },
+          {
+            "Key": "سبد گردان سورنا",
+            "Value": "سبد گردان سورنا"
+          },
+          {
+            "Key": "سبدگردان هوشمند رابین",
+            "Value": "سبدگردان هوشمند رابین"
+          },
+          {
+            "Key": "سبدگردان رایا سهم",
+            "Value": "سبدگردان رایا سهم"
+          },
+          {
+            "Key": "سبدگردان آتیه توکا",
+            "Value": "سبدگردان آتیه توکا"
+          },
+          {
+            "Key": "تامین سرمایه کیمیا",
+            "Value": "تامین سرمایه کیمیا"
+          },
+          {
+            "Key": "شرکت سبدگردان سودآفرین",
+            "Value": "شرکت سبدگردان سودآفرین"
+          },
+          {
+            "Key": "سبدگردان مهرگان",
+            "Value": "سبدگردان مهرگان"
+          },
+          {
+            "Key": "سبد گردان هامون ایرانیان",
+            "Value": "سبد گردان هامون ایرانیان"
+          },
+          {
+            "Key": "سبدگردان توانا",
+            "Value": "سبدگردان توانا"
+          },
+          {
+            "Key": "سبدگردان سپینود",
+            "Value": "سبدگردان سپینود"
+          },
+          {
+            "Key": "سبدگردان دیبا",
+            "Value": "سبدگردان دیبا"
+          },
+          {
+            "Key": "سبدگردان پیشرفت و توسعه صبا",
+            "Value": "سبدگردان پیشرفت و توسعه صبا"
+          },
+          {
+            "Key": "سبدگردان البرز",
+            "Value": "سبدگردان البرز"
+          },
+          {
+            "Key": "مشاور سرمایه گذاری خط ارزش",
+            "Value": "مشاور سرمایه گذاری خط ارزش"
+          },
+          {
+            "Key": "سبدگردان گندم",
+            "Value": "سبدگردان گندم"
+          },
+          {
+            "Key": "سبدگردان میلاد شهر",
+            "Value": "سبدگردان میلاد شهر"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 71,
+        "subTitle": "",
+        "name": "FundGuarantor",
+        "title": "ضامن نقدشوندگی",
+        "filterTitle": "ضامن نقدشوندگی",
+        "filterOrder": 420,
+        "categoryId": 4,
+        "filterType": 0,
+        "data": [],
+        "dataType": 1,
+        "dataTypeParams": [],
+        "minWidth": 220,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 177,
+        "subTitle": "ویژه صندوق های صدور و ابطال",
+        "name": "HasFundGuarantor",
+        "title": "ضامن نقدشوندگی",
+        "filterTitle": "ضامن نقدشوندگی",
+        "filterOrder": 420,
+        "categoryId": 4,
+        "filterType": 11,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 72,
+        "subTitle": "ویژه صندوق های ETF",
+        "name": "Marketing",
+        "title": "بازارگردان",
+        "filterTitle": "بازارگردان",
+        "filterOrder": 430,
+        "filterType": 0,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 1,
+        "dataTypeParams": [],
+        "minWidth": 315,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 181,
+        "subTitle": "ویژه صندوق های ETF",
+        "name": "HasMarketing",
+        "title": "بازارگردان",
+        "filterTitle": "بازارگردان",
+        "filterOrder": 430,
+        "categoryId": 4,
+        "filterType": 11,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 81,
+        "name": "DividendIntervalPeriodStatus",
+        "title": "وضعیت تقسیم سود",
+        "filterTitle": "وضعیت تقسیم سود",
+        "filterOrder": 509,
+        "categoryId": 5,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [
+          [
+            80,
+            [
+              false
+            ]
+          ],
+          [
+            55,
+            [
+              false
+            ]
+          ],
+          [
+            25,
+            [
+              false
+            ]
+          ],
+          [
+            24,
+            [
+              false
+            ]
+          ],
+          [
+            26,
+            [
+              false
+            ]
+          ]
+        ],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 80,
+        "mainPageOrder": 10,
+        "name": "DividendIntervalPeriod",
+        "title": "دوره تقسیم سود",
+        "filterTitle": "دوره تقسیم سود",
+        "filterOrder": 510,
+        "categoryId": 5,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": 1,
+            "Value": "1 ماهه"
+          },
+          {
+            "Key": 3,
+            "Value": "3 ماهه"
+          },
+          {
+            "Key": 6,
+            "Value": "6 ماهه"
+          },
+          {
+            "Key": 12,
+            "Value": "12 ماهه"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 55,
+        "subTitle": "ویژه صندوق های با پرداخت سود ماهانه",
+        "unit": "(در یک سال گذشته)",
+        "name": "ProfitsContinuationsStatus",
+        "title": "استمرار پرداخت سود",
+        "filterTitle": "استمرار پرداخت سود ",
+        "filterOrder": 520,
+        "categoryId": 5,
+        "filterType": 7,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 163,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "فقط صندوق‌هایی که در یکسال گذشته به صورت مستمر به ازای هر ماه، پرداخت سود خود را انجام داده اند.‎",
+        "isFixed": false
+      },
+      {
+        "id": 25,
+        "name": "PercentageOfLastProfitDate",
+        "title": "تاریخ آخرین تقسیم سود",
+        "filterTitle": "تاریخ آخرین تقسیم سود",
+        "filterOrder": 530,
+        "categoryId": 5,
+        "filterType": 5,
+        "data": {},
+        "dataType": 8,
+        "dataTypeParams": [],
+        "minWidth": 167,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 187,
+        "subTitle": "ویژه صندوق های درآمد ثابت",
+        "unit": "(موثر سالانه)",
+        "name": "UnitProfitEfficient",
+        "title": "آخرین تقسیم سود",
+        "filterTitle": "آخرین تقسیم سود (موثر سالانه)",
+        "filterOrder": 545,
+        "categoryId": 5,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 188,
+        "subTitle": "",
+        "unit": "(روز)",
+        "name": "MinimumProfitPeriod",
+        "title": "حداقل دوره نگهداری",
+        "filterTitle": "حداقل دوره نگهداری",
+        "filterOrder": 546,
+        "suffix": "روز",
+        "filterType": 1,
+        "data": {},
+        "dataType": 1,
+        "dataTypeParams": [],
+        "minWidth": 200,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "سرمایه گذاراران واحدهای عادی صندوق های اهرمی می بایست برای دریافت حداقل بازده معین شده ، این دوره را رعایت کنند.",
+        "isFixed": false
+      },
+      {
+        "id": 26,
+        "subTitle": "",
+        "unit": "(ریال)",
+        "name": "UnitProfit",
+        "title": "آخرین مبلغ سود تقسیمی",
+        "filterTitle": "آخرین مبلغ سود تقسیمی",
+        "filterOrder": 550,
+        "categoryId": 5,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": {},
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 171,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 94,
+        "subTitle": "مجموع درصد 5 صنعت ",
+        "mainPageOrder": 2,
+        "name": "IndustryStructure5MostAsString",
+        "title": "5 صنعت با بیشترین وزن",
+        "filterTitle": "5 صنعت با بیشترین وزن",
+        "filterOrder": 610,
+        "categoryId": 6,
+        "filterType": 13,
+        "data": [
+          {
+            "Key": "33",
+            "Value": "ابزار پزشکی، اپتیگی و اندازه گیری"
+          },
+          {
+            "Key": "10",
+            "Value": "استخراج زغال سنگ"
+          },
+          {
+            "Key": "14",
+            "Value": "استخراج سایر معادن"
+          },
+          {
+            "Key": "13",
+            "Value": "استخراج کانه های فلزی"
+          },
+          {
+            "Key": "11",
+            "Value": "استخراج نفت گاز و خدمات جنبی جز اکتشاف"
+          },
+          {
+            "Key": "52",
+            "Value": "انبارداری و حمایت از فعالیتهای حمل و نقل"
+          },
+          {
+            "Key": "70",
+            "Value": "انبوه سازی، املاک و مستغلات"
+          },
+          {
+            "Key": "22",
+            "Value": "انتشار، چاپ و تکثیر"
+          },
+          {
+            "Key": "76",
+            "Value": "اوراق بهادار مبتنی بر دارایی فکری"
+          },
+          {
+            "Key": "69",
+            "Value": "اوراق تامین مالی"
+          },
+          {
+            "Key": "59",
+            "Value": "اوراق حق تقدم استفاده از تسهیلات مسکن"
+          },
+          {
+            "Key": "57",
+            "Value": "بانکها و موسسات اعتباری"
+          },
+          {
+            "Key": "66",
+            "Value": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی"
+          },
+          {
+            "Key": "45",
+            "Value": "پیمانکاری صنعتی"
+          },
+          {
+            "Key": "46",
+            "Value": "تجارت عمده فروشی به جز وسایل نقلیه موتور"
+          },
+          {
+            "Key": "50",
+            "Value": "تجارت عمده وخرده فروشی وسایط نقلیه موتور"
+          },
+          {
+            "Key": "26",
+            "Value": "تولید محصولات کامپیوتری الکترونیکی ونوری"
+          },
+          {
+            "Key": "41",
+            "Value": "جمع اوری، تصفیه و توزیع اب"
+          },
+          {
+            "Key": "02",
+            "Value": "جنگلداری و ماهیگیری"
+          },
+          {
+            "Key": "63",
+            "Value": "حذف شده-فعالیت های پشتیبانی و حمل و نقل"
+          },
+          {
+            "Key": "61",
+            "Value": "حمل و نقل ابی"
+          },
+          {
+            "Key": "51",
+            "Value": "حمل و نقل هوایی"
+          },
+          {
+            "Key": "60",
+            "Value": "حمل ونقل، انبارداری و ارتباطات"
+          },
+          {
+            "Key": "74",
+            "Value": "خدمات فنی و مهندسی"
+          },
+          {
+            "Key": "47",
+            "Value": "خرده فروشی،باستثنای وسایل نقلیه موتوری"
+          },
+          {
+            "Key": "34",
+            "Value": "خودرو و ساخت قطعات"
+          },
+          {
+            "Key": "19",
+            "Value": "دباغی، پرداخت چرم و ساخت انواع پاپوش"
+          },
+          {
+            "Key": "72",
+            "Value": "رایانه و فعالیت‌های وابسته به ان"
+          },
+          {
+            "Key": "01",
+            "Value": "زراعت و خدمات وابسته"
+          },
+          {
+            "Key": "32",
+            "Value": "ساخت دستگاه‌ها و وسایل ارتباطی"
+          },
+          {
+            "Key": "28",
+            "Value": "ساخت محصولات فلزی"
+          },
+          {
+            "Key": "35",
+            "Value": "سایر تجهیزات حمل و نقل"
+          },
+          {
+            "Key": "54",
+            "Value": "سایر محصولات کانی غیرفلزی"
+          },
+          {
+            "Key": "58",
+            "Value": "سایر واسطه گریهای مالی"
+          },
+          {
+            "Key": "56",
+            "Value": "سرمایه گذاریها"
+          },
+          {
+            "Key": "53",
+            "Value": "سیمان، اهک و گچ"
+          },
+          {
+            "Key": "X1",
+            "Value": "شاخص"
+          },
+          {
+            "Key": "39",
+            "Value": "شرکتهای چند رشته ای صنعتی"
+          },
+          {
+            "Key": "68",
+            "Value": "صندوق سرمایه گذاری قابل معامله"
+          },
+          {
+            "Key": "40",
+            "Value": "عرضه برق، گاز، بخارواب گرم"
+          },
+          {
+            "Key": "23",
+            "Value": "فراورده های نفتی، کک و سوخت هسته ای"
+          },
+          {
+            "Key": "77",
+            "Value": "فعالبت های اجاره و لیزینگ"
+          },
+          {
+            "Key": "82",
+            "Value": "فعالیت پشتیبانی اجرایی اداری وحمایت کسب"
+          },
+          {
+            "Key": "71",
+            "Value": "فعالیت مهندسی، تجزیه، تحلیل و ازمایش فنی"
+          },
+          {
+            "Key": "93",
+            "Value": "فعالیتهای فرهنگی و ورزشی"
+          },
+          {
+            "Key": "67",
+            "Value": "فعالیتهای کمکی به نهادهای مالی واسط"
+          },
+          {
+            "Key": "27",
+            "Value": "فلزات اساسی"
+          },
+          {
+            "Key": "38",
+            "Value": "قند و شکر"
+          },
+          {
+            "Key": "49",
+            "Value": "کاشی و سرامیک"
+          },
+          {
+            "Key": "98",
+            "Value": "گروه اوراق غیرفعال"
+          },
+          {
+            "Key": "25",
+            "Value": "لاستیک و پلاستیک"
+          },
+          {
+            "Key": "29",
+            "Value": "ماشین الات و تجهیزات"
+          },
+          {
+            "Key": "31",
+            "Value": "ماشین الات و دستگاه‌های برقی"
+          },
+          {
+            "Key": "36",
+            "Value": "مبلمان و مصنوعات دیگر"
+          },
+          {
+            "Key": "20",
+            "Value": "محصولات چوبی"
+          },
+          {
+            "Key": "44",
+            "Value": "محصولات شیمیایی"
+          },
+          {
+            "Key": "42",
+            "Value": "محصولات غذایی و اشامیدنی به جز قند و شکر"
+          },
+          {
+            "Key": "21",
+            "Value": "محصولات کاغذی"
+          },
+          {
+            "Key": "64",
+            "Value": "مخابرات"
+          },
+          {
+            "Key": "17",
+            "Value": "منسوجات"
+          },
+          {
+            "Key": "43",
+            "Value": "مواد و محصولات دارویی"
+          },
+          {
+            "Key": "65",
+            "Value": "واسطه‌گری‌های مالی و پولی"
+          },
+          {
+            "Key": "55",
+            "Value": "هتل و رستوران"
+          },
+          {
+            "Key": "15",
+            "Value": "حذف شده- فرآورده‌های غذایی و آشامیدنی"
+          },
+          {
+            "Key": "24",
+            "Value": "حذف شده-مواد و محصولات شیمیایی"
+          },
+          {
+            "Key": "73",
+            "Value": "اطلاعات و ارتباطات"
+          },
+          {
+            "Key": "90",
+            "Value": "فعالیت های هنری، سرگرمی و خلاقانه"
+          }
+        ],
+        "dataType": 13,
+        "dataTypeParams": [],
+        "minWidth": 250,
+        "maxWidth": 260,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 54,
+        "subTitle": "مجموع درصد دارایی",
+        "mainPageOrder": 3,
+        "name": "AllAssetsListAsString",
+        "title": "نوع دارایی",
+        "filterTitle": "نوع دارایی",
+        "filterOrder": 620,
+        "categoryId": 6,
+        "filterType": 13,
+        "data": [
+          {
+            "Key": "stockPercent",
+            "Value": "سهام"
+          },
+          {
+            "Key": "cashAndDepositPercent",
+            "Value": "نقد و بانک"
+          },
+          {
+            "Key": "bondPercent",
+            "Value": "اوراق مشارکت"
+          },
+          {
+            "Key": "fundUnitPercent",
+            "Value": "واحدهای صندوق"
+          },
+          {
+            "Key": "ccdPercent",
+            "Value": "گواهی سپرده کالایی"
+          },
+          {
+            "Key": "otherAssetPercent",
+            "Value": "سایر دارای ها"
+          }
+        ],
+        "dataType": 13,
+        "dataTypeParams": [],
+        "minWidth": 250,
+        "maxWidth": 260,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 118,
+        "unit": "(سهم)",
+        "name": "TradeQuantity",
+        "title": "حجم معاملات",
+        "filterTitle": "حجم معاملات",
+        "filterOrder": 710,
+        "categoryId": 7,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 110,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "TradesQuantity",
+        "pushEventColumnId": 202,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 117,
+        "unit": "",
+        "name": "TradeCapital",
+        "title": "ارزش معاملات",
+        "filterTitle": "ارزش معاملات",
+        "filterOrder": 720,
+        "categoryId": 7,
+        "suffix": "میلیون ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 135,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "TotalTradeValue",
+        "pushEventColumnId": 202,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 119,
+        "unit": "(ریال)",
+        "name": "ClosingPriceToday",
+        "title": "قیمت پایانی",
+        "filterTitle": "قیمت پایانی",
+        "filterOrder": 730,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "ClosePrice",
+        "pushEventColumnId": 202,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 120,
+        "unit": "(ریال)",
+        "name": "LastPrice",
+        "title": "آخرین قیمت",
+        "filterTitle": "آخرین قیمت",
+        "filterOrder": 740,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [
+          0,
+          null
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "pushEventName": "StockLastPrice",
+        "pushEventProp": "LastPrice",
+        "pushEventColumnId": 202,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 88,
+        "name": "Bubble",
+        "title": "حباب قیمت",
+        "filterTitle": " حباب قیمت",
+        "filterOrder": 750,
+        "categoryId": 7,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "درصد اختلاف قیمت پایانی، نسبت به قیمت ابطال لحظه‌ای",
+        "isFixed": false
+      },
+      {
+        "id": 141,
+        "mainPageOrder": 2,
+        "unit": "(ریال)",
+        "name": "BubbleLive",
+        "title": "حباب لحظه ای",
+        "filterTitle": "حباب لحظه ای",
+        "filterOrder": 750,
+        "categoryId": 7,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 100,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "درصد اختلاف آخرین قیمت، نسبت به قیمت ابطال لحظه‌ای",
+        "isFixed": false
+      },
+      {
+        "id": 168,
+        "subTitle": "(موثر سالانه)",
+        "name": "MinimumProfitPercent",
+        "title": "حداقل نرخ سوددهی",
+        "filterTitle": "حداقل نرخ سوددهی",
+        "filterOrder": 910,
+        "categoryId": 9,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 200,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 169,
+        "subTitle": "(موثر سالانه)",
+        "name": "MaximumProfitPercent",
+        "title": "حداکثر نرخ سوددهی",
+        "filterTitle": "حداکثر نرخ سوددهی",
+        "filterOrder": 920,
+        "categoryId": 9,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 200,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 172,
+        "name": "MutualMinimumProfitPercentForEtf",
+        "title": "تعهد به سرمایه گذاران واحد عادی",
+        "filterTitle": "تعهد توسط سرمایه گذار به سرمایه گذار واحد عادی",
+        "filterOrder": 930,
+        "categoryId": 9,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 220,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "حداقل سود تعهد شده به سرمایه گذاران عادی، که توسط سرمایه گذاران ممتاز تعهد میشود . درصورتی که صندوق عملکردی کمتر از سود تعیین شده داشته باشد ، از ارزش واحدهای ممتاز کم میشود",
+        "isFixed": false
+      },
+      {
+        "id": 174,
+        "name": "LeverageRatioMultipliedByAssetStructureStockPercent",
+        "title": "نسبت اهرم x وزن سهام",
+        "filterTitle": "نسبت اهرم x وزن سهام",
+        "filterOrder": 950,
+        "categoryId": 9,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [
+          0,
+          100
+        ],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 200,
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+@use '../../shared/variables';
+
+.fund_screener_landing {
+  .container_compare_agahe {
+    padding: 1.25rem 6.5rem 4.375rem 6.5rem;
+  }
+  .container_agahe_fund {
+    padding: 1.25rem 6.5rem 4.375rem 6.5rem;
+    background: linear-gradient(
+      180deg,
+      rgba(240, 243, 250, 0) 0%,
+      #f0f3fa 100%
+    );
+  }
+
+  .container_compare_strategy {
+    padding: 1.25rem 3.75rem 6.25rem 3.75rem;
+  }
+
+  p {
+    margin: unset;
+  }
+
+  @media (max-width: variables.$xl) {
+    .container_compare_agahe {
+      padding: 1.25rem 1.25rem 4.375rem 1.25rem;
+      display: flex;
+      flex-flow: column;
+      gap: 5rem;
+    }
+    .container_agahe_fund {
+      padding: 10px 30px 80px;
+    }
+
+    .container_compare_strategy {
+      padding: 2.5rem 1.25rem 6.25rem 1.25rem;
+      border-top: 0.0625rem solid var(--border);
+    }
+  }
+}

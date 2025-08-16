@@ -1,0 +1,170 @@
+{
+  "pageProps": {
+    "pageTitle": "صندوق سرمایه گذاری هستی بخش آگاه | آگاه ریسرچ ",
+    "pageDescription": "سرمایه گذاری بر روی صندوق هستی بخش آگاه و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+    "pageCanonicalUrl": "https://research.agah.com/fund/etf/14004856587",
+    "pageNotification": "",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "name": "هستی بخش آگاه",
+    "nationalCode": "14004856587",
+    "topInfo": {
+      "buyUrl": "https://invest.agah.com/fund-detail/14004856587",
+      "icon": "/public/funds/14004856587.jpg",
+      "instrumentIsin": "IRT3SAGF0001",
+      "name": "هستی بخش آگاه",
+      "nickName": "هستی بخش آگاه",
+      "dividendIntervalPeriod": 0,
+      "sellNavPerShareLive": 209617,
+      "sellNavPerShareLiveUpdateDateTime": "2025-06-08T10:56:58",
+      "bubbleLive": -0.795,
+      "fundType": "سهامی",
+      "dateTime": "2025-06-08T10:59:58.436",
+      "symbol": "آگاس",
+      "timeTable": {
+        "preOpening": "2025-07-09T11:30:00+03:30",
+        "continuousTrading": "2025-07-09T12:00:30+03:30",
+        "endOfConsultation": "2025-07-09T18:00:00+03:30"
+      },
+      "lastPrice": 207950,
+      "lastPriceChangePercent": 0.996,
+      "closingPriceToday": 206584,
+      "closingPriceTodayChangePercent": 0.332,
+      "status": {
+        "shortStatusTitle": "",
+        "isOkToTrade": true,
+        "key": "A",
+        "title": "مجاز",
+        "color": "Green"
+      },
+      "tradeCapital": 388492668761,
+      "tsetmcURL": "https://www.tsetmc.ir/instInfo/33887145736684266",
+      "codalUrl": "https://codal.ir/ReportList.aspx?search&Symbol=آگاس"
+    },
+    "isComingSoon": false,
+    "icon": "/public/funds/14004856587.jpg",
+    "instrumentIsin": "IRT3SAGF0001",
+    "operation": {
+      "fundDate": "2025-06-06",
+      "activityStartDate": "2015-11-22",
+      "indexComplexReturn": {
+        "updateDatetime": "2025-06-08T11:00:07.8467368+03:30",
+        "returnOfBeginningDay": 32719.234,
+        "returnOf1DaysAgo": -0.204,
+        "returnOf7DaysAgo": -2.304,
+        "returnOf30DaysAgo": -4.231,
+        "returnOf90DaysAgo": 11.401,
+        "returnOf180DaysAgo": 20.507,
+        "returnOf365DaysAgo": 47.037,
+        "returnOf3YearsAgo": 99.659,
+        "returnOf5YearsAgo": 171.283,
+        "returnOf10YearsAgo": 4721.775
+      }
+    },
+    "trends": {
+      "activityStartDate": "2015-11-22",
+      "isProfitSharingAtAll": false,
+      "isSahami": true,
+      "lastTrendDate": "2025-06-07",
+      "isDaramadSabet": false
+    },
+    "symbolTradingInfo": {
+      "symbol": "آگاس",
+      "lowestPrice": 204266,
+      "highestPrice": 208499,
+      "closingPriceYesterday": 205900,
+      "closingPriceToday": 206584,
+      "sellNavPerShareLive": 209617,
+      "sellNavPerShareLiveUpdateDateTime": "2025-06-08T10:56:58",
+      "bubbleLive": -0.795,
+      "highPriceThreshold": 212077,
+      "lowPriceThreshold": 199723,
+      "bestLimitTotal": {
+        "updateDatetime": "2025-06-08T10:57:22.9001556+03:30",
+        "sellTotalQuantity": 236086,
+        "buyTotalQuantity": 896201,
+        "sellTotalOrders": 71,
+        "buyTotalOrders": 0
+      },
+      "individualSellCapital": 357568798444,
+      "corporationSellCapital": 28531104307,
+      "individualBuyCapital": 377244627275,
+      "corporationBuyCapital": 8855275476,
+      "individualBuyCount": 336,
+      "corporationBuyCount": 2,
+      "corporationSellCount": 3,
+      "individualSellCount": 345,
+      "tsetmcURL": "https://www.tsetmc.ir/instInfo/33887145736684266",
+      "codalUrl": "https://codal.ir/ReportList.aspx?search&Symbol=آگاس",
+      "instrumentIsin": "IRT3SAGF0001",
+      "tradeCapital": 388492668761,
+      "tradeQuantity": 1880554,
+      "tradeCount": 1052,
+      "bestLimits": [
+        {
+          "rowPlace": 1,
+          "buyQuantity": 30,
+          "buyNumber": 1,
+          "buyPrice": 207950,
+          "sellPrice": 208098,
+          "sellNumber": 1,
+          "sellQuantity": 994
+        },
+        {
+          "rowPlace": 2,
+          "buyQuantity": 1498,
+          "buyNumber": 1,
+          "buyPrice": 207831,
+          "sellPrice": 208099,
+          "sellNumber": 1,
+          "sellQuantity": 24
+        },
+        {
+          "rowPlace": 3,
+          "buyQuantity": 1168,
+          "buyNumber": 1,
+          "buyPrice": 207830,
+          "sellPrice": 208100,
+          "sellNumber": 1,
+          "sellQuantity": 5000
+        },
+        {
+          "rowPlace": 4,
+          "buyQuantity": 3833,
+          "buyNumber": 2,
+          "buyPrice": 207829,
+          "sellPrice": 208274,
+          "sellNumber": 1,
+          "sellQuantity": 25
+        },
+        {
+          "rowPlace": 5,
+          "buyQuantity": 100,
+          "buyNumber": 1,
+          "buyPrice": 207822,
+          "sellPrice": 208275,
+          "sellNumber": 2,
+          "sellQuantity": 1017
+        }
+      ],
+      "maximumCashFlow": 19675828831.0,
+      "individualBuyPerCapita": 1122751866.89,
+      "customerPowerByFormula": 1.083,
+      "individualBuyMinusSellPerCapital": 86320567.052,
+      "individualSellQuantity": 1730492,
+      "individualBuyQuantity": 1825466,
+      "corporationBuyQuantity": 43106,
+      "corporationSellQuantity": 138080
+    },
+    "summary": {
+      "manager": "سبدگردان آگاه",
+      "dividendIntervalPeriod": 0,
+      "activityStartDate": "2015-11-22",
+      "nav": 36072661662857
+    }
+  }
+}

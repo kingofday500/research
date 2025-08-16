@@ -1,0 +1,52 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "industry": {
+      "updateDatetime": "2024-05-19T14:30:08.2280354+03:30",
+      "isin": "IRX6X28T0006",
+      "returnOfBeginningDay": 18637.637,
+      "returnOf1DaysAgo": -3.845,
+      "returnOf7DaysAgo": -8.628,
+      "returnOf30DaysAgo": -9.454,
+      "returnOf90DaysAgo": -15.047,
+      "returnOf180DaysAgo": -17.172,
+      "returnOf365DaysAgo": -31.688,
+      "returnOf3YearsAgo": 2.582,
+      "returnOf5YearsAgo": 430.846,
+      "returnOf10YearsAgo": 1104.203,
+      "lastClosingPriceDate": "0001-01-01T00:00:00"
+    },
+    "bourse": {
+      "updateDatetime": "2024-05-19T14:30:08.3335625+03:30",
+      "isin": "IRX6XTPI0006",
+      "returnOfBeginningDay": 22688.33,
+      "returnOf1DaysAgo": -2.813,
+      "returnOf7DaysAgo": -3.899,
+      "returnOf30DaysAgo": -4.553,
+      "returnOf90DaysAgo": 1.782,
+      "returnOf180DaysAgo": 4.332,
+      "returnOf365DaysAgo": -9.205,
+      "returnOf3YearsAgo": 82.507,
+      "returnOf5YearsAgo": 890.207,
+      "returnOf10YearsAgo": 2654.084,
+      "lastClosingPriceDate": "0001-01-01T00:00:00"
+    },
+    "faraBourse": {
+      "updateDatetime": "2024-05-19T14:30:08.2795223+03:30",
+      "isin": "IRXZXOCI0006",
+      "returnOfBeginningDay": 23032.29,
+      "returnOf1DaysAgo": -2.808,
+      "returnOf7DaysAgo": -5.333,
+      "returnOf30DaysAgo": -6.025,
+      "returnOf90DaysAgo": -6.862,
+      "returnOf180DaysAgo": -7.471,
+      "returnOf365DaysAgo": -20.46,
+      "returnOf3YearsAgo": 30.02,
+      "returnOf5YearsAgo": 778.386,
+      "returnOf10YearsAgo": 2874.067,
+      "lastClosingPriceDate": "0001-01-01T00:00:00"
+    }
+  }
+}

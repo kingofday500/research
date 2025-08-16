@@ -1,0 +1,35 @@
+<svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="19" height="18" fill="#F5F5F5"/>
+<g id="Responsive">
+<g id="iPhone 8 - 2" clip-path="url(#clip0_4_49513)">
+<rect width="375" height="754" transform="translate(-308 -617)" fill="white"/>
+<g id="menu">
+<g id="wrapper">
+<g id="item" filter="url(#filter0_d_4_49513)">
+<rect x="-284" y="-19" width="327" height="56" rx="6" fill="white" shape-rendering="crispEdges"/>
+<g id="Group 27130">
+<path id="Vector" fillRule="evenodd" clip-rule="evenodd" d="M9.92718 9.63733e-05C8.60012 0.00182715 7.28987 0.29701 6.09026 0.864503C4.89066 1.43199 3.8314 2.25775 2.98836 3.28263C2.14531 4.3075 1.53935 5.50613 1.21386 6.79266C0.888379 8.07918 0.851432 9.42177 1.10567 10.7243C1.35991 12.0267 1.89904 13.2569 2.68444 14.3266C3.46985 15.3962 4.48209 16.279 5.64867 16.9116C6.81525 17.5442 8.10729 17.911 9.43225 17.9857C10.7572 18.0604 12.0823 17.8412 13.3126 17.3438C12.8647 16.3333 12.3907 15.224 11.9011 14.0209C10.828 14.4334 9.651 14.4916 8.54238 14.1871C7.43375 13.8826 6.45168 13.2312 5.73985 12.3284C5.02802 11.4256 4.62379 10.3187 4.58632 9.16958C4.54885 8.0205 4.8801 6.88958 5.5316 5.9423C6.1831 4.99502 7.12066 4.2811 8.20709 3.90499C9.29352 3.52888 10.4718 3.51033 11.5695 3.85205C12.6673 4.19377 13.6268 4.87783 14.3078 5.80413C14.9888 6.73043 15.3555 7.85036 15.3542 9.00005H19.0001C18.996 7.81318 18.758 6.63874 18.2997 5.54391C17.8414 4.44908 17.1717 3.45533 16.3291 2.61947C15.4865 1.78361 14.4874 1.12203 13.3889 0.672583C12.2904 0.223131 11.1141 -0.00538651 9.92718 9.63733e-05Z" fill="#323E54"/>
+<path id="Vector_2" fillRule="evenodd" clip-rule="evenodd" d="M9.92238 9.00513L11.9015 14.0155C12.9239 13.6396 13.8045 12.9558 14.422 12.0585C15.0396 11.1611 15.3636 10.0943 15.3494 9.00513H9.92238Z" fill="#005687"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<path d="M-723 -1013H2190V-1045H-723V-1013ZM2274 -929V695H2306V-929H2274ZM2190 779H-723V811H2190V779ZM-807 695V-929H-839V695H-807ZM-723 779C-769.392 779 -807 741.392 -807 695H-839C-839 759.065 -787.065 811 -723 811V779ZM2274 695C2274 741.392 2236.39 779 2190 779V811C2254.06 811 2306 759.065 2306 695H2274ZM2190 -1013C2236.39 -1013 2274 -975.392 2274 -929H2306C2306 -993.065 2254.07 -1045 2190 -1045V-1013ZM-723 -1045C-787.065 -1045 -839 -993.065 -839 -929H-807C-807 -975.392 -769.392 -1013 -723 -1013V-1045Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_4_49513" x="-290" y="-23" width="339" height="68" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4_49513"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4_49513" result="shape"/>
+</filter>
+<clipPath id="clip0_4_49513">
+<rect width="375" height="754" fill="white" transform="translate(-308 -617)"/>
+</clipPath>
+</defs>
+</svg>

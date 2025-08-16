@@ -1,0 +1,163 @@
+{
+  "pageProps": {
+    "pageTitle": "لیست آپشن های سرمایه گذاری | ریسرچ آگاه",
+    "pageDescription": "در صفحه غربالگر صندوق ریسرچ آکاه امکان مشاهده لیست صندوق های سرمایه گذاری با تفکیک عملکرد، ارکان و اطلاعات معاملاتی هر صندوق وجود دارد",
+    "pageCanonicalUrl": "https://research.agah.com/fund/screener",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "columns": [
+      "NationalCode",
+      "Name",
+      "Icon",
+      "Manager",
+      "PageUrl",
+      "NickName",
+      "Symbol",
+      "FundTypeCode",
+      "TagName",
+      "IsEtf",
+      "Color",
+      "PurchaseNavPerShare",
+      "DividendIntervalPeriod",
+      "DividendIntervalPeriodStatus"
+    ],
+    "columnsInfo": [
+      {
+        "id": 1,
+        "type": 17,
+        "title": "نام صندوق",
+        "relatedData": [
+          "Name",
+          "Icon",
+          "Manager",
+          "PageUrl",
+          "NickName",
+          "Symbol",
+          null,
+          null
+        ],
+        "minWidth": 330,
+        "unit": null,
+        "suffix": null,
+        "tooltip": null,
+        "isDefault": true
+      },
+      {
+        "id": 2,
+        "type": 22,
+        "title": "نوع صندوق",
+        "name": "",
+        "relatedData": ["FundTypeCode", "TagName", "IsEtf", "Color"],
+        "minWidth": 330,
+        "unit": null,
+        "suffix": null,
+        "tooltip": null,
+        "isDefault": true
+      },
+      {
+        "id": 3,
+        "type": 4,
+        "title": "قیمت صدور",
+        "relatedData": ["PurchaseNavPerShare"],
+        "minWidth": 100,
+        "unit": "(ریال)",
+        "suffix": null,
+        "tooltip": null,
+        "isDefault": false
+      }
+    ],
+    "filtersInfo": [
+      {
+        "id": 1,
+        "type": 2,
+        "title": "قیمت صدور",
+        "column": "PurchaseNavPerShare",
+        "suffix": "ریال",
+        "categoryId": 1,
+        "data": [0, null]
+      },
+      {
+        "id": 2,
+        "type": 4,
+        "title": "نوع صندوق",
+        "column": "FundTypeCode",
+        "suffix": "ریال",
+        "categoryId": 1,
+        "data": ["درآمد ثابت", "سهامی", "کالایی", "مختلط", "صندوق در صندوق"]
+      },
+      {
+        "id": 3,
+        "type": 3,
+        "title": "دوره تقسیم سود",
+        "column": "DividendIntervalPeriod",
+        "suffix": null,
+        "categoryId": 2,
+        "data": ["1 ماهه", "3 ماهه", "6 ماهه", "12 ماهه"]
+      },
+      {
+        "id": 4,
+        "type": 4,
+        "title": "وضعیت تقسیم سود",
+        "column": "DividendIntervalPeriodStatus",
+        "suffix": null,
+        "data": ["دارد", "ندارد"],
+        "categoryId": 3,
+        "disabledFilters": [3, ["ندارد"]]
+      }
+    ],
+    "groups": [
+      {
+        "columnInfoIds": [1, 2, 3],
+        "filters": [],
+        "title": "نبض بازار",
+        "id": 1
+      }
+    ],
+    "typeFilter": {
+      "title": "انواع صندوق ها",
+      "data": [
+        {
+          "label": "انواع سر رسید ها",
+          "preDefinedValues": [
+            {
+              "filterId": 2,
+              "value": "[\"سهامی\"]"
+            }
+          ],
+          "count": 159
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": 1,
+        "title": "در یک نگاه"
+      },
+      {
+        "id": 2,
+        "title": "بازدهی صندوق"
+      },
+      {
+        "id": 3,
+        "title": "اطلاعات واحدهای سرمایه گذاری"
+      },
+      {
+        "id": 4,
+        "title": "ارکان"
+      },
+      {
+        "id": 5,
+        "title": "تقسیم سود"
+      },
+      {
+        "id": 6,
+        "title": "ترکیب دارایی"
+      }
+    ]
+  }
+}

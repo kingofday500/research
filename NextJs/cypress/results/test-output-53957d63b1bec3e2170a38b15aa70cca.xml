@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="30.560" tests="3" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:46:01" tests="0" file="cypress\integration\Fund\MutualScreener\topFilter.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="top filter fund mutual screener" timestamp="2025-03-15T13:46:01" tests="3" time="30.557" failures="0">
+    <testcase name="top filter fund mutual screener Data Screener filtering based on fixedIncome" time="9.029" classname="Data Screener filtering based on fixedIncome">
+    </testcase>
+    <testcase name="top filter fund mutual screener Data Screener filtering based on stock" time="9.743" classname="Data Screener filtering based on stock">
+    </testcase>
+    <testcase name="top filter fund mutual screener Data Screener filtering based on stock" time="9.900" classname="Data Screener filtering based on stock">
+    </testcase>
+  </testsuite>
+</testsuites>

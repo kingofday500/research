@@ -1,0 +1,201 @@
+@use "../../shared/variables";
+// @import "../../../app/shared/notes-dataEntry";
+
+.fund-etf-leverage-details {
+  // @import "../shared/leverageAndParentTrend";
+  // @import "../shared/combination";
+  // @import "../shared/trend";
+  // @import "../../shared/top-info";
+  // @import "../../shared/technical";
+  // @import "../../shared/box-item";
+  // @import "../../shared/further-info";
+  // @import "../../shared/progressTable";
+  // @import "../../shared/operation";
+
+  .leverageSectionWrapper{
+    margin-bottom: 2.5rem;
+  }
+  .top-title {
+    text-align: right !important;
+  }
+  .one-glance {
+    padding-top: 0.75rem;
+
+    .section {
+      display: flex;
+      justify-content: space-between;
+
+      .section-content {
+        width: 40%;
+        padding: 1.25rem;
+        // gap: 34px;
+        display: flex;
+        flex-flow: column;
+        // justify-content: space-between;
+
+        .title {
+          display: flex;
+          align-items: center;
+          margin-bottom: 0;
+          transition: all 0.2s linear;
+          cursor: pointer;
+
+          &:hover {
+            color: var(--blue);
+            gap: 1rem;
+
+            svg {
+              color: var(--blue);
+            }
+          }
+        }
+
+        .title-link {
+          text-decoration: none;
+          color: inherit;
+        }
+      }
+    }
+
+    .candle-and-area-charts-container {
+      position: relative;
+
+      .toggles {
+        display: flex;
+        justify-content: flex-end;
+        position: absolute;
+        top: -1.72rem;
+        left: 0;
+        z-index: 9;
+
+        .wrapper {
+          display: flex;
+          align-items: center;
+          gap: 0.625rem;
+          border: solid 0.0625rem var(--border);
+          padding: 0.25rem;
+          border-radius: 0.25rem;
+
+          button {
+            padding: 0rem 0.1875rem;
+            max-height: 1.5rem;
+            min-width: 1.5rem;
+          }
+        }
+      }
+
+      .prices-container {
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--hover);
+        padding: 0 0.625rem;
+        border-radius: 0.375rem;
+
+        .price {
+          display: flex;
+          gap: 0.3125rem;
+          line-height: 1.3125rem;
+          align-items: center;
+        }
+      }
+      :global {
+        #area-price-today {
+          // margin-top: 16px;
+        }
+        .highcharts-point {
+          &.highcharts-point-up {
+            stroke: var(--green);
+          }
+          &.highcharts-point-down {
+            stroke: var(--red);
+          }
+        }
+      }
+    }
+    .gauge-container {
+      max-width: none !important;
+      width: 100%;
+
+      .title {
+        align-self: flex-start;
+      }
+    }
+    :global {
+      #technical-state-today {
+        margin-top: 2.5rem;
+      }
+    }
+  }
+  :global {
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    .effectiveProfit_number{
+      display: flex;
+      gap: 6px;
+    }
+    .wrapper_table_progress {
+      // display: none;
+    }
+
+    .hx {
+      gap: 1.125rem;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 0.875rem;
+      display: inline-flex;
+      align-items: center;
+    }
+    .toggle {
+      display: flex;
+      align-items: center;
+      grid-area: 2px;
+    }
+
+    .chart-filter {
+      margin-top: 1.25rem;
+
+      > div {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+      }
+
+      .range-buttons-wrapper {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+
+        @media (max-width: variables.$lg) {
+          justify-content: center;
+
+          
+        }
+      }
+    }
+  }
+
+  // :global {
+  //   [class^='top-info_top-info-open'],
+  //   [class*='top-info_top-info-open'] {
+  //     height: 36rem!important;
+  //   }
+  // }
+
+  @media (max-width: variables.$xl) {
+    :global(.tab-nav-list) {
+button {
+  flex: 1;
+} 
+}
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+  }
+}
+

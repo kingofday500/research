@@ -1,0 +1,50 @@
+@use "../../app/shared/variables";
+@use './utility.module.scss';
+.news {
+  background-color: var(--hover);
+  padding: 3.25rem 0 3.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-height: 633px;
+  .header {
+    display: flex;
+    justify-content: space-between;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .texts {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    .title {
+      font-weight: 900;
+      font-size: 2rem;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    min-height: 405px;
+    background-color: transparent;
+    padding: 0 1rem;
+    .container {
+      padding: 0;
+      gap: 1.25rem;
+    }
+    .texts {
+      svg {
+        display: none;
+      }
+      .title {
+        font-size: 1rem;
+        white-space: inherit;
+      }
+      > svg {
+        width: 32px;
+      }
+    }
+  }
+}

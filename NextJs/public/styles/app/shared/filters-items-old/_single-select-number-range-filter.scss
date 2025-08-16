@@ -1,0 +1,22 @@
+.single-select-number-range-filter {
+    gap: 1.75rem !important;
+
+    .select-control {
+        width: 12.5rem;
+    }
+
+    .ranges {
+        display: flex;
+        gap: 0.625rem;
+
+        .input-group {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.625rem;
+
+            .input-wrapper {
+                width: 4rem;
+            }
+        }
+    }
+}

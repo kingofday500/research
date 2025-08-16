@@ -1,0 +1,53 @@
+@use "../shared/variables";
+
+.small_card {
+  flex: 1;
+  display: flex;
+  padding: 10px 15px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: var(--bg);
+  text-decoration: unset;
+  backdrop-filter: blur(2px);
+  color: var(--text);
+  min-width: 120px;
+  overflow: hidden;
+  transition: all .3s ease;
+  //   white-space: noWrap;
+  &:hover {
+    box-shadow: 0px 2px 10px 0px #0000001A;
+  }
+
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .profile_label,
+  .value {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  .value{
+    align-items: flex-end;
+  }
+  .label {
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  @media (max-width: variables.$xl) {
+    padding: 10px 8px;
+    .profile {
+      img {
+
+        max-width: 32px;
+        max-height: 32px;
+      }
+    }
+  }
+}

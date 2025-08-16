@@ -1,0 +1,58 @@
+@use "../../app/shared/variables";
+@use './utility.module.scss';
+
+.stockScreener {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 2rem 3.75rem;
+  background-color: var(--bg);
+
+  .wrapper_label {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 20px 0;
+  }
+
+  .labelContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .banner_img {
+    width: 62.5%;
+    height: auto;
+    margin-top: 20px;
+
+    border-radius: 20px;
+    border: 1px solid #e0e3eb;
+    box-shadow: 0px 2px 10px 0px #00000033;
+  }
+
+  @media only screen and (max-width: variables.$xl) {
+    display: none;
+    // align-items: flex-start;
+    // .label_container,
+    // .wrapper_label {
+    //   align-items: flex-start;
+    //   width: 100%;
+    // }
+    // padding: 13px;
+    // gap: 1rem;
+    // .banner_img {
+    //   width: 98%;
+    //   margin: 20px 0;
+    // }
+  }
+
+  @media (min-width: 1440px) {
+    padding: 2rem 0;
+  }
+}

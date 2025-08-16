@@ -1,0 +1,146 @@
+  @use '../../shared/variables';
+
+  .funds_slider {
+    position: relative;
+    margin: 3.125rem auto 0 auto;
+    max-width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 3.75rem;
+
+    .navigation_wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .keen_slider__slide {
+      div {
+        padding: 0 0.3125rem;
+      }
+
+      .title {
+        direction: rtl;
+        text-align: right;
+        margin: 0;
+        overflow: hidden;
+
+        figcaption {
+          font-size: 0.8125rem;
+          font-weight: 700;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        p {
+          font-size: 0.6875rem;
+          font-weight: 400;
+          margin-bottom: 0;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+
+      img {
+        max-width: 2.8125rem;
+        max-height: 2.8125rem;
+      }
+    }
+
+    .fund_item {
+      border: 0.0625rem solid var(--border);
+      border-radius: 0.75rem;
+      padding: 0.625rem !important;
+      display: flex !important;
+      gap: 0.625rem;
+      justify-content: flex-end;
+      flex-direction: row-reverse;
+      align-items: center;
+      user-select: none;
+      height: 4.375rem;
+      background-color: var(--bg);
+
+      @media (max-width: variables.$lg) {
+        .title {
+          h3 {
+            font-size: 0.8125rem;
+            font-weight: 700;
+            max-width: 5.625rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
+          p {
+            font-size: 0.6875rem;
+            font-weight: 400;
+            margin-bottom: 0;
+            max-width: 5.625rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+        }
+      }
+
+      @media (max-width: variables.$sm) {
+        min-height: auto;
+      }
+
+      &:hover {
+        background: var(--hover);
+        cursor: pointer;
+        box-shadow:
+          0rem 0.125rem 0.25rem -0.125rem rgba(22, 31, 48, 0.06),
+          0rem 0.25rem 0.5rem -0.125rem rgba(22, 31, 48, 0.1);
+      }
+    }
+
+    .nextbtn,
+    .prevbtn {
+      position: absolute;
+      top: 60%;
+      transform: translateY(70%);
+      color: var(--text);
+
+      &.disabled {
+        opacity: 0.2;
+        pointer-events: none;
+      }
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    .nextbtn,
+    .prevbtn {
+      border-radius: 6.25rem;
+      display: flex;
+
+      &:hover {
+        background-color: var(--hover);
+      }
+    }
+
+    .nextbtn {
+      right: -1.875rem;
+    }
+
+    .prevbtn {
+      left: -1.875rem;
+    }
+
+    @media (max-width: variables.$xl) {
+      margin-top: 0;
+    }
+  }

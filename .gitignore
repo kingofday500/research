@@ -1,0 +1,30 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Client2/v17
+/.vs/Client2/project-colors.json
+/.vs/Client2/config/applicationhost.config
+/.vs/Client3/v17/.suo
+/CRA/.vs/CRA/v17/workspaceFileList.bin
+.vs/slnx.sqlite
+.vs/
+.vs/slnx.sqlite
+.vs/slnx.sqlite
+.vs/slnx.sqlite
+.vs/VSWorkspaceState.json
+.vs/Client/v17/.suo
+.vs/Client/v17/workspaceFileList.bin
+<<<<<<< HEAD
+/NextJS/node_modules
+/NextJs/.next
+/NextJs/.env.local
+=======
+/NextJs/node_modules
+/Research2/node_modues
+/Research2/.next
+/NextJs/.next
+/NextJs/next-env.d.ts
+/Next/Js.env.local
+>>>>>>> master
+/CRA/node_modules

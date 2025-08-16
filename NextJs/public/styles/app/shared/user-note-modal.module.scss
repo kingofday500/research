@@ -1,0 +1,41 @@
+@use '../shared/variables';
+
+.usernote_modal {
+  .footer_modal {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+    .titleWrapper {
+      gap: 4px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      height: 100%;
+    }
+
+  }
+
+  @media (max-width: variables.$md) {
+    .footer_modal {
+      display: flex;
+      // justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      gap: 1rem;
+      padding: "20px 0";
+      box-sizing: border-box;
+
+      .first_btn {
+        width: 70%;
+        height: 2.813rem;
+      }
+
+      .second_btn {
+        width: 30%;
+        height: 2.813rem;
+
+      }
+    }
+  }
+}

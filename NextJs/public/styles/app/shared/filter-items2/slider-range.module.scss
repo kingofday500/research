@@ -1,0 +1,36 @@
+@use '../../shared/variables';
+
+.sliderRangeFilter {
+  .to_input,
+  .from_input {
+    max-width: 65px;
+    min-width: 65px;
+    direction: ltr;
+    &:global(.green) {
+      input {
+        color: var(--green);
+      }
+    }
+    &:global(.red) {
+      input {
+        color: var(--red);
+      }
+    }
+    :global {
+      input[type='number']::-webkit-inner-spin-button,
+      input[type='number']::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+        width: 0;
+      }
+      input[type='number'] {
+        -moz-appearance: textfield;
+      }
+    }
+  }
+  @media (max-width: variables.$lg) {
+    :global(.range-group) {
+      min-width: 10rem;
+    }
+  }
+}

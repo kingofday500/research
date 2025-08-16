@@ -1,0 +1,16 @@
+.number-range-filter {
+    display: flex;
+    gap: 0.625rem;
+
+    .input-group {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.625rem;
+
+        @media(min-width:variables.$xl) {
+            .input-wrapper {
+                width: 200px;
+            }
+        }
+    }
+}

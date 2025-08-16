@@ -1,0 +1,10 @@
+.emptyList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    gap: .625rem;
+    padding: 2.5rem 0;
+    color: var(--gray);
+    font-weight: 700;
+}

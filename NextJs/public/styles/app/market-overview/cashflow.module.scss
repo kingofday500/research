@@ -1,0 +1,46 @@
+@use '../shared/variables';
+
+.tooltipWrapper {
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media (max-width: variables.$xl) {
+        display: none !important;
+    }
+
+}
+
+.netFlowContainer {
+
+    font-size: 0.75rem;
+    font-weight: 400;
+    display: inline-block;
+    margin-top: 20px;
+
+    .netFlowNumber {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    @media(max-width: variables.$xl) {
+        font-size: 0.875rem;
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+
+        .netFlowNumber {
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            font-size: 1.125rem;
+            font-weight: 700;
+        }
+
+        .cashTabsTitle {
+            font-size: 0.813rem;
+            padding: 0.2rem;
+        }
+    }
+}

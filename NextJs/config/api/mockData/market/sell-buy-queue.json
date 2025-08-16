@@ -1,0 +1,885 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+      "queueHistory": {
+          "allInQueueCountsByScale": [
+              [
+                  "09:00",
+                  2,
+                  11,
+                  30,
+                  56,
+                  13,
+                  47
+              ],
+              [
+                  "09:01",
+                  2,
+                  10,
+                  29,
+                  54,
+                  13,
+                  47
+              ],
+              [
+                  "09:02",
+                  1,
+                  10,
+                  28,
+                  56,
+                  12,
+                  48
+              ],
+              [
+                  "09:03",
+                  1,
+                  12,
+                  28,
+                  63,
+                  12,
+                  48
+              ],
+              [
+                  "09:04",
+                  1,
+                  10,
+                  29,
+                  63,
+                  12,
+                  48
+              ],
+              [
+                  "09:05",
+                  1,
+                  10,
+                  30,
+                  64,
+                  12,
+                  48
+              ],
+              [
+                  "09:06",
+                  1,
+                  10,
+                  27,
+                  61,
+                  13,
+                  48
+              ],
+              [
+                  "09:07",
+                  2,
+                  10,
+                  27,
+                  61,
+                  13,
+                  48
+              ],
+              [
+                  "09:08",
+                  1,
+                  11,
+                  26,
+                  63,
+                  13,
+                  50
+              ],
+              [
+                  "09:09",
+                  1,
+                  11,
+                  28,
+                  65,
+                  13,
+                  50
+              ],
+              [
+                  "09:10",
+                  2,
+                  11,
+                  26,
+                  66,
+                  13,
+                  49
+              ],
+              [
+                  "09:11",
+                  3,
+                  12,
+                  28,
+                  67,
+                  13,
+                  50
+              ],
+              [
+                  "09:12",
+                  3,
+                  13,
+                  30,
+                  67,
+                  12,
+                  49
+              ],
+              [
+                  "09:13",
+                  3,
+                  13,
+                  31,
+                  67,
+                  13,
+                  48
+              ],
+              [
+                  "09:14",
+                  3,
+                  13,
+                  32,
+                  68,
+                  13,
+                  49
+              ],
+              [
+                  "09:15",
+                  3,
+                  13,
+                  31,
+                  70,
+                  14,
+                  47
+              ],
+              [
+                  "09:16",
+                  3,
+                  13,
+                  33,
+                  69,
+                  13,
+                  47
+              ],
+              [
+                  "09:17",
+                  3,
+                  13,
+                  33,
+                  70,
+                  12,
+                  49
+              ],
+              [
+                  "09:18",
+                  3,
+                  13,
+                  31,
+                  68,
+                  12,
+                  50
+              ],
+              [
+                  "09:19",
+                  3,
+                  13,
+                  31,
+                  67,
+                  12,
+                  50
+              ],
+              [
+                  "09:20",
+                  3,
+                  13,
+                  31,
+                  67,
+                  12,
+                  49
+              ],
+              [
+                  "09:21",
+                  3,
+                  14,
+                  32,
+                  66,
+                  12,
+                  49
+              ],
+              [
+                  "09:22",
+                  3,
+                  16,
+                  33,
+                  64,
+                  13,
+                  51
+              ],
+              [
+                  "09:23",
+                  4,
+                  15,
+                  32,
+                  64,
+                  12,
+                  50
+              ],
+              [
+                  "09:24",
+                  4,
+                  15,
+                  31,
+                  64,
+                  12,
+                  52
+              ],
+              [
+                  "09:25",
+                  4,
+                  15,
+                  33,
+                  66,
+                  12,
+                  53
+              ],
+              [
+                  "09:26",
+                  4,
+                  15,
+                  34,
+                  65,
+                  13,
+                  51
+              ],
+              [
+                  "09:27",
+                  5,
+                  14,
+                  31,
+                  65,
+                  12,
+                  50
+              ],
+              [
+                  "09:28",
+                  5,
+                  14,
+                  33,
+                  66,
+                  11,
+                  51
+              ],
+              [
+                  "09:29",
+                  5,
+                  14,
+                  32,
+                  66,
+                  11,
+                  50
+              ],
+              [
+                  "09:30",
+                  5,
+                  15,
+                  34,
+                  70,
+                  11,
+                  49
+              ],
+              [
+                  "09:31",
+                  5,
+                  15,
+                  32,
+                  69,
+                  11,
+                  49
+              ],
+              [
+                  "09:32",
+                  5,
+                  15,
+                  33,
+                  70,
+                  11,
+                  49
+              ],
+              [
+                  "09:33",
+                  5,
+                  15,
+                  33,
+                  70,
+                  11,
+                  50
+              ],
+              [
+                  "09:34",
+                  5,
+                  15,
+                  34,
+                  70,
+                  11,
+                  49
+              ],
+              [
+                  "09:35",
+                  5,
+                  15,
+                  33,
+                  73,
+                  11,
+                  50
+              ],
+              [
+                  "09:36",
+                  5,
+                  15,
+                  31,
+                  72,
+                  11,
+                  51
+              ],
+              [
+                  "09:37",
+                  5,
+                  15,
+                  32,
+                  74,
+                  12,
+                  52
+              ],
+              [
+                  "09:38",
+                  5,
+                  15,
+                  31,
+                  74,
+                  12,
+                  51
+              ],
+              [
+                  "09:39",
+                  5,
+                  15,
+                  35,
+                  73,
+                  13,
+                  51
+              ],
+              [
+                  "09:40",
+                  5,
+                  15,
+                  33,
+                  70,
+                  12,
+                  50
+              ],
+              [
+                  "09:41",
+                  5,
+                  16,
+                  33,
+                  71,
+                  13,
+                  50
+              ],
+              [
+                  "09:42",
+                  5,
+                  15,
+                  34,
+                  70,
+                  13,
+                  50
+              ],
+              [
+                  "09:43",
+                  5,
+                  15,
+                  34,
+                  68,
+                  13,
+                  50
+              ],
+              [
+                  "09:44",
+                  5,
+                  16,
+                  33,
+                  68,
+                  13,
+                  50
+              ],
+              [
+                  "09:45",
+                  5,
+                  15,
+                  31,
+                  67,
+                  14,
+                  50
+              ],
+              [
+                  "09:46",
+                  5,
+                  16,
+                  31,
+                  68,
+                  13,
+                  51
+              ],
+              [
+                  "09:47",
+                  5,
+                  16,
+                  31,
+                  69,
+                  13,
+                  50
+              ],
+              [
+                  "09:48",
+                  5,
+                  16,
+                  33,
+                  68,
+                  13,
+                  52
+              ],
+              [
+                  "09:49",
+                  4,
+                  16,
+                  33,
+                  68,
+                  13,
+                  51
+              ]
+          ],
+          "lastState": {
+              "dateTime": "2025-03-17T09:49:00+03:30",
+              "smallBuy": 211591858782,
+              "smallSell": 657859593152,
+              "mediumBuy": 3202614622353,
+              "mediumSell": 3880790194191,
+              "largeBuy": 581115621340,
+              "largeSell": 749739615573
+          }
+      },
+      "largeBuy": [
+          {
+              "volume": 7711807,
+              "tradeCapital": 311758324550,
+              "value": 395230108750,
+              "instrumentIsin": "IRO3PZAZ0001",
+              "pageUrl": "/stock/IRO3PZAZ0001",
+              "closingPriceTodayChangePercent": 2.811,
+              "icon": "/public/instruments/IRO3PZAZ0001.png",
+              "lastPriceChangePercent": 2.912,
+              "lastPrice": 51250,
+              "symbol": "فزر"
+          },
+          {
+              "volume": 2257919,
+              "tradeCapital": 24509098500,
+              "value": 156360890750,
+              "instrumentIsin": "IRO7PKBP0001",
+              "pageUrl": "/stock/IRO7PKBP0001",
+              "closingPriceTodayChangePercent": 0.219,
+              "icon": "/public/instruments/IRO7PKBP0001.png",
+              "lastPriceChangePercent": 0.948,
+              "lastPrice": 69250,
+              "symbol": "شکبیر"
+          },
+          {
+              "volume": 3160204,
+              "tradeCapital": 9290472640,
+              "value": 26261295240,
+              "instrumentIsin": "IRO3SACZ0001",
+              "pageUrl": "/stock/IRO3SACZ0001",
+              "closingPriceTodayChangePercent": 0.496,
+              "icon": "/public/instruments/IRO3SACZ0001.png",
+              "lastPriceChangePercent": 2.974,
+              "lastPrice": 8310,
+              "symbol": "ساوه"
+          },
+          {
+              "volume": 198620,
+              "tradeCapital": 12614989980,
+              "value": 3263326600,
+              "instrumentIsin": "IRO1SITA0001",
+              "pageUrl": "/stock/IRO1SITA0001",
+              "closingPriceTodayChangePercent": 0.251,
+              "icon": "/public/instruments/IRO1SITA0001.png",
+              "lastPriceChangePercent": 2.945,
+              "lastPrice": 16430,
+              "symbol": "سیتا"
+          }
+      ],
+      "largeSell": [
+          {
+              "volume": 22863802,
+              "tradeCapital": 91961127380,
+              "value": 288998457280,
+              "instrumentIsin": "IRO7NITP0001",
+              "pageUrl": "/stock/IRO7NITP0001",
+              "closingPriceTodayChangePercent": -2.978,
+              "icon": "/public/instruments/IRO7NITP0001.png",
+              "lastPriceChangePercent": -2.978,
+              "lastPrice": 13030,
+              "symbol": "گنگین"
+          },
+          {
+              "volume": 25528230,
+              "tradeCapital": 8322749710,
+              "value": 204991686900,
+              "instrumentIsin": "IRO7AYNP0001",
+              "pageUrl": "/stock/IRO7AYNP0001",
+              "closingPriceTodayChangePercent": -0.986,
+              "icon": "/public/instruments/IRO7AYNP0001.png",
+              "lastPriceChangePercent": -0.986,
+              "lastPrice": 8030,
+              "symbol": "وآیند"
+          },
+          {
+              "volume": 2568541,
+              "tradeCapital": 155345707670,
+              "value": 62441231710,
+              "instrumentIsin": "IRO1OFRS0001",
+              "pageUrl": "/stock/IRO1OFRS0001",
+              "closingPriceTodayChangePercent": -0.838,
+              "icon": "/public/instruments/IRO1OFRS0001.png",
+              "lastPriceChangePercent": -2.993,
+              "lastPrice": 24310,
+              "symbol": "ثفارس"
+          },
+          {
+              "volume": 3506862,
+              "tradeCapital": 25605865480,
+              "value": 35173825860,
+              "instrumentIsin": "IRO7VHYP0001",
+              "pageUrl": "/stock/IRO7VHYP0001",
+              "closingPriceTodayChangePercent": -1.161,
+              "icon": "/public/instruments/IRO7VHYP0001.png",
+              "lastPriceChangePercent": -2.998,
+              "lastPrice": 10030,
+              "symbol": "واحیا"
+          },
+          {
+              "volume": 6437663,
+              "tradeCapital": 203855190,
+              "value": 34699003570,
+              "instrumentIsin": "IRO1BMEL0001",
+              "pageUrl": "/stock/IRO1BMEL0001",
+              "closingPriceTodayChangePercent": 0,
+              "icon": "/public/instruments/IRO1BMEL0001.jpg",
+              "lastPriceChangePercent": -2.883,
+              "lastPrice": 5390,
+              "symbol": "ملت"
+          },
+          {
+              "volume": 2237475,
+              "tradeCapital": 4607782270,
+              "value": 28214559750,
+              "instrumentIsin": "IRO1DARO0001",
+              "pageUrl": "/stock/IRO1DARO0001",
+              "closingPriceTodayChangePercent": -0.308,
+              "icon": "/public/instruments/IRO1DARO0001.png",
+              "lastPriceChangePercent": -2.925,
+              "lastPrice": 12610,
+              "symbol": "وپخش"
+          }
+      ],
+      "mediumBuy": [
+          {
+              "volume": 242857368,
+              "tradeCapital": 190503574384,
+              "value": 1079986715496,
+              "instrumentIsin": "IRO5MOMS0001",
+              "pageUrl": "/stock/IRO5MOMS0001",
+              "closingPriceTodayChangePercent": 2.987,
+              "lastPriceChangePercent": 2.987,
+              "lastPrice": 4447,
+              "symbol": "مهرمام"
+          },
+          {
+              "volume": 74044181,
+              "tradeCapital": 733635900,
+              "value": 859652941410,
+              "instrumentIsin": "IRO3OSHZ0001",
+              "pageUrl": "/stock/IRO3OSHZ0001",
+              "closingPriceTodayChangePercent": 0.177,
+              "icon": "/public/instruments/IRO3OSHZ0001.png",
+              "lastPriceChangePercent": 2.926,
+              "lastPrice": 11610,
+              "symbol": "ثعمرا"
+          },
+          {
+              "volume": 129816601,
+              "tradeCapital": 1065146606,
+              "value": 301563964123,
+              "instrumentIsin": "IRO1MHKM0001",
+              "pageUrl": "/stock/IRO1MHKM0001",
+              "closingPriceTodayChangePercent": 0.177,
+              "icon": "/public/instruments/IRO1MHKM0001.jpg",
+              "lastPriceChangePercent": 2.97,
+              "lastPrice": 2323,
+              "symbol": "خمهر"
+          },
+          {
+              "volume": 28064958,
+              "tradeCapital": 55857046190,
+              "value": 102914200986,
+              "instrumentIsin": "IRO3MAAZ0001",
+              "pageUrl": "/stock/IRO3MAAZ0001",
+              "closingPriceTodayChangePercent": 2.499,
+              "lastPriceChangePercent": 2.977,
+              "lastPrice": 3667,
+              "symbol": "الکتروماد"
+          },
+          {
+              "volume": 18614015,
+              "tradeCapital": 7853942796,
+              "value": 92213830310,
+              "instrumentIsin": "IRO1INDM0001",
+              "pageUrl": "/stock/IRO1INDM0001",
+              "closingPriceTodayChangePercent": 1.435,
+              "icon": "/public/instruments/IRO1INDM0001.jpg",
+              "lastPriceChangePercent": 2.994,
+              "lastPrice": 4954,
+              "symbol": "خکمک"
+          },
+          {
+              "volume": 18016818,
+              "tradeCapital": 3325978448,
+              "value": 89867888184,
+              "instrumentIsin": "IRO7HFZP0001",
+              "pageUrl": "/stock/IRO7HFZP0001",
+              "closingPriceTodayChangePercent": 0.454,
+              "icon": "/public/instruments/IRO7HFZP0001.png",
+              "lastPriceChangePercent": 2.994,
+              "lastPrice": 4988,
+              "symbol": "وحافظ"
+          }
+      ],
+      "mediumSell": [
+          {
+              "volume": 4258349,
+              "tradeCapital": 4325544300,
+              "value": 360682160300,
+              "instrumentIsin": "IRO7PYAP0001",
+              "pageUrl": "/stock/IRO7PYAP0001",
+              "closingPriceTodayChangePercent": -0.687,
+              "icon": "/public/instruments/IRO7PYAP0001.png",
+              "lastPriceChangePercent": -2.978,
+              "lastPrice": 84700,
+              "symbol": "لپیام"
+          },
+          {
+              "volume": 96144264,
+              "tradeCapital": 1361048857,
+              "value": 343138878216,
+              "instrumentIsin": "IRO3IOMZ0001",
+              "pageUrl": "/stock/IRO3IOMZ0001",
+              "closingPriceTodayChangePercent": -0.109,
+              "icon": "/public/instruments/IRO3IOMZ0001.png",
+              "lastPriceChangePercent": -2.99,
+              "lastPrice": 3569,
+              "symbol": "مادیرا"
+          },
+          {
+              "volume": 10483703,
+              "tradeCapital": 64600000,
+              "value": 338623606900,
+              "instrumentIsin": "IRO7KHEP0001",
+              "pageUrl": "/stock/IRO7KHEP0001",
+              "closingPriceTodayChangePercent": 0,
+              "icon": "/public/instruments/IRO7KHEP0001.png",
+              "lastPriceChangePercent": -2.857,
+              "lastPrice": 32300,
+              "symbol": "خفولا"
+          },
+          {
+              "volume": 110411960,
+              "tradeCapital": 426013867,
+              "value": 308822252120,
+              "instrumentIsin": "IRO3KSNP0001",
+              "pageUrl": "/stock/IRO3KSNP0001",
+              "closingPriceTodayChangePercent": -0.035,
+              "lastPriceChangePercent": -2.983,
+              "lastPrice": 2797,
+              "symbol": "کیسون"
+          },
+          {
+              "volume": 10044771,
+              "tradeCapital": 4119044800,
+              "value": 208931236800,
+              "instrumentIsin": "IRO3FAHZ0001",
+              "pageUrl": "/stock/IRO3FAHZ0001",
+              "closingPriceTodayChangePercent": -0.935,
+              "lastPriceChangePercent": -2.804,
+              "lastPrice": 20800,
+              "symbol": "زفجر"
+          },
+          {
+              "volume": 14967156,
+              "tradeCapital": 4192908600,
+              "value": 176911783920,
+              "instrumentIsin": "IRO7PDHP0001",
+              "pageUrl": "/stock/IRO7PDHP0001",
+              "closingPriceTodayChangePercent": -0.657,
+              "icon": "/public/instruments/IRO7PDHP0001.png",
+              "lastPriceChangePercent": -2.956,
+              "lastPrice": 11820,
+              "symbol": "دهدشت"
+          }
+      ],
+      "smallBuy": [
+          {
+              "volume": 2515809,
+              "tradeCapital": 1732954860,
+              "value": 46114778970,
+              "instrumentIsin": "IRO7TPOP0001",
+              "pageUrl": "/stock/IRO7TPOP0001",
+              "closingPriceTodayChangePercent": 0.225,
+              "icon": "/public/instruments/IRO7TPOP0001.png",
+              "lastPriceChangePercent": 2.978,
+              "lastPrice": 18330,
+              "symbol": "تپولا"
+          },
+          {
+              "volume": 27736664,
+              "tradeCapital": 290650360,
+              "value": 33838730080,
+              "instrumentIsin": "IRO3TOIZ0001",
+              "pageUrl": "/stock/IRO3TOIZ0001",
+              "closingPriceTodayChangePercent": 0.084,
+              "icon": "/public/instruments/IRO3TOIZ0001.png",
+              "lastPriceChangePercent": 2.954,
+              "lastPrice": 1220,
+              "symbol": "وطوبی"
+          },
+          {
+              "volume": 964484,
+              "tradeCapital": 4214226900,
+              "value": 27873587600,
+              "instrumentIsin": "IRO7SHOP0001",
+              "pageUrl": "/stock/IRO7SHOP0001",
+              "closingPriceTodayChangePercent": 0.534,
+              "icon": "/public/instruments/IRO7SHOP0001.png",
+              "lastPriceChangePercent": 2.847,
+              "lastPrice": 28900,
+              "symbol": "وشمال"
+          },
+          {
+              "volume": 2973956,
+              "tradeCapital": 372004880,
+              "value": 26289771040,
+              "instrumentIsin": "IRO1KSKA0001",
+              "pageUrl": "/stock/IRO1KSKA0001",
+              "closingPriceTodayChangePercent": 0.116,
+              "icon": "/public/instruments/IRO1KSKA0001.jpg",
+              "lastPriceChangePercent": 2.91,
+              "lastPrice": 8840,
+              "symbol": "چکاوه"
+          },
+          {
+              "volume": 7188243,
+              "tradeCapital": 11585971184,
+              "value": 20587127952,
+              "instrumentIsin": "IRO7ATSP0001",
+              "pageUrl": "/stock/IRO7ATSP0001",
+              "closingPriceTodayChangePercent": 1.582,
+              "icon": "/public/instruments/IRO7ATSP0001.png",
+              "lastPriceChangePercent": 2.985,
+              "lastPrice": 2864,
+              "symbol": "وآتوس"
+          },
+          {
+              "volume": 785470,
+              "tradeCapital": 278718000,
+              "value": 17712348500,
+              "instrumentIsin": "IRO7RAHP0001",
+              "pageUrl": "/stock/IRO7RAHP0001",
+              "closingPriceTodayChangePercent": 2.968,
+              "icon": "/public/instruments/IRO7RAHP0001.png",
+              "lastPriceChangePercent": 2.968,
+              "lastPrice": 22550,
+              "symbol": "حرهشا"
+          }
+      ],
+      "smallSell": [
+          {
+              "volume": 4662518,
+              "tradeCapital": 112003800,
+              "value": 113765439200,
+              "instrumentIsin": "IRO7FNRP0001",
+              "pageUrl": "/stock/IRO7FNRP0001",
+              "closingPriceTodayChangePercent": -1.992,
+              "icon": "/public/instruments/IRO7FNRP0001.png",
+              "lastPriceChangePercent": -1.992,
+              "lastPrice": 24600,
+              "symbol": "فنرژی"
+          },
+          {
+              "volume": 1898134,
+              "tradeCapital": 34202850,
+              "value": 59506500900,
+              "instrumentIsin": "IRO7ABGP0001",
+              "pageUrl": "/stock/IRO7ABGP0001",
+              "closingPriceTodayChangePercent": 0,
+              "icon": "/public/instruments/IRO7ABGP0001.png",
+              "lastPriceChangePercent": -2.941,
+              "lastPrice": 31350,
+              "symbol": "کابگن"
+          },
+          {
+              "volume": 13460406,
+              "tradeCapital": 309500,
+              "value": 41659956570,
+              "instrumentIsin": "IRO7CEIP0001",
+              "pageUrl": "/stock/IRO7CEIP0001",
+              "closingPriceTodayChangePercent": 0,
+              "lastPriceChangePercent": -2.978,
+              "lastPrice": 3095,
+              "symbol": "کارام"
+          },
+          {
+              "volume": 6763913,
+              "tradeCapital": 59800000,
+              "value": 40448199740,
+              "instrumentIsin": "IRO7BHEP0001",
+              "pageUrl": "/stock/IRO7BHEP0001",
+              "closingPriceTodayChangePercent": 0,
+              "icon": "/public/instruments/IRO7BHEP0001.png",
+              "lastPriceChangePercent": -1.967,
+              "lastPrice": 5980,
+              "symbol": "آینده"
+          },
+          {
+              "volume": 3443730,
+              "tradeCapital": 836799650,
+              "value": 32887621500,
+              "instrumentIsin": "IRO3IRNZ0001",
+              "pageUrl": "/stock/IRO3IRNZ0001",
+              "closingPriceTodayChangePercent": -0.203,
+              "icon": "/public/instruments/IRO3IRNZ0001.png",
+              "lastPriceChangePercent": -2.947,
+              "lastPrice": 9550,
+              "symbol": "وگستر"
+          },
+          {
+              "volume": 3038919,
+              "tradeCapital": 414540490,
+              "value": 32516433300,
+              "instrumentIsin": "IRO7IEIP0001",
+              "pageUrl": "/stock/IRO7IEIP0001",
+              "closingPriceTodayChangePercent": -0.088,
+              "icon": "/public/instruments/IRO7IEIP0001.png",
+              "lastPriceChangePercent": -2.99,
+              "lastPrice": 11030,
+              "symbol": "خبازرس"
+          }
+      ]
+  }
+}

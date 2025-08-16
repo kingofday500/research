@@ -1,0 +1,10 @@
+@use '../../shared/variables';
+
+.wrapper {
+}
+
+@media only screen and (max-width: variables.$xl) {
+  .wrapInMobile {
+    flex-direction: column !important;
+  }
+}

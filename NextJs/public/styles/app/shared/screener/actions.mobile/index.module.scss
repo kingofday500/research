@@ -1,0 +1,57 @@
+@use '../../variables';
+.screenerSwitcher {
+  padding-top: 12px;
+  .tabs {
+    width: 100%;
+    border-radius: 100px;
+    background-color: var(--bg);
+    button {
+      width: 50%;
+      min-height: 40px;
+      border-radius: 100px;
+    }
+  }
+}
+.actions {
+  //@include variables.hScroll();
+  @include variables.hideScrollBar;
+  padding: 0 1px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  button {
+    padding-right: 8px;
+    padding-left: 8px;
+    gap:0.25rem;
+    svg {
+      color: var(--blue);
+    }
+    &:global(.secondary:hover) {
+      color: var(--blueActive) !important;
+      border-color: var(--blueActive) !important;
+      background-color: transparent !important;
+      svg {
+        color: var(--blueActive) !important;
+      }
+    }
+  }
+  .compareBtn {
+    &.active {
+      svg {
+        color: var(--bg);
+      }
+    }
+    &:hover {
+      svg {
+        color: var(--bg);
+      }
+    }
+    &:global(.active) {
+      svg {
+        color: var(--bg);
+      }
+    }
+  }
+}

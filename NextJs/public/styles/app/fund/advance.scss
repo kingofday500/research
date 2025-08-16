@@ -1,0 +1,56 @@
+@use "../shared/variables";
+#advance {
+    img {
+        height: auto;
+        max-width: 100%;
+    }
+
+    .title {
+        font-size: .875rem;
+        font-weight: 700;
+        margin-bottom: .625rem;
+    }
+
+    .filter {
+        margin-bottom: 1.25rem;
+
+        .checkbox-list-filter {
+            display: grid;
+            grid-template: 40px / auto auto auto;
+
+            .checkbox-control {
+                margin-left: 8px;
+                margin-right: 0;
+                display: flex;
+                align-items: center;
+
+            }
+        }
+    }
+
+    .main-filters-description {
+        margin-top: 1.25rem;
+        font-size: .8125rem;
+    }
+
+    .button-container {
+        .btn {
+            .spinner {
+                vertical-align: sub;
+                margin: 0 4px;
+            }
+        }
+
+        @media only screen and (max-width: variables.$xl) {
+            text-align: center;
+        }
+    }
+
+    .number-range-filter {
+        input {
+            &::placeholder {
+                text-align: right;
+            }
+        }
+    }
+}

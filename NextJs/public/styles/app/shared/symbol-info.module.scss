@@ -1,0 +1,35 @@
+@use "./variables";
+
+.fund_symbol_info {
+  font-weight: 700;
+
+  #fund_symbol_info_row {
+    gap: 1.25rem;
+  }
+  .instrument_name {
+    font-size: 1.5rem;
+
+    @media (max-width: variables.$sm) {
+      text-align: right;
+    }
+  }
+
+  .title {
+    font-size: .875rem;
+    // margin-bottom: 1.25rem;
+
+    @media (max-width: variables.$sm) {
+      text-align: right;
+    }
+  }
+
+  .market_name {
+    font-size: 1.5rem;
+    margin-bottom: 0.85rem;
+
+    @media (max-width: variables.$sm) {
+      text-align: right;
+      margin-bottom: unset;
+    }
+  }
+}

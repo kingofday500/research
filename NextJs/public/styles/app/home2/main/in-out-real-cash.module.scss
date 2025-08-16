@@ -1,0 +1,37 @@
+.inOutRealCash {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 275px;
+  height: 89px;
+  border-radius: 18px;
+  backdrop-filter: blur(6.792301177978516px);
+  box-shadow: 0px 6.07px 24.27px 0px #84868833;
+  box-shadow: 3.03px 0px 22.75px 0px #8486881a;
+  padding-top: 9.1px;
+  padding-right: 9.1px;
+  padding-bottom: 15.17px;
+  padding-left: 9.1px;
+
+  background: #ffffff8c;
+
+  section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    .title {
+      font-weight: 700;
+    }
+    big {
+      font-size: 14px;
+      font-weight: 700;
+      div[data-index] {
+        letter-spacing: 0;
+      }
+    }
+  }
+}

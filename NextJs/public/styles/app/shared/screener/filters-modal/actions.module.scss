@@ -1,0 +1,56 @@
+@use '../../../shared/variables';
+#filterActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem;
+  border-top: solid 1px var(--border);
+  gap: 0.625rem;
+
+  .btnGroup {
+    display: flex;
+    gap: 0.625rem;
+  }
+
+  .count {
+    display: inline-flex;
+    gap: 0.625rem;
+    font-size: 0.875rem;
+  }
+  @media (max-width: variables.$xl) {
+    display: flex;
+    bottom: 0;
+    border-top: 1px solid #d0d9e9;
+    box-shadow: 0px -4px 6px rgb(0 0 0 / 10%);
+    background: white;
+    width: auto;
+
+    .btnGroup {
+      width: 100%;
+      flex-direction: row-reverse;
+      button {
+        white-space: nowrap;
+        padding-left: 0.625rem;
+        padding-right: 0.625rem;
+        &.removeBtn {
+          max-width: 95px;
+        }
+      }
+      .btnConfirm {
+        flex: 1;
+      }
+      .removeBtn {
+        width: 120px;
+      }
+    }
+
+    .count > span {
+      display: none;
+    }
+
+    button {
+      width: 100%;
+      margin: 0 0 0.1875rem 0 !important;
+    }
+  }
+}

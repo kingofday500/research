@@ -1,0 +1,16 @@
+.filterFields {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+    gap: 0.7692rem;
+
+    .switchWrapper {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        margin-bottom: 1.25rem;
+        margin: 0;
+    }
+}

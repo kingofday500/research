@@ -1,0 +1,65 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "preDefinedValues": [
+        {
+          "value": "[\"7\"]",
+          "data": [
+            {
+              "Key": 4,
+              "Value": "با درآمد ثابت"
+            },
+            {
+              "Key": 6,
+              "Value": "در سهام"
+            },
+            {
+              "Key": 7,
+              "Value": "مختلط"
+            },
+            {
+              "Key": 5,
+              "Value": "مبتنی بر سپرده کالایی"
+            },
+            {
+              "Key": 17,
+              "Value": "صندوق در صندوق"
+            }
+          ],
+          "viewType": 4,
+          "columnId": 4,
+          "title": "نوع صندوق"
+        },
+        {
+          "value": "[\"TG-2A9ADE2\"]",
+          "data": [
+            {
+              "Key": "",
+              "Value": "سرمایه گذاری عادی"
+            },
+            {
+              "Key": "TG-4A0401F",
+              "Value": "شاخصی"
+            },
+            {
+              "Key": "TG-2A9ADE2",
+              "Value": "نیکوکاری"
+            },
+            {
+              "Key": "TG-CC8215A",
+              "Value": "بخشی"
+            }
+          ],
+          "viewType": 4,
+          "columnId": 59,
+          "title": "رویکرد صندوق"
+        }
+      ],
+      "title": "دسته 1",
+      "id": 1
+    }
+  ]
+}

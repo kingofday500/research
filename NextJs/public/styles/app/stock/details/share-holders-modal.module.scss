@@ -1,0 +1,72 @@
+@use '../../shared/variables';
+.shareholders_modal,
+.shareholders_modal :global(.modal-content) {
+
+
+  .shareholdersTitle {
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapper {
+  width: 40rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .shareholder_table,
+  .shareholder_chart {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .shareholder_table{
+        height: 240px;
+
+  }
+  .table-container {
+    .others-table {
+      thead {
+        tr {
+          th {
+            &:first-child {
+              text-align: right;
+              display: flex;
+              justify-content: flex-start;
+            }
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          width: 100%;
+          td {
+            width: 15%;
+            &:first-child {
+              direction: rtl;
+              text-align: right;
+              width: 70%;
+            }
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: variables.$xl) {
+    .wrapper {
+      width: 100%;
+
+      height: 100%;
+      justify-content: space-between;
+      gap: 2rem;
+      .shareholder_table,
+      .shareholder_chart {
+        flex: 1;
+      }
+    }
+  }
+}

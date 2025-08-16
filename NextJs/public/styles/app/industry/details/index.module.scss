@@ -1,0 +1,241 @@
+@use '../../shared/variables';
+
+.industry-details {
+  // @import '../../shared/box-refrences';
+  // @import '../../shared/gauge-state';
+  .list {
+    li > *:last-child {
+      direction: unset;
+    }
+  }
+  .news_and_analysis_section {
+    :global(.card .content) {
+      height: 100%;
+    }
+    .cardColumn{
+      height: 100%;
+    }
+  }
+  .custom-tabs {
+    margin-bottom: 1.25rem;
+  }
+
+  // #brief-stock-events {
+  //   margin-top: 0.625rem;
+
+  //   .list {
+  //     li {
+  //       justify-content: flex-start;
+  //       align-items: baseline;
+  //       gap: 1rem;
+  //       color: var(--text);
+
+  //       span {
+  //         font-weight: normal;
+  //       }
+  //     }
+
+  //     li * {
+  //       text-align: right;
+  //     }
+  //   }
+  // }
+
+  // :global {
+  //   #events-section {
+  //     #supervisor-message,
+  //     #disclosure {
+  //       overflow: auto;
+
+  //       .time-head {
+  //         width: 4.0625rem;
+  //       }
+  //       .time-cell,
+  //       .hour-cell {
+  //         color: var(--text) !important;
+  //       }
+
+  //       .hour-head {
+  //         width: 3rem;
+  //       }
+
+  //       .disclosure-cell {
+  //         width: 2.5rem;
+  //       }
+
+  //       .link {
+  //         display: flex;
+  //         gap: 0.3125rem;
+  //         align-items: center;
+  //         padding: 0 0.5rem;
+  //         visibility: hidden;
+  //         direction: rtl;
+  //         display: inline-flex;
+  //         text-decoration: none;
+  //         color: inherit;
+  //       }
+
+  //       table {
+  //         thead {
+  //           th {
+  //             padding: 0.2813rem 0.5rem;
+  //           }
+  //         }
+
+  //         tbody {
+  //           tr {
+  //             &:hover {
+  //               color: var(--blue);
+
+  //               svg {
+  //                 color: var(--blue);
+  //               }
+
+  //               .link {
+  //                 visibility: visible;
+  //               }
+  //             }
+  //           }
+  //         }
+  //       }
+  //     }
+  //     #stock-profit-sharing-chart,
+  //     #stock-capital-increase-chart {
+  //       .chart-date-label {
+  //         text-decoration: underline;
+  //         color: var(--blue);
+  //       }
+  //     }
+
+  //     #stock-capital-increase-chart {
+  //       .earning-approvals {
+  //         display: flex;
+  //         flex-flow: row-reverse;
+  //         gap: 0.3125rem;
+  //       }
+  //     }
+
+  //     #interest-payment-schedule {
+  //       .container {
+  //         display: flex;
+  //         gap: 1.25rem;
+  //         align-items: center;
+  //         padding: 0 1.5rem;
+
+  //         .content {
+  //           display: flex;
+  //           flex-flow: column;
+  //           gap: 0.75rem;
+
+  //           .date-time {
+  //             font-size: 1.5rem;
+  //             font-weight: 700;
+  //             line-height: 2rem;
+  //             display: flex;
+  //             gap: 1.25rem;
+
+  //             span {
+  //               display: flex;
+  //               gap: 0.3125rem;
+  //               align-items: center;
+  //             }
+
+  //             > .divider {
+  //               font-size: 0.75rem;
+  //               opacity: 0.5;
+  //             }
+  //           }
+
+  //           .description {
+  //             display: flex;
+  //             align-items: center;
+  //             gap: 0.75rem;
+  //             color: var(--blue);
+  //           }
+  //         }
+  //       }
+  //     }
+  //   }
+  // }
+
+  // @media (max-width: variables.$xxl) {
+  //   :global {
+  //     #disclosure {
+  //       .head_title {
+  //         width: 50vw;
+  //       }
+  //       .text_ellipsis {
+  //         max-width: 50vw;
+  //         overflow: hidden;
+  //         text-overflow: ellipsis;
+  //         direction: rtl;
+  //       }
+  //     }
+  //   }
+  // }
+  @media (max-width: variables.$xl) {
+    :global(.tab-nav-list) {
+      button {
+        flex: 1;
+      }
+    }
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+
+    .ownership-table-container {
+      max-height: 20.625rem;
+    }
+
+    // .history-table {
+    //     max-height: 23.75rem;
+    // }
+    .history-table {
+      th {
+        white-space: nowrap;
+      }
+
+      tbody {
+        tr {
+          td {
+            a {
+              &.link {
+                visibility: visible !important;
+                white-space: nowrap;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // :global {
+    //   #disclosure {
+    //     .head_title {
+    //       width: unset;
+    //     }
+    //     .text_ellipsis {
+    //       max-width: unset;
+    //       overflow: auto;
+    //       text-overflow: unset;
+    //     }
+    //   }
+    //   #events-section {
+    //     #stock-capital-increase {
+    //       .wrapper {
+    //         min-width: 62.5rem;
+    //       }
+    //     }
+
+    //     #stock-profit-sharing {
+    //       direction: ltr;
+
+    //       .wrapper {
+    //         min-width: 62.5rem;
+    //       }
+    //     }
+    //   }
+    // }
+  }
+}
+

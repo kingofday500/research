@@ -1,0 +1,31 @@
+@use '../variables';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  .wrapper_chart_legend {
+    display: flex;
+    align-items: center;
+  }
+
+  .pie_chart {
+    flex: 1;
+  }
+  .custom-legends-wrapper {
+    flex: 0.7;
+  }
+
+  :global(#legend-items) {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  @media (max-width: variables.$xl) {
+    .wrapper_chart_legend {
+      flex-direction: column-reverse;
+    }
+    .custom-legends-wrapper {
+      width: 100%;
+    }
+  }
+}

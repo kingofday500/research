@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="29.187" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:40:23" tests="0" file="cypress\integration\Fund\Comapre\ListFundsCompare.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Compare ListFundsCompare" timestamp="2025-03-15T13:40:23" tests="1" time="29.182" failures="0">
+    <testcase name="Compare ListFundsCompare search and  Selected and added new fund and removed for compare." time="10.057" classname="search and  Selected and added new fund and removed for compare.">
+    </testcase>
+  </testsuite>
+</testsuites>

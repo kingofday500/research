@@ -1,0 +1,52 @@
+.box_floating {
+  position: absolute;
+  padding: 16px;
+  border-radius: 20px;
+  transition: all 0.25s ease-in-out;
+  animation: floating var(--duration) ease-in-out infinite;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: 3px -3px 30px 0px rgba(41, 98, 255, 0.1);
+  will-change: transform, opacity;
+  z-index: 10;
+}
+.box_transparent {
+  background-color: transparent;
+  box-shadow: unset;
+  border: unset;
+  padding: unset;
+}
+.box_opacity_class:not(.box_transparent) {
+  opacity: 0.65;
+  background: var(--modalBg);
+  box-shadow: 0px 0.775px 5.625px 0px rgba(41, 98, 255, 0.2);
+}
+.box_opacity_class:is(.box_transparent) {
+  opacity: 0.65;
+}
+.fixed_animation {
+  animation: unset;
+}
+:global {
+  @keyframes floating {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+
+    30% {
+      transform: translate3d(0, -10px, 0);
+    }
+
+    50% {
+      transform: translate3d(0, 4px, 0);
+    }
+
+    70% {
+      transform: translate3d(0, -15px, 0);
+    }
+
+    to {
+      transform: translate3d(0, 0, 0);
+    }
+  }
+}

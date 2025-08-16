@@ -1,0 +1,343 @@
+@use "../variables";
+
+#filters {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    position: relative;
+    $scrollableHeight: 415px;
+
+    .top-section {
+        display: flex;
+        gap: 1rem;
+        gap: 2.25rem;
+        align-self: stretch;
+        padding: 1rem 1.25rem;
+
+        .search-input {
+            width: 35%;
+            min-width: 200px;
+        }
+
+        #quick-strategy {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 0.25rem;
+
+            .select-control {
+                width: 200px;
+            }
+        }
+    }
+
+    .filter-content {
+        display: flex;
+        gap: 1.25rem;
+        max-height: calc(100% - 165px);
+
+        .filter-items {
+            position: relative;
+            flex: 1;
+            flex-direction: column;
+            gap: 0.625rem;
+            overflow-y: auto;
+
+            &.hidden {
+                display: none;
+            }
+
+            @media (min-width: variables.$xl) {
+                height: 100%;
+            }
+
+            .filter {
+                display: flex;
+                align-items: center;
+                gap: 0.625rem;
+                padding: 0.625rem 1.125rem;
+
+                &.first {
+                    padding-top: 0;
+                }
+
+                &.d-none {
+                    display: none;
+                }
+
+                @media (max-width: variables.$xl) {
+                    display: block;
+                }
+
+                .title {
+                    display: flex;
+                    flex-direction: column;
+                    width: 190px;
+                    gap: 0.25rem;
+                    height: 40px;
+                    justify-content: center;
+
+                    @media (max-width: variables.$xl) {
+                        margin-bottom: .1875rem;
+                        width: 100%;
+                    }
+
+                    label {
+                        width: 100%;
+                    }
+
+                    .subtitle {
+                        width: 100%;
+                        opacity: 0.5;
+                    }
+                }
+
+                .filter-control {
+                    flex: 1;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.625rem;
+                }
+            }
+
+            @import './checkbox-list';
+            @import './range-filter';
+            @import './multiselect-range-filter';
+            @import './single-select-number-range-filter';
+            @import './slider-range';
+            @import './single-select';
+            @import './string';
+            @import './multiselect';
+            @import './date-range';
+        }
+
+        .categories {
+            overflow-y: auto;
+            list-style: none;
+            margin-bottom: 0;
+            border-left: solid 1px var(--border);
+            padding: 10px;
+
+            li {
+                display: flex;
+                padding: 0.75rem;
+                cursor: pointer;
+                position: relative;
+                text-align: left;
+                opacity: 0.3;
+
+                &:first-child {
+                    padding-top: 0;
+                }
+
+                &.active {
+                    color: var(--blue);
+                    opacity: 1;
+
+                    @media (max-width: variables.$xl) {
+                        &:after {
+                            content: '';
+                            position: absolute;
+                            width: 24px;
+                            height: 3px;
+                            background: var(--blue);
+                            bottom: 0;
+                            left: 50%;
+                            transform: translateX(-50%);
+                        }
+                    }
+                }
+
+                &:hover:not(.active) {
+                    color: var(--text);
+                    opacity: 1;
+                }
+
+                @media (max-width: variables.$xl) {
+                    text-align: center;
+                    display: inline-block;
+                    min-width: 60px;
+                    margin-left: 25px;
+                }
+            }
+        }
+    }
+
+    .actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.25rem;
+        border-top: solid 1px var(--border);
+        gap: 0.625rem;
+
+        .btn-group {
+            display: flex;
+            gap: 0.625rem;
+        }
+
+        .count {
+            display: inline-flex;
+            gap: 0.625rem;
+            font-size: 0.875rem;
+        }
+    }
+
+    @media (min-width: variables.$lg) {
+        height: 100%;
+    }
+}
+
+.modal {
+    box-sizing: border-box;
+
+    &.fullscreen {
+        .modal-content {
+            padding-bottom: 0;
+        }
+    }
+
+    #filters {
+        height: 100%;
+
+        .top-section {
+            justify-content: space-between;
+            padding: 0;
+
+            #quick-strategy {
+                display: none;
+            }
+        }
+
+        .filter-content {
+            flex: 1;
+            overflow: hidden;
+            flex-direction: column;
+            max-height: calc(100vh - 160px);
+
+            .categories {
+                order: 1;
+                overflow: auto;
+                overflow-y: hidden;
+                white-space: nowrap;
+                padding-top: 0;
+                padding-bottom: 0;
+                border-left: 0;
+                border-bottom: 1px solid var(--border);
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+
+                li {
+                    opacity: 1;
+                    margin-left: 15px;
+                    text-align: center;
+                    display: inline-block;
+                    min-width: 60px;
+                    margin-left: 25px;
+
+                    &.active:after {
+                        content: '';
+                        position: absolute;
+                        width: calc(100% - 0.75rem);
+                        height: 3px;
+                        background: var(--blue);
+                        bottom: 0;
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+
+                }
+            }
+
+            #filter-items {
+                order: 2;
+
+                .number-range-filter {
+                    .input-wrapper {
+                        width: 136.2px !important;
+                    }
+                }
+            }
+        }
+
+        .actions {
+            display: flex;
+            bottom: 0;
+            border-top: 1px solid #d0d9e9;
+            box-shadow: 0px -4px 6px rgb(0 0 0 / 10%);
+            background: white;
+            margin-right: -1.25rem;
+            margin-left: -1.25rem;
+            width: auto;
+
+            .btn-group {
+                button {
+                    white-space: nowrap;
+                    width: 120px;
+                    padding-left: 0.625rem;
+                    padding-right: 0.625rem;
+                }
+            }
+
+            .count>span {
+                display: none;
+            }
+
+            button {
+                width: 100%;
+                margin: 0 0 .1875rem 0 !important;
+            }
+        }
+
+        @media(max-width: variables.$xl) {
+            .top-section {
+                .close-tab {
+                    display: none;
+                }
+
+                .search-input {
+                    width: 100%;
+                }
+
+            }
+
+            .categories {
+                padding-right: 0;
+                padding-left: 0;
+            }
+
+            .filter-content {
+                #filter-items {
+                    .filter {
+                        padding-right: 0;
+                        padding-left: 0;
+
+                        .title {
+                            flex-direction: row;
+                            gap: 0.625rem;
+                            height: 25px;
+                            margin-top: 8px;
+                            margin-bottom: 8px;
+                            justify-content: flex-start;
+                            font-weight: 700;
+
+                            >* {
+                                align-items: center;
+                                display: inline-flex;
+                            }
+
+                            label {
+                                width: auto;
+                                width: auto;
+                                white-space: nowrap;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

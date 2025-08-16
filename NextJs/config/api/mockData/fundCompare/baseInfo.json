@@ -1,0 +1,42 @@
+{
+  "pageProps": {
+    "pageTitle": "ابزار حرفه ای مقایسه صندوق های سرمایه گذاری | آگاه ریسرچ ",
+    "pageDescription": "در آگاه ریسرچ، صندوق های سرمایه گذاری را به طور حرفه ای مقایسه کنید. عملکرد، ویژگی ها و سودآوری صندوق ها را بررسی کنید تا بهترین انتخاب را برای سرمایه گذاری هوشمندانه داشته باشید.",
+    "pageCanonicalUrl": "https://dvresearch.agah.com/fund/compare",
+    "pageNotification": "  ",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "name": "زمرد آگاه",
+      "icon": "/public/funds/14010078924.png",
+      "isEtf": false,
+      "fundType": "سهامی",
+      "nationalCode": "14010078924",
+      "nickName": "زمرد آگاه",
+      "pageUrl": "/fund/mutual/14010078924"
+    },
+    {
+      "name": "مشترک آگاه",
+      "icon": "/public/funds/10320796951.png",
+      "isEtf": false,
+      "fundType": "سهامی",
+      "nationalCode": "10320796951",
+      "nickName": "مشترک آگاه",
+      "pageUrl": "/fund/mutual/10320796951"
+    },
+    {
+      "name": "هستی بخش آگاه",
+      "icon": "/public/funds/14004856587.jpg",
+      "symbol": "آگاس",
+      "isEtf": true,
+      "fundType": "سهامی",
+      "nationalCode": "14004856587",
+      "nickName": "هستی بخش آگاه",
+      "pageUrl": "/fund/etf/14004856587"
+    }
+  ]
+}

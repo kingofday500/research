@@ -1,0 +1,120 @@
+{
+  "agahBroker": {
+    "value": "کارگزاری آگاه",
+    "hyperLinks": [
+      {
+        "title": "درباره آگاه",
+        "href": "https://agah.com/about-agah"
+      },
+      {
+        "title": "تماس با آگاه",
+        "href": "https://agah.com/contact-us"
+      },
+      {
+        "title": "همکاری با آگاه",
+        "href": "https://jobs.agah.com"
+      },
+      {
+        "title": "شعب کارگزاری آگاه",
+        "href": "https://agah.com/agah-branches"
+      },
+      {
+        "title": " شماره حساب‌های کارگزاری",
+        "href": "https://agah.com/bank-accounts"
+      }
+    ]
+  },
+  "socialMedia": {
+    "aparat": {
+      "light": "/img/general/aparat-light.png",
+      "dark": "/img/general/aparat-dark.png"
+    },
+
+    "linkedin": {
+      "light": "/img/general/linkedin-light.png",
+      "dark": "/img/general/linkedin-dark.png"
+    },
+    "twitter": {
+      "light": "/img/general/twitter-light.png",
+      "dark": "/img/general/twitter-dark.png"
+    },
+    "instagram": {
+      "light": "/img/general/instagram-light.png",
+      "dark": "/img/general/instagram-dark.png"
+    }
+  },
+  "partners": {
+    "codal": {
+      "key": "کدال",
+      "src": {
+        "light": "/img/general/codal-light.png",
+        "dark": "/img/general/codal-dark.png"
+      },
+      "width": 28,
+      "height": 18
+    },
+    "tsetmc": {
+      "key": "شرکت مدیریت فناوری بورس تهران (TSETMC)",
+      "src": {
+        "light": "/img/general/fanavari-light.png",
+        "dark": "/img/general/fanavari-dark.png"
+      },
+      "width": 23,
+      "height": 23
+    },
+    "fara": {
+      "key": "فرابورس ایران",
+      "src": {
+        "light": "/img/general/fara-light.png",
+        "dark": "/img/general/fara-dark.png"
+      },
+      "width": 23,
+      "height": 23
+    },
+    "kala": {
+      "key": "بورس کالای ایران",
+      "src": {
+        "light": "/img/general/kala-light.png",
+        "dark": "/img/general/kala-dark.png"
+      },
+      "width": 23,
+      "height": 23
+    },
+    "kanun": {
+      "key": "کانون کارگزاران بورس و اوراق بهادار",
+      "src": {
+        "light": "/img/general/kanun-light.png",
+        "dark": "/img/general/kanun-dark.png"
+      },
+      "width": 24,
+      "height": 23
+    },
+    "samat": {
+      "key": "سمات",
+      "src": {
+        "light": "/img/general/samat-light.png",
+        "dark": "/img/general/samat-dark.png"
+      },
+      "width": 18,
+      "height": 23
+    },
+    "oraghBahadar": {
+      "key": "سازمان بورس و اوراق بهادار",
+      "src": {
+        "light": "/img/general/seo-light.png",
+        "dark": "/img/general/seo-dark.png"
+      },
+      "width": 38,
+      "height": 23
+    },
+    "oraghBahadarTehran": {
+      "key": "بورس اوراق بهادار تهران",
+      "src": {
+        "light": "/img/general/samat-light.png",
+        "dark": "/img/general/samat-dark.png"
+      },
+      "width": 23,
+      "height": 23
+    }
+  }
+}

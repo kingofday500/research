@@ -1,0 +1,74 @@
+@use '../shared/variables';
+.box-item-wrapper {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.625rem;
+  min-height: 70px;
+  display: flex;
+  justify-content: space-between;
+
+  @media (max-width: variables.$sm) {
+    margin-bottom: 0.625rem;
+  }
+
+  .box-item-container {
+    .icn svg {
+      color: var(--blue);
+    }
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+
+    @media (max-width: variables.$sm) {
+      display: flex;
+    }
+
+    .title {
+      font-size: inherit;
+      display: block;
+      margin-bottom: inherit;
+    }
+
+    .last-profit-box {
+      display: inline-flex;
+
+      .date {
+        color: var(--text);
+        margin-left: 0.625rem;
+      }
+
+      .profit-unit {
+        color: var(--text);
+      }
+    }
+
+    .title {
+      div {
+        &:first-child {
+          color: var(--text);
+          opacity: 0.75;
+        }
+      }
+    }
+    .wrapper_box_data {
+      font-weight: 700;
+      .box-data {
+        margin: 0.3125rem 0 0 0.625rem;
+        display: inline-block;
+        direction: ltr;
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    border: none;
+    font-size: 12px;
+    background-color: var(--bg);
+    .box-item-container {
+      .icn svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+}

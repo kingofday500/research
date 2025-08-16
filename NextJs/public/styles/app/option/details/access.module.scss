@@ -1,0 +1,104 @@
+@use '../../shared/variables';
+
+.wrapper {
+  
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.625rem;
+    align-items: center;
+
+    .link {
+      color: var(--text);
+    }
+    .menu {
+      .btn {
+        height: auto;
+      }
+      svg {
+        stroke: inherit;
+      }
+    }
+
+    .shop-btn {
+      button{
+        &:disabled {
+          svg {
+            color: var(--icon) !important;
+          }
+        }
+  
+        svg {
+          vertical-align: middle;
+        }
+  
+        &:hover {
+          svg {
+            color: var(--bg);
+          }
+        }
+      }
+    }
+    .tradeButton {
+      &:disabled {
+        svg {
+          color: var(--icon) !important;
+        }
+      }
+
+      svg {
+        vertical-align: middle;
+        color: var(--blue);
+      }
+
+      // @media(max-width: $md) {
+      //     width: 100%;
+      // }
+
+      &:hover {
+        svg {
+          color: var(--bg);
+        }
+      }
+
+      .btn-container {
+        .text {
+          font-size: 0.8125rem;
+          display: flex;
+          width: 100%;
+          justify-content: center;
+          align-items: center;
+          gap: 0.3125rem;
+          line-height: 20px;
+        }
+
+        .re-opening {
+          display: flex;
+          align-items: center;
+          gap: 3px;
+          font-size: 9px;
+          justify-content: center;
+          line-height: 20px;
+
+          .red-dot {
+            display: block;
+            border-radius: 100px;
+            width: 6px;
+            height: 6px;
+            background: var(--red);
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: variables.$md) {
+    .tradeButton  {
+      flex: 1;
+      // height: unset;
+      button {
+
+        width: 100%;
+      }
+    }
+    
+  }
+

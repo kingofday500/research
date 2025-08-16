@@ -1,0 +1,39 @@
+.mobileHeader {
+  display: flex;
+  top: 0;
+  position: sticky;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.625rem 1rem;
+  background-color: var(--bg);
+  z-index: 100;
+  .top {
+    //position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    > button {
+      padding: 0.25rem;
+    }
+
+    .iconWrapper{
+      display: flex;
+      gap: 0.5rem;
+    }
+  }
+  &:global(:not(.menu-shadow-unset)){
+    &.withShadow {
+      box-shadow: 0px 2px 10px 0px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+// .search {
+//   height: 44px;
+//   padding: 0 1rem 0.625rem 1rem;
+//   background-color: var(--bg);
+//   border-bottom: solid 1px var(--border);
+//   :global(.input-wrapper){
+//     background-color: var(--disabledBg);
+//   }
+// }

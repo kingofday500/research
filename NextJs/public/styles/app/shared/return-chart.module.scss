@@ -1,0 +1,37 @@
+@use 'variables';
+
+.return {
+  margin-top: 24px;
+
+  .noData{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .top-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--hover);
+    border-radius: 0.375rem;
+
+    span {
+      line-height: 1.3125rem;
+      font-size: 0.8125rem;
+      font-weight: normal;
+      width: 2.8125rem;
+      text-align: center;
+    }
+  }
+
+  .list {
+    li {
+      padding-left: 20%;
+
+      span {
+        color: var(--text);
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "pageUrl": "/industry/IRX6X27T0006",
+      "isin": "IRX6X27T0006",
+      "icon": "/public/instruments/IRO1MSMI0001.jpg",
+      "name": "فلزات اساسی"
+    },
+    {
+      "pageUrl": "/industry/IRX6X57T0006",
+      "isin": "IRX6X57T0006",
+      "icon": "/public/instruments/IRO1MSMI0001.jpg",
+      "name": "بانکها و موسسات اعتباری"
+    }
+  ]
+}

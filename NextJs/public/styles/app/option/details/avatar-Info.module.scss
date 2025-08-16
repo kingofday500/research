@@ -1,0 +1,75 @@
+@use '../../shared/variables';
+
+.wrapper {
+
+        .info {
+          display: flex;
+          align-items: center;
+          gap: 0.625rem;
+          .divider {
+            font-size: 0.75rem;
+            opacity: 0.5;
+          }
+    
+          .header {
+              font-size: 1.5rem;
+              font-weight: 700;  
+          }
+          :global {
+            .wrapper_note {
+              display: flex;
+              padding: 5px;
+              border-radius: 0.375rem;
+              transition: background-color 0.3s ease-in-out;
+              margin-right: 0.3125rem;
+              cursor: pointer;
+    
+              &:hover {
+                background-color: var(--hover);
+                padding: 0.3125rem;
+    
+                svg path {
+                  stroke: var(--blue);
+                }
+              }
+            }
+          }
+     
+        }
+    
+        .bottomNameInfo {
+          display: flex;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 0.625rem;
+          margin-top: 0.3125rem;
+          color: var(--text);
+          opacity: 0.75;
+          .textWrapper{
+            white-space: nowrap;
+          }
+          
+          :global(.tag) {
+              margin-right: 0.625rem;
+            }
+        }
+        .companyName{
+            padding-right: 45px;
+        }
+        @media (max-width: variables.$xl) {
+            // .info {
+            //     flex-wrap: wrap;
+            // }
+          .updateDate {
+            display: none;
+          }
+        //   flex-wrap: wrap;
+        //   justify-content: flex-start;
+        .info {
+            .header {
+                font-size: 1rem;
+            }
+        }
+        }
+    
+    }

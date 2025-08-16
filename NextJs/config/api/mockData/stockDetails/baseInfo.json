@@ -1,0 +1,195 @@
+{
+  "pageProps": {
+    "pageTitle": "سهام نوری؛ قیمت لحظه، تحلیل تکنیکال و فاندامنتال | ریسرچ آگاه",
+    "pageDescription": "مشاهده تاریخچه قیمت سهام نوری به همراه اخبار، گزارشات، اطلاعات شرکت، لیست نمادهای هم گروه و تحلیل های تکنیکال و فاندمنتال این سهم.",
+    "pageCanonicalUrl": "https://research.agah.com/stock/IRO1NORI0001"
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "instrumentIsin": "IRO1NORI0001",
+    "hasOption": true,
+    "tsetmcURL": "https://www.tsetmc.ir/instInfo/19040514831923530",
+    "symbol": "نوری",
+    "topInfo": {
+      "instrumentIsin": "IRO1NORI0001",
+      "marketPositionColor": "",
+      "icon": "/public/instruments/IRO1NORI0001.jpg",
+      "symbol": "نوری",
+      "marketName": "بورس",
+      "codalUrl": "https://codal.ir/ReportList.aspx?search&Symbol=نوری",
+      "tsetmcURL": "https://www.tsetmc.ir/instInfo/19040514831923530",
+      "status": {
+        "shortStatusTitle": "",
+        "isOkToTrade": true,
+        "key": "A",
+        "title": "مجاز",
+        "color": "Green"
+      },
+      "lastPrice": 293290,
+      "lastPriceChangePercent": 2.999,
+      "closingPriceToday": 293250,
+      "closingPriceTodayChangePercent": 2.985,
+      "tradeQuantity": 4475590,
+      "tradeCapital": 1312473731970,
+      "affect": 2398.74,
+      "isSuspiciousValue": false,
+      "timeTable": {
+        "preOpening": "2025-02-24T08:45:00",
+        "continuousTrading": "2025-02-24T09:00:00",
+        "endOfConsultation": "2025-02-24T12:30:00"
+      },
+      "now": "00:00:00",
+      "companyName": "گروه سرمایه گذاری میراث فرهنگی ",
+      "buyUrl": "https://online.agah.com/Auth/Login"
+    },
+    "optionTopInfo": {
+      "instrumentIsin": "IRO1NORI0001",
+
+      "icon": "/public/instruments/IRO1NORI0001.jpg",
+      "symbol": "نوری",
+      "marketName": "آپشن",
+      "codalUrl": "https://codal.ir/ReportList.aspx?search&Symbol=نوری",
+      "tsetmcURL": "https://www.tsetmc.ir/instInfo/19040514831923530",
+      "status": {
+        "shortStatusTitle": "",
+        "isOkToTrade": true,
+        "key": "A",
+        "title": "مجاز",
+        "color": "Green"
+      },
+      "lastPrice": 293290,
+      "lastPriceChangePercent": 2.999,
+      "closingPriceToday": 293250,
+      "closingPriceTodayChangePercent": 2.985,
+      "instrumentTradeCapital": 320000000,
+      "optionTradeCapital": 145000000,
+      "optionSumOfOpenPositions": 9500,
+      "timeTable": {
+        "preOpening": "2025-02-24T08:45:00",
+        "continuousTrading": "2025-02-24T09:00:00",
+        "endOfConsultation": "2025-02-24T12:30:00"
+      },
+      "companyName": "خودرو",
+      "marketPositionColor": "#FF9900",
+      "isSuspiciousValue": false,
+      "now": "2025-05-14T10:15:00.000Z"
+    },
+    "optionEndDates": ["2025-06-01", "2025-07-15", "2025-08-20", "2025-09-30"],
+    "symbolTradingInfo": {
+      "symbol": "نوری",
+      "instrumentIsin": "IRO1NORI0001",
+      "tsetmcURL": "https://www.tsetmc.ir/instInfo/19040514831923530",
+      "codalUrl": "https://codal.ir/ReportList.aspx?search&Symbol=نوری",
+      "marketCapital": 2639250000000000,
+      "tradeCount": 3390,
+      "ownershipChangePercentage": 0.05,
+      "maximumCashFlow": 609376579510,
+      "individualBuyPerCapita": 606588751.731,
+      "customerPowerByFormula": 0.724,
+      "highestPrice": 293290,
+      "lowestPrice": 288000,
+      "closingPriceToday": 293250,
+      "closingPriceYesterday": 284750,
+      "bestLimits": [
+        {
+          "rowPlace": 1,
+          "buyQuantity": 48922,
+          "buyNumber": 64,
+          "buyPrice": 293290,
+          "sellPrice": 0,
+          "sellNumber": 0,
+          "sellQuantity": 0
+        },
+        {
+          "rowPlace": 2,
+          "buyQuantity": 255,
+          "buyNumber": 4,
+          "buyPrice": 293280,
+          "sellPrice": 0,
+          "sellNumber": 0,
+          "sellQuantity": 0
+        },
+        {
+          "rowPlace": 3,
+          "buyQuantity": 500,
+          "buyNumber": 1,
+          "buyPrice": 293270,
+          "sellPrice": 0,
+          "sellNumber": 0,
+          "sellQuantity": 0
+        },
+        {
+          "rowPlace": 4,
+          "buyQuantity": 3307,
+          "buyNumber": 6,
+          "buyPrice": 293250,
+          "sellPrice": 0,
+          "sellNumber": 0,
+          "sellQuantity": 0
+        },
+        {
+          "rowPlace": 5,
+          "buyQuantity": 231,
+          "buyNumber": 4,
+          "buyPrice": 293240,
+          "sellPrice": 0,
+          "sellNumber": 0,
+          "sellQuantity": 0
+        }
+      ],
+      "bestLimitTotal": {
+        "updateDatetime": "2025-02-24T15:11:16.6488537+03:30",
+        "sellTotalQuantity": 211208,
+        "buyTotalQuantity": 311208,
+        "sellTotalOrders": 100,
+        "buyTotalOrders": 100
+      },
+      "highPriceThreshold": 293290,
+      "lowPriceThreshold": 276210,
+      "individualSellCount": 561,
+      "individualSellCapital": 469744809820,
+      "individualBuyQuantity": 3679766,
+      "individualSellQuantity": 1601984,
+      "individualBuyCapital": 1079121389330,
+      "individualBuyCount": 1779,
+      "corporationSellCapital": 842754301920,
+      "corporationBuyCapital": 233377722410,
+      "corporationBuyCount": 12,
+      "corporationSellQuantity": 2873606,
+      "corporationBuyQuantity": 795824,
+      "corporationSellCount": 14,
+      "individualBuyMinusSellPerCapital": -230746025.131
+    },
+    "scale": {
+      "scaleTitle": "سهم بزرگ",
+      "instrumentOfIndustryPercentage": 7.995
+    },
+    "furtherInfo": {
+      "baseVolume": 14285714,
+      "stocksCount": 1000000000000,
+      "floatingStocksPercent": 5.9,
+      "capitalAvg7Days": 187524447080,
+      "capitalAvg30Days": 354047435076.52,
+      "capitalAvg90Days": 317333664386.67,
+      "eps": 1094,
+      "pToS": 12.688,
+      "pToE": 7.77,
+      "pToEGroup": 9.42,
+      "volumeAvg7Days": 21955447.6,
+      "volumeAvg30Days": 40700672.39,
+      "volumeAvg90Days": 36325543.12,
+      "pToD": 15.741,
+      "roa": 55.132,
+      "roe": 70.472,
+      "pToB": 4.473,
+      "opMargin": 98.092,
+      "npMargin": 163.391,
+      "gpMargin": 112.56
+    },
+      "trends": {
+      "activityStartDate": "2001-03-05"
+    }
+  }
+}

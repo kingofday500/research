@@ -1,0 +1,250 @@
+{
+  "pageProps": {
+    "pageTitle": "بهترین صندوق های درآمد ثابت {1403} | ریسرچ آگاه",
+    "pageDescription": "مقایسه صندوق های درآمد ثابت با سایر صندوق و سپرده های بانکی به همراه ارائه راهنمای معامله گران برای انتخاب بهترین صندوق ETF موجود.",
+    "pageCanonicalUrl": "https://stageresearch.agah.com/fund/best/fixed-income",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "strategies": [
+      {
+        "title": "سود بالاتر از بانک",
+        "preDefinedValues": [
+          {
+            "columnId": 4,
+            "value": "[\"4\"]"
+          },
+          {
+            "columnId": 83,
+            "value": "[null, \"2023-08-27\"]"
+          },
+          {
+            "columnId": 18,
+            "value": "[20.5,null]"
+          }
+        ]
+      },
+      {
+        "title": "واریز سود ماهانه",
+        "preDefinedValues": [
+          {
+            "columnId": 4,
+            "value": "[\"4\"]"
+          },
+          {
+            "columnId": 80,
+            "value": "[1]"
+          },
+          {
+            "columnId": 55,
+            "value": "true"
+          },
+          {
+            "columnId": 83,
+            "value": "[\"\", \"2023-08-27\"]"
+          },
+          {
+            "columnId": 60,
+            "value": "[\"\"]"
+          }
+        ]
+      }
+    ],
+    "list": [
+      {
+        "buyUrl": "https://invest.agah.com/fund-detail/14009565707",
+        "icon": "/public/funds/14009565707.jpg",
+        "symbol": null,
+        "name": "همای آگاه",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/mutual/14009565707",
+        "isEtf": false,
+        "price": 10122,
+        "lastPriceChangePercent": null,
+        "month": 2.164,
+        "year": 24.896,
+        "rank": 1,
+        "webSite": "http://homayeagah.ir",
+        "nationalCode": "14009565707",
+        "nickName": "همای آگاه",
+        "activityStartDate": "2021-08-22"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/10320673174.png",
+        "symbol": null,
+        "name": "گنجینه زرین شهر",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/mutual/10320673174",
+        "isEtf": false,
+        "price": 1010562,
+        "lastPriceChangePercent": null,
+        "month": 1.89,
+        "year": 20.367,
+        "rank": 2,
+        "webSite": "http://ganjinehzarinshahr.com",
+        "nationalCode": "10320673174",
+        "nickName": "گنجینه زرین شهر",
+        "activityStartDate": "2011-10-10"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/14006847020.png",
+        "symbol": "کمند",
+        "name": "در اوراق بهادار با درآمد ثابت کمند",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/etf/14006847020",
+        "isEtf": true,
+        "price": 10061,
+        "lastPriceChangePercent": 0.09,
+        "month": 2.167,
+        "year": 25.493,
+        "rank": 3,
+        "webSite": "http://www.kamandfixedincome.com",
+        "nationalCode": "14006847020",
+        "nickName": "با درآمد ثابت کمند",
+        "activityStartDate": "2017-08-21"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/10320752394.png",
+        "symbol": null,
+        "name": "امین آشنا ایرانیان",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/mutual/10320752394",
+        "isEtf": false,
+        "price": 1016584,
+        "lastPriceChangePercent": null,
+        "month": 2.034,
+        "year": 24.629,
+        "rank": 4,
+        "webSite": "https://www.iafi.ir",
+        "nationalCode": "10320752394",
+        "nickName": "امین آشنا ایرانیان",
+        "activityStartDate": "2012-04-14"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/14004322423.png",
+        "symbol": null,
+        "name": "ثابت حامی",
+        "dividendIntervalPeriod": 0,
+        "pageUrl": "/fund/mutual/14004322423",
+        "isEtf": false,
+        "price": 74644,
+        "lastPriceChangePercent": null,
+        "month": 2.142,
+        "year": 27.437,
+        "rank": 5,
+        "webSite": "http://www.hamifund.com",
+        "nationalCode": "14004322423",
+        "nickName": "ثابت حامی",
+        "activityStartDate": "2014-09-03"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/14005655137.png",
+        "symbol": "پارند",
+        "name": "پارند پایدار سپهر",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/etf/14005655137",
+        "isEtf": true,
+        "price": 10059,
+        "lastPriceChangePercent": 0.09,
+        "month": 2.185,
+        "year": 25.649,
+        "rank": 6,
+        "webSite": "http://www.parandfund.ir",
+        "nationalCode": "14005655137",
+        "nickName": "پارند پایدار سپهر",
+        "activityStartDate": "2016-08-01"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/10320795207.png",
+        "symbol": null,
+        "name": "اوج ملت",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/mutual/10320795207",
+        "isEtf": false,
+        "price": 1012458,
+        "lastPriceChangePercent": null,
+        "month": 2.018,
+        "year": 23.783,
+        "rank": 7,
+        "webSite": "https://owjmellat.ir",
+        "nationalCode": "10320795207",
+        "nickName": "اوج ملت",
+        "activityStartDate": "2012-07-01"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/14006214672.png",
+        "symbol": null,
+        "name": "در اوراق بهادار با درآمد ثابت کیان",
+        "dividendIntervalPeriod": 0,
+        "pageUrl": "/fund/mutual/14006214672",
+        "isEtf": false,
+        "price": 56566,
+        "lastPriceChangePercent": null,
+        "month": -0.611,
+        "year": 24.955,
+        "rank": 8,
+        "webSite": "https://kianfunds1.ir/",
+        "nationalCode": "14006214672",
+        "nickName": "با درآمد ثابت کیان",
+        "activityStartDate": "2016-12-18"
+      },
+      {
+        "buyUrl": "https://invest.agah.com/fund-detail/14008995656",
+        "icon": "/public/funds/14008995656.jpg",
+        "symbol": "یاقوت",
+        "name": "یاقوت آگاه",
+        "dividendIntervalPeriod": 0,
+        "pageUrl": "/fund/etf/14008995656",
+        "isEtf": true,
+        "price": 24844,
+        "lastPriceChangePercent": 0.068,
+        "month": 2.245,
+        "year": 28.774,
+        "rank": 9,
+        "webSite": "http://www.yaghootfund.ir",
+        "nationalCode": "14008995656",
+        "nickName": "یاقوت آگاه",
+        "activityStartDate": "2020-04-08"
+      },
+      {
+        "buyUrl": "",
+        "icon": "/public/funds/10320823442.png",
+        "symbol": null,
+        "name": "لوتوس پارسیان",
+        "dividendIntervalPeriod": 1,
+        "pageUrl": "/fund/mutual/10320823442",
+        "isEtf": false,
+        "price": 1015501,
+        "lastPriceChangePercent": null,
+        "month": 1.922,
+        "year": 21.671,
+        "rank": 10,
+        "webSite": "http://parsianlotusfund.ir",
+        "nationalCode": "10320823442",
+        "nickName": "لوتوس پارسیان",
+        "activityStartDate": "2012-10-09"
+      }
+    ],
+    "filters": [
+      {
+        "columnId": 4,
+        "value": "[\"4\"]"
+      },
+      {
+        "columnId": 60,
+        "value": "[\"\"]"
+      }
+    ]
+  }
+}

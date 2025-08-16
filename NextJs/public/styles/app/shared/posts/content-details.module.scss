@@ -1,0 +1,138 @@
+@use '../../shared/variables';
+.content_details_page {
+  :global {
+    @import '../../../../../node_modules/keen-slider/keen-slider.min';
+  }
+
+  article {
+    display: flex;
+    flex-flow: column;
+    gap: 1.25rem;
+
+    header {
+      border-bottom: none;
+      padding: 0;
+
+      h3 {
+        font-size: 0.8125rem;
+        font-weight: normal;
+        line-height: 20px;
+      }
+    }
+
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+
+      .tags {
+        display: flex;
+        gap: 1.25rem;
+      }
+
+      .meta-data {
+        display: flex;
+        align-items: center;
+        gap: 0.3125rem;
+
+        time {
+          direction: ltr;
+        }
+      }
+    }
+    .main_description {
+      font-size: 0.9231rem;
+      font-weight: 400;
+      line-height: 20.73px;
+    }
+    .textHtml_description {
+      * {
+        font-family: inherit !important;
+        line-height: normal;
+      }
+      p {
+        font-size: 0.9231rem !important;
+        font-weight: 400 !important;
+        line-height: 20.73px !important;
+
+        * {
+          font-size: inherit !important;
+          font-weight: inherit !important;
+          line-height: inherit !important;
+        }
+      }
+
+      // line-height: 20px;
+      // text-align: justify;
+      img {
+        max-inline-size: -webkit-fill-available;
+      }
+    }
+
+    footer {
+      padding: 0;
+      border-top: none;
+      display: flex;
+      justify-content: flex-end;
+
+      .link {
+        text-decoration: none;
+        color: var(--blue);
+
+        svg {
+          path {
+            stroke: var(--blue);
+          }
+        }
+      }
+
+      svg {
+        margin-left: 0.3125rem;
+      }
+    }
+  }
+
+  :global {
+    .card {
+      height: auto;
+    }
+  }
+  .side-list {
+    max-height: 527px;
+
+    li {
+      justify-content: flex-start;
+      gap: 0.625rem;
+
+      &:hover {
+        background-color: var(--hover);
+      }
+
+      a {
+        text-decoration: none;
+        font-weight: 400;
+      }
+
+      .title {
+        line-height: 1.5rem;
+      }
+    }
+  }
+
+  .wrapper_related_bulletins {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h2 {
+      font-size: 2.25rem;
+      font-weight: 700;
+    }
+  }
+  @media only screen and (max-width: variables.$xl) {
+    .image {
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+}

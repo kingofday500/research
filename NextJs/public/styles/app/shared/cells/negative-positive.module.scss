@@ -1,0 +1,60 @@
+.negativePositiveProgress {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap:0.25rem;
+  .progresses {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    progress {
+      width: 100%;
+      background-color: transparent;
+      outline: none;
+      border: none;
+      -webkit-appearance: none;
+      appearance: none;
+      height: var(--negativePositiveProgresessHeigth);
+
+      &::-webkit-progress-bar {
+        background-color: transparent;
+        height: var(--negativePositiveProgresessHeigth);
+        border-radius: 3px;
+      }
+
+      &.positive {
+        margin-left: 1.5px;
+        border-radius: 0px 3px 3px 0px;
+
+        &::-webkit-progress-value {
+          background-color: var(--green);
+          border-radius: 0px 3px 3px 0px;
+        }
+
+        &::-moz-progress-bar {
+          background-color: var(--green);
+          border-radius: 0px 3px 3px 0px;
+        }
+      }
+
+      &.negative {
+        margin-right: 1.5px;
+        border-radius: 3px 0px 0px 3px;
+
+        &::-webkit-progress-value {
+          background-color: var(--red);
+          border-radius: 3px 0px 0px 3px;
+        }
+
+        &::-moz-progress-bar {
+          background-color: var(--red);
+          border-radius: 3px 0px 0px 3px;
+        }
+      }
+
+      &:first-child {
+        direction: ltr;
+      }
+    }
+  }
+}

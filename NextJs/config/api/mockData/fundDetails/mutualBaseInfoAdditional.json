@@ -1,0 +1,112 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "محصولات شیمیایی",
+          "value": 16.613
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 8.856
+        },
+        {
+          "key": "حمل و نقل آبی",
+          "value": 5.163
+        },
+        {
+          "key": "سیمان، اهک و گچ",
+          "value": 5.119
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 4.96
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 88.85
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 2.72
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 5.02
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 3.4
+        }
+      ],
+      "premiumOwnersAsKeyValue": [
+        {
+          "key": "شرکت سبدگردان آگاه (سهامی خاص)",
+          "value": 99
+        },
+        {
+          "key": "شرکت مشاور سرمایه گذاری آوای آگاه (سهامی خاص)",
+          "value": 1
+        }
+      ],
+      "individualCorporationAsKeyValue": [
+        {
+          "key": "سرمایه گذار حقیقی",
+          "value": 68
+        },
+        {
+          "key": "سرمایه گذار حقوقی",
+          "value": 32
+        }
+      ]
+    },
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShare": 25703,
+      "purchaseNavPerShare": 25872,
+      "statisticalNavPerShareVisible": true,
+      "statisticalNavPerShare": 25523,
+      "sellStatisticalNavDifferencePercentVisible": true,
+      "sellStatisticalNavDifferencePercent": -0.7,
+      "assetDate": "2025-01-10",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDate": "2024-12-05",
+      "unitProfit": 584,
+      "lastProfitDateVisible": true,
+      "unitProfitVisible": true,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 1000000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 15.275,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacity": 21920108,
+      "remainingInvestmentCapacityVisible": true,
+      "investmentManagers": "ارشاد آخونددزفولی,محمد روغنی,مهدی بهاری",
+      "auditor": "موسسه حسابرسی فریوران راهبرد",
+      "marketing": "",
+      "marketingVisible": false,
+      "fundGuarantorVisible": true,
+      "webSite": "https://www.zomorodfund.ir",
+      "trustee": "مؤسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود",
+      "purchaseNavPerShareVisible": true,
+      "sellNavPerShareVisible": true
+    }
+  }
+}

@@ -1,0 +1,51 @@
+@use '../shared/variables';
+
+
+.tradeValueHistoryModal :global(.modal-content) {
+  display: flex;
+  gap: 80px;
+  flex-direction: column;
+  height: 100%;
+
+  :global {
+    #combination_column_lineChart {
+      display: flex;
+      max-width: 1720px;
+      width: 100%;
+      flex-direction: column;
+      height: 100%;
+      gap: 1.875rem;
+      justify-content: space-between;
+      margin: 0 auto;
+
+      @media (max-width: variables.$xl) {
+        justify-content: flex-start;
+        gap: 23px;
+      }
+    }
+
+  }
+
+  .title {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  @media (max-width: variables.$xl) {
+    height: 70vh;
+    position: sticky;
+    bottom: 0;
+    gap: 20px;
+
+    .title {
+      font-size: 0.875rem;
+    }
+
+    :global(#trades-value-chart) {
+      height: 90% !important;
+    }
+  }
+}

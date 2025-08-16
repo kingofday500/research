@@ -1,0 +1,23 @@
+@use 'variables';
+.trends {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  .chartFilter {
+  }
+  :global(.select-control) {
+    min-width: 9.625rem;
+  }
+ 
+  @media (max-width: variables.$xl) {
+     :global{
+  .ranges {
+      
+      width: 100%;
+      justify-content: space-between;
+    }
+    .select-control {
+    min-width: 100%;
+  }
+  }}
+}

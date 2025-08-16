@@ -1,0 +1,33 @@
+@use "./variables";
+
+.install-app {
+  position: absolute;
+  width: 100%;
+  z-index: 100000000;
+   background-color: #00549A;
+   height: 4.5rem;
+   color:white;
+    padding: 20px;
+    // font-size: 0.8125rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .content{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      p{
+        font-size: 16px;
+        font-weight: 600;
+      }
+    }
+ 
+.install-btn{
+  background-color: white !important;
+ color:  #00549A !important;
+ border-color:  #00549A !important;
+}
+  
+  }
+ 

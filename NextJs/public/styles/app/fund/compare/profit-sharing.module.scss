@@ -1,0 +1,57 @@
+@use '../../shared/variables';
+
+.profit-sharing {
+  // min-height: calc(100dvh - 210px);
+  .heading {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  :global {
+    #profit-sharing-chart {
+      flex: 1;
+      height: unset !important;
+    }
+
+    .select-control {
+      min-width: 150px;
+
+      @media only screen and (max-width: variables.$md) {
+        width: 100%;
+      }
+    }
+  }
+
+  .wrapper {
+    display: flex;
+    // height: calc(100% - 150px);
+    flex: 1;
+  }
+
+  .avgs-title {
+    display: none;
+  }
+}
+
+@media (max-width: variables.$xl) {
+  .avgs-title {
+    display: block !important;
+  }
+  .wrapper {
+    // height: calc(100% - 150px);
+    flex: 3;
+    min-height: 300px;
+  }
+  .avgs {
+    li {
+      > span {
+        display: none;
+      }
+    }
+  }
+
+  #activity-start-date {
+    margin-top: 0.625rem;
+  }
+}

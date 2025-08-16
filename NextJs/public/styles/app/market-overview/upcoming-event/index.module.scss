@@ -1,0 +1,16 @@
+.wrapper {
+  :global {
+    @import '../../../../../node_modules/keen-slider/keen-slider.min';
+  }
+ 
+  .header {
+    align-items: baseline;
+  }
+
+  .titleWrapper{
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+}

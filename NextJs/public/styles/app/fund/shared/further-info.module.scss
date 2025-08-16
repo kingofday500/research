@@ -1,0 +1,26 @@
+@use '../../shared/variables';
+
+.wrapper {
+  .card{
+    // min-height: 404px;
+  }
+  .wrapper_loading {
+    min-height: 350px;
+
+  }
+  @media (max-width: variables.$sm) {
+    .pillars_fund {
+      li {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: start;
+        font-weight: bold;
+      }
+    
+      :global(.list-title) {
+        min-width: 113px;
+      }
+    }
+  }
+}

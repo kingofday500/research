@@ -1,0 +1,91 @@
+{
+  "parser": "@typescript-eslint/parser",
+  "extends": [
+    "next/core-web-vitals",
+    "plugin:storybook/recommended",
+    "prettier",
+    "plugin:prettier/recommended"
+  ],
+  "plugins": ["@typescript-eslint"],
+  "rules": {
+    "react-hooks/exhaustive-deps": "warn",
+    "@typescript-eslint/no-unused-vars": [
+      "error",
+      {
+        "vars": "all",
+        "args": "after-used",
+        "ignoreRestSiblings": false,
+        "varsIgnorePattern": "^_"
+      }
+    ],
+    "prettier/prettier": [
+      "error",
+      {
+        "endOfLine": "auto"
+      }
+    ],
+    "eqeqeq": ["error", "always"],
+    "no-shadow": "error",
+    "no-eval": "error",
+    "no-console": "warn",
+    "no-duplicate-imports": "error",
+    "no-use-before-define": [
+      "error",
+      {
+        "functions": false,
+        "classes": true
+      }
+    ],
+    "@typescript-eslint/no-explicit-any": "error",
+    // "no-magic-numbers": [
+    //   "warning",
+    //   {
+    //     "ignore": [-1, 0, 1],
+    //     "ignoreArrayIndexes": true,
+    //     "ignoreDefaultValues": true,
+    //     "ignoreClassFieldInitialValues": true,
+    //     "enforceConst": true
+    //   }
+    // ],
+    "prefer-const": "error",
+    "max-lines": [
+      "error",
+      {
+        "max": 350,
+        "skipBlankLines": true,
+        "skipComments": true
+      }
+    ]
+    // "@typescript-eslint/naming-convention": [
+    //   "error",
+    //   {
+    //     "selector": "typeAlias",
+    //     "format": ["PascalCase"],
+    //     "prefix": ["T"]
+    //   },
+    //   {
+    //     "selector": "interface",
+    //     "format": ["PascalCase"],
+    //     "prefix": ["I"]
+    //   },
+    //   {
+    //     "selector": "enum",
+    //     "format": ["PascalCase"],
+    //     "suffix": ["Enum"]
+    //   }
+    // ]
+    // "no-param-reassign": ["error", { "props": true }],
+    // "complexity": ["warn", { "max": 3 }]
+    // "no-eq-null": "error",
+  },
+  "ignorePatterns": [
+    "**/*.scss",
+    "**/*.css",
+    "**.png",
+    "**.jpeg",
+    "**.webp",
+    "**.avif",
+    "**.js",
+    "**.json"
+  ]
+}

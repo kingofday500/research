@@ -1,0 +1,14 @@
+.modal {
+  z-index: 100000000;
+  .releasenote_popup {
+    max-width: 40.625rem;
+    max-height: 75vh;
+    padding: 25px 25px;
+    .popup_wrapper_banner {
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+}

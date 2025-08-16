@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="26.334" tests="2" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:44:36" tests="0" file="cypress\integration\Fund\MutualScreener\search.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Working of the search filter  in screener" timestamp="2025-03-15T13:44:36" tests="2" time="26.330" failures="0">
+    <testcase name="Working of the search filter  in screener Data Screener filtering based on fund strategy" time="13.590" classname="Data Screener filtering based on fund strategy">
+    </testcase>
+    <testcase name="Working of the search filter  in screener Managing and converting letters to Persian when the users keyboard is in English" time="10.945" classname="Managing and converting letters to Persian when the users keyboard is in English">
+    </testcase>
+  </testsuite>
+</testsuites>

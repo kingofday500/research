@@ -1,0 +1,1065 @@
+{
+    "pageProps": {
+      "pageTitle": "نمای لحظه ای بازار بورس ایران | ریسرچ آگاه",
+      "pageDescription": "در این صفحه از ریسرچ آگاه می توانید نمای لحظه ای بازار بورس ایران شامل: وضعیت شاخص ها، صفوف خرید و فروش، تغییرات سهامداران درصدی و غیره را مشاهده نمائید",
+      "pageCanonicalUrl": "https://research.agah.com/market-overview",
+      "pageNotification": " ",
+      "heading": " "
+    },
+    "errorMessage": "",
+    "isSuccess": true,
+    "statusCode": 200,
+    "data": {
+      "affect": [],
+      "candle": [],
+      "industryCashFlow": [],
+      "individualBuyPerCapita": [
+        {
+          "key": "مواد و محصولات دارویی",
+          "value": 1366695633.065,
+          "isin": "IRX6X43T0006",
+          "pageUrl": "/industry/IRX6X43T0006"
+        },
+        {
+          "key": "ماشین الات و تجهیزات",
+          "value": 1114044548.216,
+          "isin": "IRX6X29T0006",
+          "pageUrl": "/industry/IRX6X29T0006"
+        },
+        {
+          "key": "سایر واسطه گریهای مالی",
+          "value": 700880946.122,
+          "isin": "IRX6X58T0006",
+          "pageUrl": "/industry/IRX6X58T0006"
+        },
+        {
+          "key": "لاستیک و پلاستیک",
+          "value": 667045671.758,
+          "isin": "IRX6X25T0006",
+          "pageUrl": "/industry/IRX6X25T0006"
+        },
+        {
+          "key": "مخابرات",
+          "value": 657944330.979,
+          "isin": "IRX6X64T0006",
+          "pageUrl": "/industry/IRX6X64T0006"
+        },
+        {
+          "key": "قند و شکر",
+          "value": 629329828.43,
+          "isin": "IRX6X38T0006",
+          "pageUrl": "/industry/IRX6X38T0006"
+        },
+        {
+          "key": "محصولات چوبی",
+          "value": 619833955.765,
+          "isin": "IRX6X20T0006",
+          "pageUrl": "/industry/IRX6X20T0006"
+        },
+        {
+          "key": "سیمان، اهک و گچ",
+          "value": 585095460.238,
+          "isin": "IRX6X53T0006",
+          "pageUrl": "/industry/IRX6X53T0006"
+        },
+        {
+          "key": "استخراج سایر معادن",
+          "value": 510858968.907,
+          "isin": "IRX6X14T0006",
+          "pageUrl": "/industry/IRX6X14T0006"
+        },
+        {
+          "key": "خودرو و ساخت قطعات",
+          "value": 496108901.675,
+          "isin": "IRX6X34T0006",
+          "pageUrl": "/industry/IRX6X34T0006"
+        },
+        {
+          "key": "منسوجات",
+          "value": 228493699.399,
+          "isin": "IRX6X17T0006",
+          "pageUrl": "/industry/IRX6X17T0006"
+        },
+        {
+          "key": "محصولات کاغذی",
+          "value": 192495676.12,
+          "isin": "IRX6X21T0006",
+          "pageUrl": "/industry/IRX6X21T0006"
+        },
+        {
+          "key": "انتشار، چاپ و تکثیر",
+          "value": 192363837.681,
+          "isin": "IRX6X22T0006",
+          "pageUrl": "/industry/IRX6X22T0006"
+        },
+        {
+          "key": "عرضه برق، گاز، بخارواب گرم",
+          "value": 190419154.803,
+          "isin": "IRX6X40T0006",
+          "pageUrl": "/industry/IRX6X40T0006"
+        },
+        {
+          "key": "کاشی و سرامیک",
+          "value": 188594512.078,
+          "isin": "IRX6X49T0006",
+          "pageUrl": "/industry/IRX6X49T0006"
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "value": 177532184.275,
+          "isin": "IRX6X13T0006",
+          "pageUrl": "/industry/IRX6X13T0006"
+        },
+        {
+          "key": "اطلاعات و ارتباطات",
+          "value": 166604877.764,
+          "isin": "IRX6X73T0006",
+          "pageUrl": "/industry/IRX6X73T0006"
+        },
+        {
+          "key": "رایانه و فعالیت های وابسته به ان",
+          "value": 160290102.91,
+          "isin": "IRX6X72T0006",
+          "pageUrl": "/industry/IRX6X72T0006"
+        },
+        {
+          "key": "سرمایه گذاریها",
+          "value": 18855534.934,
+          "isin": "IRX6X56T0006",
+          "pageUrl": "/industry/IRX6X56T0006"
+        },
+        {
+          "key": "ابزار پزشکی، اپتیگی و اندازه گیری",
+          "value": 0,
+          "isin": "IRX6X33T0006",
+          "pageUrl": "/industry/IRX6X33T0006"
+        }
+      ],
+      "topTotalTradeValue": [],
+      "returnOf1DaysAgo": [],
+      "customerPowers": [
+        {
+          "key": "ساخت محصولات فلزی",
+          "value": 1.709,
+          "isin": "IRX6X28T0006",
+          "pageUrl": "/industry/IRX6X28T0006"
+        },
+        {
+          "key": "مواد و محصولات دارویی",
+          "value": 10.137,
+          "isin": "IRX6X43T0006",
+          "pageUrl": "/industry/IRX6X43T0006"
+        },
+        {
+          "key": "انبوه سازی، املاک و مستغلات",
+          "value": 0.919,
+          "isin": "IRX6X70T0006",
+          "pageUrl": "/industry/IRX6X70T0006"
+        },
+        {
+          "key": "رایانه و فعالیت های وابسته به ان",
+          "value": 1.052,
+          "isin": "IRX6X72T0006",
+          "pageUrl": "/industry/IRX6X72T0006"
+        },
+        {
+          "key": "ماشین الات و تجهیزات",
+          "value": 4.964,
+          "isin": "IRX6X29T0006",
+          "pageUrl": "/industry/IRX6X29T0006"
+        },
+        {
+          "key": "فراورده های نفتی، کک و سوخت هسته ای",
+          "value": 0.77,
+          "isin": "IRX6X23T0006",
+          "pageUrl": "/industry/IRX6X23T0006"
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "value": 0.651,
+          "isin": "IRX6X13T0006",
+          "pageUrl": "/industry/IRX6X13T0006"
+        },
+        {
+          "key": "سایر محصولات کانی غیرفلزی",
+          "value": 0.948,
+          "isin": "IRX6X54T0006",
+          "pageUrl": "/industry/IRX6X54T0006"
+        },
+        {
+          "key": "محصولات غذایی و اشامیدنی به جز قند و شکر",
+          "value": 1.687,
+          "isin": "IRX6X42T0006",
+          "pageUrl": "/industry/IRX6X42T0006"
+        },
+        {
+          "key": "استخراج زغال سنگ",
+          "value": 4.878,
+          "isin": "IRX6X10T0006",
+          "pageUrl": "/industry/IRX6X10T0006"
+        },
+        {
+          "key": "خودرو و ساخت قطعات",
+          "value": 0.966,
+          "isin": "IRX6X34T0006",
+          "pageUrl": "/industry/IRX6X34T0006"
+        },
+        {
+          "key": "قند و شکر",
+          "value": 2.468,
+          "isin": "IRX6X38T0006",
+          "pageUrl": "/industry/IRX6X38T0006"
+        },
+        {
+          "key": "حمل ونقل، انبارداری و ارتباطات",
+          "value": 0.733,
+          "isin": "IRX6X60T0006",
+          "pageUrl": "/industry/IRX6X60T0006"
+        },
+        {
+          "key": "ساخت دستگاه ها و وسایل ارتباطی",
+          "value": 0.789,
+          "isin": "IRX6X32T0006",
+          "pageUrl": "/industry/IRX6X32T0006"
+        },
+        {
+          "key": "سایر واسطه گریهای مالی",
+          "value": 2.367,
+          "isin": "IRX6X58T0006",
+          "pageUrl": "/industry/IRX6X58T0006"
+        },
+        {
+          "key": "انتشار، چاپ و تکثیر",
+          "value": 0.721,
+          "isin": "IRX6X22T0006",
+          "pageUrl": "/industry/IRX6X22T0006"
+        },
+        {
+          "key": "محصولات کاغذی",
+          "value": 1.065,
+          "isin": "IRX6X21T0006",
+          "pageUrl": "/industry/IRX6X21T0006"
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 1.11,
+          "isin": "IRX6X27T0006",
+          "pageUrl": "/industry/IRX6X27T0006"
+        },
+        {
+          "key": "محصولات شیمیایی",
+          "value": 0.607,
+          "isin": "IRX6X44T0006",
+          "pageUrl": "/industry/IRX6X44T0006"
+        },
+        {
+          "key": "ماشین الات و دستگاه های برقی",
+          "value": 39.195,
+          "isin": "IRX6X31T0006",
+          "pageUrl": "/industry/IRX6X31T0006"
+        },
+        {
+          "key": "سرمایه گذاریها",
+          "value": 0.521,
+          "isin": "IRX6X56T0006",
+          "pageUrl": "/industry/IRX6X56T0006"
+        },
+        {
+          "key": "زراعت و خدمات وابسته",
+          "value": 1.37,
+          "isin": "IRX6X01T0006",
+          "pageUrl": "/industry/IRX6X01T0006"
+        },
+        {
+          "key": "لاستیک و پلاستیک",
+          "value": 0.968,
+          "isin": "IRX6X25T0006",
+          "pageUrl": "/industry/IRX6X25T0006"
+        },
+        {
+          "key": "شرکتهای چند رشته ای صنعتی",
+          "value": 4.133,
+          "isin": "IRX6X39T0006",
+          "pageUrl": "/industry/IRX6X39T0006"
+        },
+        {
+          "key": "مخابرات",
+          "value": 0.837,
+          "isin": "IRX6X64T0006",
+          "pageUrl": "/industry/IRX6X64T0006"
+        },
+        {
+          "key": "خدمات فنی و مهندسی",
+          "value": 0.366,
+          "isin": "IRX6X74T0006",
+          "pageUrl": "/industry/IRX6X74T0006"
+        },
+        {
+          "key": "عرضه برق، گاز، بخارواب گرم",
+          "value": 35.207,
+          "isin": "IRX6X40T0006",
+          "pageUrl": "/industry/IRX6X40T0006"
+        },
+        {
+          "key": "کاشی و سرامیک",
+          "value": 0.594,
+          "isin": "IRX6X49T0006",
+          "pageUrl": "/industry/IRX6X49T0006"
+        },
+        {
+          "key": "محصولات چوبی",
+          "value": 3.776,
+          "isin": "IRX6X20T0006",
+          "pageUrl": "/industry/IRX6X20T0006"
+        },
+        {
+          "key": "منسوجات",
+          "value": 69.758,
+          "isin": "IRX6X17T0006",
+          "pageUrl": "/industry/IRX6X17T0006"
+        },
+        {
+          "key": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی",
+          "value": 1.315,
+          "isin": "IRX6X65T0006",
+          "pageUrl": "/industry/IRX6X65T0006"
+        },
+        {
+          "key": "ابزار پزشکی، اپتیگی و اندازه گیری",
+          "value": 0,
+          "isin": "IRX6X33T0006",
+          "pageUrl": "/industry/IRX6X33T0006"
+        },
+        {
+          "key": "استخراج سایر معادن",
+          "value": 4.318,
+          "isin": "IRX6X14T0006",
+          "pageUrl": "/industry/IRX6X14T0006"
+        },
+        {
+          "key": "استخراج نفت گاز و خدمات جنبی جز اکتشاف",
+          "value": 0.676,
+          "isin": "IRX6X11T0006",
+          "pageUrl": "/industry/IRX6X11T0006"
+        },
+        {
+          "key": "دباغی، پرداخت چرم و ساخت انواع پاپوش",
+          "value": 1.281,
+          "isin": "IRX6X19T0006",
+          "pageUrl": "/industry/IRX6X19T0006"
+        },
+        {
+          "key": "سیمان، اهک و گچ",
+          "value": 3.882,
+          "isin": "IRX6X53T0006",
+          "pageUrl": "/industry/IRX6X53T0006"
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 0.554,
+          "isin": "IRX6X57T0006",
+          "pageUrl": "/industry/IRX6X57T0006"
+        },
+        {
+          "key": "اطلاعات و ارتباطات",
+          "value": 7.606,
+          "isin": "IRX6X73T0006",
+          "pageUrl": "/industry/IRX6X73T0006"
+        }
+      ],
+      "individualBuyMinusSellCapitals": [
+        {
+          "key": "ساخت محصولات فلزی",
+          "value": 111111,
+          "isin": "IRX6X28T0006",
+          "pageUrl": "/industry/IRX6X28T0006"
+        },
+        {
+          "key": "مواد و محصولات دارویی",
+          "value": 111111,
+          "isin": "IRX6X43T0006",
+          "pageUrl": "/industry/IRX6X43T0006"
+        },
+        {
+          "key": "انبوه سازی، املاک و مستغلات",
+          "value": 111111,
+          "isin": "IRX6X70T0006",
+          "pageUrl": "/industry/IRX6X70T0006"
+        },
+        {
+          "key": "رایانه و فعالیت های وابسته به ان",
+          "value": 111111,
+          "isin": "IRX6X72T0006",
+          "pageUrl": "/industry/IRX6X72T0006"
+        },
+        {
+          "key": "ماشین الات و تجهیزات",
+          "value": 111111,
+          "isin": "IRX6X29T0006",
+          "pageUrl": "/industry/IRX6X29T0006"
+        },
+        {
+          "key": "فراورده های نفتی، کک و سوخت هسته ای",
+          "value": 111111,
+          "isin": "IRX6X23T0006",
+          "pageUrl": "/industry/IRX6X23T0006"
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "value": 111111,
+          "isin": "IRX6X13T0006",
+          "pageUrl": "/industry/IRX6X13T0006"
+        },
+        {
+          "key": "سایر محصولات کانی غیرفلزی",
+          "value": 111111,
+          "isin": "IRX6X54T0006",
+          "pageUrl": "/industry/IRX6X54T0006"
+        },
+        {
+          "key": "محصولات غذایی و اشامیدنی به جز قند و شکر",
+          "value": 111111,
+          "isin": "IRX6X42T0006",
+          "pageUrl": "/industry/IRX6X42T0006"
+        },
+        {
+          "key": "استخراج زغال سنگ",
+          "value": 111111,
+          "isin": "IRX6X10T0006",
+          "pageUrl": "/industry/IRX6X10T0006"
+        },
+        {
+          "key": "خودرو و ساخت قطعات",
+          "value": 111111,
+          "isin": "IRX6X34T0006",
+          "pageUrl": "/industry/IRX6X34T0006"
+        },
+        {
+          "key": "قند و شکر",
+          "value": 111111,
+          "isin": "IRX6X38T0006",
+          "pageUrl": "/industry/IRX6X38T0006"
+        },
+        {
+          "key": "حمل ونقل، انبارداری و ارتباطات",
+          "value": 111111,
+          "isin": "IRX6X60T0006",
+          "pageUrl": "/industry/IRX6X60T0006"
+        },
+        {
+          "key": "ساخت دستگاه ها و وسایل ارتباطی",
+          "value": 111111,
+          "isin": "IRX6X32T0006",
+          "pageUrl": "/industry/IRX6X32T0006"
+        },
+        {
+          "key": "سایر واسطه گریهای مالی",
+          "value": 111111,
+          "isin": "IRX6X58T0006",
+          "pageUrl": "/industry/IRX6X58T0006"
+        },
+        {
+          "key": "انتشار، چاپ و تکثیر",
+          "value": 111111,
+          "isin": "IRX6X22T0006",
+          "pageUrl": "/industry/IRX6X22T0006"
+        },
+        {
+          "key": "محصولات کاغذی",
+          "value": 111111,
+          "isin": "IRX6X21T0006",
+          "pageUrl": "/industry/IRX6X21T0006"
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 111111,
+          "isin": "IRX6X27T0006",
+          "pageUrl": "/industry/IRX6X27T0006"
+        },
+        {
+          "key": "محصولات شیمیایی",
+          "value": 111111,
+          "isin": "IRX6X44T0006",
+          "pageUrl": "/industry/IRX6X44T0006"
+        },
+        {
+          "key": "ماشین الات و دستگاه های برقی",
+          "value": 111111,
+          "isin": "IRX6X31T0006",
+          "pageUrl": "/industry/IRX6X31T0006"
+        }
+      ],
+      "lastRatioValues": [
+        {
+          "key": "ساخت محصولات فلزی",
+          "isin": "IRX6X28T0006",
+          "pageUrl": "/industry/IRX6X28T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "مواد و محصولات دارویی",
+          "isin": "IRX6X43T0006",
+          "pageUrl": "/industry/IRX6X43T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "انبوه سازی، املاک و مستغلات",
+          "isin": "IRX6X70T0006",
+          "pageUrl": "/industry/IRX6X70T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "رایانه و فعالیت های وابسته به ان",
+          "isin": "IRX6X72T0006",
+          "pageUrl": "/industry/IRX6X72T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "ماشین الات و تجهیزات",
+          "isin": "IRX6X29T0006",
+          "pageUrl": "/industry/IRX6X29T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "فراورده های نفتی، کک و سوخت هسته ای",
+          "isin": "IRX6X23T0006",
+          "pageUrl": "/industry/IRX6X23T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "isin": "IRX6X13T0006",
+          "pageUrl": "/industry/IRX6X13T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "سایر محصولات کانی غیرفلزی",
+          "isin": "IRX6X54T0006",
+          "pageUrl": "/industry/IRX6X54T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "محصولات غذایی و اشامیدنی به جز قند و شکر",
+          "isin": "IRX6X42T0006",
+          "pageUrl": "/industry/IRX6X42T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "استخراج زغال سنگ",
+          "isin": "IRX6X10T0006",
+          "pageUrl": "/industry/IRX6X10T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "خودرو و ساخت قطعات",
+          "isin": "IRX6X34T0006",
+          "pageUrl": "/industry/IRX6X34T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "قند و شکر",
+          "isin": "IRX6X38T0006",
+          "pageUrl": "/industry/IRX6X38T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "حمل ونقل، انبارداری و ارتباطات",
+          "isin": "IRX6X60T0006",
+          "pageUrl": "/industry/IRX6X60T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "ساخت دستگاه ها و وسایل ارتباطی",
+          "isin": "IRX6X32T0006",
+          "pageUrl": "/industry/IRX6X32T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "سایر واسطه گریهای مالی",
+          "isin": "IRX6X58T0006",
+          "pageUrl": "/industry/IRX6X58T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "انتشار، چاپ و تکثیر",
+          "isin": "IRX6X22T0006",
+          "pageUrl": "/industry/IRX6X22T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "محصولات کاغذی",
+          "isin": "IRX6X21T0006",
+          "pageUrl": "/industry/IRX6X21T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "فلزات اساسی",
+          "isin": "IRX6X27T0006",
+          "pageUrl": "/industry/IRX6X27T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "محصولات شیمیایی",
+          "isin": "IRX6X44T0006",
+          "pageUrl": "/industry/IRX6X44T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "ماشین الات و دستگاه های برقی",
+          "isin": "IRX6X31T0006",
+          "pageUrl": "/industry/IRX6X31T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "سرمایه گذاریها",
+          "isin": "IRX6X56T0006",
+          "pageUrl": "/industry/IRX6X56T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "زراعت و خدمات وابسته",
+          "isin": "IRX6X01T0006",
+          "pageUrl": "/industry/IRX6X01T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "لاستیک و پلاستیک",
+          "isin": "IRX6X25T0006",
+          "pageUrl": "/industry/IRX6X25T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "شرکتهای چند رشته ای صنعتی",
+          "isin": "IRX6X39T0006",
+          "pageUrl": "/industry/IRX6X39T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "مخابرات",
+          "isin": "IRX6X64T0006",
+          "pageUrl": "/industry/IRX6X64T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "خدمات فنی و مهندسی",
+          "isin": "IRX6X74T0006",
+          "pageUrl": "/industry/IRX6X74T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "عرضه برق، گاز، بخارواب گرم",
+          "isin": "IRX6X40T0006",
+          "pageUrl": "/industry/IRX6X40T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "کاشی و سرامیک",
+          "isin": "IRX6X49T0006",
+          "pageUrl": "/industry/IRX6X49T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "محصولات چوبی",
+          "isin": "IRX6X20T0006",
+          "pageUrl": "/industry/IRX6X20T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "منسوجات",
+          "isin": "IRX6X17T0006",
+          "pageUrl": "/industry/IRX6X17T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی",
+          "isin": "IRX6X65T0006",
+          "pageUrl": "/industry/IRX6X65T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "ابزار پزشکی، اپتیگی و اندازه گیری",
+          "isin": "IRX6X33T0006",
+          "pageUrl": "/industry/IRX6X33T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "استخراج سایر معادن",
+          "isin": "IRX6X14T0006",
+          "pageUrl": "/industry/IRX6X14T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "استخراج نفت گاز و خدمات جنبی جز اکتشاف",
+          "isin": "IRX6X11T0006",
+          "pageUrl": "/industry/IRX6X11T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "دباغی، پرداخت چرم و ساخت انواع پاپوش",
+          "isin": "IRX6X19T0006",
+          "pageUrl": "/industry/IRX6X19T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "سیمان، اهک و گچ",
+          "isin": "IRX6X53T0006",
+          "pageUrl": "/industry/IRX6X53T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "isin": "IRX6X57T0006",
+          "pageUrl": "/industry/IRX6X57T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        },
+        {
+          "key": "اطلاعات و ارتباطات",
+          "isin": "IRX6X73T0006",
+          "pageUrl": "/industry/IRX6X73T0006",
+          "ptoE": -4.32,
+          "ptoS": 4.52,
+          "ptoB": 8.54,
+          "ptoD": 0.54,
+          "roe": 10,
+          "roa": 3.45,
+          "percentageOfLastProfit": 12,
+          "opMargin": 3.45,
+          "npMargin": 3.45,
+          "gpMargin": 3.45
+        }
+      ]
+    }
+  }

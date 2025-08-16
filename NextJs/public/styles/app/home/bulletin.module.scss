@@ -1,0 +1,28 @@
+@use '../shared/variables';
+@use './utility.module.scss';
+
+.bulletin {
+  padding: 2.5rem 0;
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+
+    img {
+      min-width: 100%;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    padding: 0.8125rem;
+
+    .row {
+      flex-direction: column-reverse;
+      gap: 2rem;
+    }
+
+    .label {
+      display: none;
+    }
+  }
+}

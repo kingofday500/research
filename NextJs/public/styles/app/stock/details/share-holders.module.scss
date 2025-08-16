@@ -1,0 +1,56 @@
+@use '../../shared/variables';
+
+.shareholders {
+  height: auto;
+  .wrapper_table {
+    display: flex;
+    flex-direction: column;
+    gap: 1.3846rem;
+  }
+  .ownership-table-container {
+    .ownership-table {
+      thead {
+        tr {
+          th {
+            &:first-child {
+              text-align: right !important;
+            }
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          td {
+            height: 2.5rem;
+
+            .count-change {
+              display: flex;
+              align-items: center;
+              white-space: nowrap;
+              justify-content: center;
+            }
+
+            &:first-child {
+              text-align: right !important;
+            }
+
+            svg {
+              vertical-align: middle;
+              margin-right: 0.3125rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .title {
+    font-size: 0.875rem;
+  }
+  @media (max-width: variables.$xl) {
+    .ownership-table-container {
+      max-height: 20.625rem;
+    }
+  }
+}

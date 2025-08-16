@@ -1,0 +1,31 @@
+@use '../../app/shared/variables' as v;
+
+.mobileCashFlow {
+    flex: 1;
+    height: auto;
+    width: calc(50% - 10px);
+    border: none;
+    border-radius: 0.5rem;
+    height: 151px;
+
+    .label {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .animationWrapper {
+        display: flex;
+        justify-content: space-between;
+        // justify-content: center;
+        align-items: center;
+    }
+
+    @media (min-width: v.$xl) {
+
+        display: none;
+
+    }
+}

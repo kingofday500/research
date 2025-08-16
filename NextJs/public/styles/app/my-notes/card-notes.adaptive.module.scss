@@ -1,0 +1,43 @@
+.wrapper {
+  direction: rtl;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  &:not(:last-child) {
+    border-bottom: solid 1px var(--border);
+  }
+  .main {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: calc(100% - 34px);
+    .icon {
+      border-radius: 50%;
+      border: solid 1px var(--border);
+    }
+    .texts {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: calc(100% - 40px);
+      .mainText {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        strong {
+          font-size: 14px;
+        }
+        time {
+          opacity: 50%;
+        }
+      }
+      p {
+        overflow-x: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        margin: 0;
+      }
+    }
+  }
+}

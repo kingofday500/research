@@ -1,0 +1,9 @@
+.upDownArrow {
+  display: inline-flex;
+  
+  span {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+}

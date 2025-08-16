@@ -1,0 +1,14 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJZCI6ImY2N2FmNjgxLTFlN2EtNDhiZS1hMjI0LTJkZDRjNTZmNGZiZCIsIlVzZXJOYW1lIjoiIiwiRW1haWwiOiIiLCJuYmYiOjE2OTg4NDIwNDksImV4cCI6MTY5ODg4NTI0OSwiaWF0IjoxNjk4ODQyMDQ5LCJpc3MiOiJNeVdlYnNpdGUiLCJhdWQiOiJNeVdlYnNpdGUifQ.VY42Eci2bBYcpJbZVRPRIpkmZ5ECyNu1H7i-NJCZ9bQ",
+    "userId": "f67af681-1e7a-48be-a224-2dd4c56f4fbd",
+    "firstName": "محمد",
+    "lastName": "رضایی",
+    "email": "",
+    "message": "---",
+    "expireDateTime": "2024-01-07T22:46:39.781275+03:30"
+  }
+}

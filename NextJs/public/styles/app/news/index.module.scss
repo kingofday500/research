@@ -1,0 +1,71 @@
+@use "../shared/variables";
+
+// @import "./overview";
+.news-page {
+  .hot-news-container {
+    :global {
+      .row {
+        height: 100%;
+      }
+    }
+
+    .news-img {
+      img {
+        max-width: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 6px;
+
+        @media (max-width: variables.$xs) {
+          height: 100%;
+        }
+      }
+    }
+
+    .info {
+      position: relative;
+      height: 100%;
+    }
+
+    .news-col-bottom {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: flex-end;
+      position: absolute;
+      bottom: 0;
+
+      @media (max-width: variables.$xs) {
+        position: relative;
+      }
+
+      .date {
+        direction: ltr;
+      }
+
+      .source {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 5px;
+
+        a {
+          text-decoration: none;
+          color: var(--text);
+        }
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+  }
+
+}
+
+
+// @import "../shared/contents";
+// @import "../shared/content-side-list";
+//@import "../shared/per-page";

@@ -1,0 +1,8 @@
+@use '../shared/variables';
+.mutualScreener {
+  @media (max-width: variables.$xl) {
+    :global(.grid) {
+      height: calc(100dvh - 300px) !important;
+    }
+  }
+}

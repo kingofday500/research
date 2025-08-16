@@ -1,0 +1,1843 @@
+{
+  "pageProps": {
+    "pageTitle": "لیست سهام بازار بورس | ریسرچ آگاه",
+    "pageDescription": "صفحه غربالگر سهام ریسرچ آگاه امکان مشاهده لیست، مقایسه و فیلتر سهام (نماد های) بازار بورس براساس پارامترهای مهم را فراهم کرده است.",
+    "pageCanonicalUrl": "https://betaresearch.agah.com/stock/screener",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "columns": [
+      {
+        "id": 1,
+        "mainPageOrder": 0,
+        "name": "Symbol",
+        "title": "نام نماد",
+        "filterTitle": "نام نماد",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "pinned": "right",
+        "minWidth": 250,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 2,
+        "name": "Icon",
+        "title": "آیکن",
+        "filterTitle": "آیکن",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 3,
+        "name": "CompanyName",
+        "title": " نام شرکت",
+        "filterTitle": " نام شرکت",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 11,
+        "name": "Affect",
+        "title": "تاثیر در شاخص",
+        "filterTitle": "تاثیر در شاخص ",
+        "filterOrder": 0,
+        "categoryId": 1,
+        "filterType": 0,
+        "data": [0, null],
+        "dataType": 24,
+        "dataTypeParams": [80],
+        "minWidth": 97,
+        "pushEventName": "",
+        "isSortAbsolute": true,
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 13,
+        "name": "Eps",
+        "title": "EPS",
+        "filterTitle": "EPS",
+        "filterOrder": 0,
+        "filterType": 2,
+        "data": {},
+        "dataType": 16,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 24,
+        "name": "PageUrl",
+        "title": "آدرس صفحه",
+        "filterTitle": "آدرس صفحه",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 51,
+        "name": "HightThresholdPercent",
+        "title": "   دامنه نوسان بالا",
+        "filterTitle": "دامنه نوسان",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 52,
+        "name": "GpMargin",
+        "title": "حاشیه سود ناخالص",
+        "filterTitle": "حاشیه سود ناخالص",
+        "filterOrder": 0,
+        "categoryId": 5,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 53,
+        "name": "NpMargin",
+        "title": "حاشیه سود خالص",
+        "filterTitle": "حاشیه سود خالص",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 110,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 54,
+        "name": "OpMargin",
+        "title": "حاشیه سود عملیاتی",
+        "filterTitle": "حاشیه سود عملیاتی",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 56,
+        "name": "ReturnOf7DaysAgo",
+        "title": "1 هفته",
+        "filterTitle": "بازده هفته",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 57,
+        "name": "ReturnOf30DaysAgo",
+        "title": "1 ماه",
+        "filterTitle": "بازده ماه",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 58,
+        "name": "ReturnOf90DaysAgo",
+        "title": "3 ماه",
+        "filterTitle": "بازده 3 ماه",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 59,
+        "name": "ReturnOf180DaysAgo",
+        "title": "6 ماه",
+        "filterTitle": "بازده 6 ماه",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 60,
+        "name": "ReturnOf365DaysAgo",
+        "title": "1 سال",
+        "filterTitle": "بازده 1 سال",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 61,
+        "name": "ReturnOf3YearsAgo",
+        "title": "3 سال",
+        "filterTitle": "بازده 3 سال",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 63,
+        "name": "InstrumentIsin",
+        "title": "آیزین",
+        "filterTitle": "آیزین",
+        "filterOrder": 0,
+        "filterType": -1,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 65,
+        "name": "NullValue",
+        "title": "نال",
+        "filterTitle": "نال",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": true
+      },
+      {
+        "id": 66,
+        "name": "MarketPositionName",
+        "title": "نام نماد",
+        "filterTitle": "بازار",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 17,
+        "dataTypeParams": [2, 3, 24, 1, 65, 67, 69],
+        "minWidth": 250,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 67,
+        "name": "MarketPositionColor",
+        "title": "رنگ",
+        "filterTitle": "رنگ",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 69,
+        "name": "ShortStatusTitle",
+        "title": "وضعیت نماد",
+        "filterTitle": "وضعیت نماد",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 70,
+        "name": "IsSuspiciousString",
+        "title": "آیا حجم مشکوک است؟",
+        "filterTitle": "آیا حجم مشکوک دارد ؟",
+        "filterOrder": 0,
+        "filterType": 11,
+        "categoryId": 1,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 79,
+        "unit": "%",
+        "name": "ReturnPercent",
+        "title": "درصد بازده",
+        "filterTitle": "درصد بازده",
+        "filterOrder": 0,
+        "suffix": "%",
+        "filterType": 0,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 80,
+        "name": "MarketName",
+        "title": "مارکت",
+        "filterTitle": "مارکت",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 82,
+        "name": "OwnershipChangePercentage",
+        "title": "جابجایی مالکیتی",
+        "filterTitle": "جابجایی مالکیتی",
+        "filterOrder": 0,
+        "categoryId": 1,
+        "filterType": 2,
+        "data": [0, 100],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 83,
+        "name": "VolumeAvg30Days",
+        "title": "حجم به میانگین 30 روز",
+        "filterTitle": "حجم به میانگین 30 روز",
+        "filterOrder": 0,
+        "categoryId": 1,
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 26,
+        "dataTypeParams": [70],
+        "minWidth": 150,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 92,
+        "name": "LowThresholdPercent",
+        "title": "   دامنه نوسان پایین",
+        "filterTitle": "   دامنه نوسان پایین",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 99,
+        "name": "BuyUrl",
+        "title": " ",
+        "filterTitle": "لینک خرید",
+        "filterOrder": 0,
+        "filterType": 0,
+        "data": {},
+        "dataType": 30,
+        "dataTypeParams": [],
+        "minWidth": 110,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": true
+      },
+      {
+        "id": 81,
+        "name": "IsOkToTrade",
+        "title": "سهم های مجاز",
+        "filterTitle": "سهم های مجاز",
+        "filterOrder": 100,
+        "categoryId": 1,
+        "filterType": 0,
+        "data": [
+          {
+            "Key": true,
+            "Value": "فقط سهم های مجاز به معامله"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 9,
+        "unit": "",
+        "name": "TradeCapital",
+        "title": " ارزش معاملات",
+        "filterTitle": " ارزش معاملات",
+        "filterOrder": 110,
+        "categoryId": 1,
+        "suffix": "میلیون ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "TotalTradeValue",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 5,
+        "mainPageOrder": 1,
+        "name": "LastPriceChangePercent",
+        "title": "آخرین قیمت و درصد",
+        "filterTitle": "درصد آخرین قیمت",
+        "filterOrder": 120,
+        "categoryId": 1,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [-100, 100],
+        "dataType": 18,
+        "dataTypeParams": [4, 51, 92],
+        "minWidth": 130,
+        "pushEventName": "StockLastPrice",
+        "pushEventProp": "LastPriceChangePercent",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 7,
+        "name": "ClosingPriceTodayChangePercent",
+        "title": "قیمت پایانی و درصد",
+        "filterTitle": "درصد قیمت پایانی",
+        "filterOrder": 125,
+        "categoryId": 1,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [-100, 100],
+        "dataType": 19,
+        "dataTypeParams": [6],
+        "minWidth": 130,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "ClosePriceChangePercent",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 8,
+        "name": "TradeQuantity",
+        "title": "حجم معاملات",
+        "filterTitle": "حجم معاملات",
+        "filterOrder": 130,
+        "categoryId": 1,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "TradesQuantity",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "سهم",
+        "isFixed": false
+      },
+      {
+        "id": 12,
+        "name": "IndicatorAction",
+        "title": "وضعیت تکنیکال",
+        "filterTitle": "وضعیت تکنیکال",
+        "filterOrder": 135,
+        "categoryId": 1,
+        "filterType": 15,
+        "data": [
+          {
+            "Key": 1,
+            "Value": "خرید قدرتمند",
+            "Color": "#00a97f"
+          },
+          {
+            "Key": 2,
+            "Value": "خرید",
+            "Color": "#00a97f"
+          },
+          {
+            "Key": 0,
+            "Value": "خنثی",
+            "Color": ""
+          },
+          {
+            "Key": -1,
+            "Value": "فروش",
+            "Color": "#f7525f"
+          },
+          {
+            "Key": -2,
+            "Value": "فروش قدرتمند",
+            "Color": "#f7525f"
+          }
+        ],
+        "dataType": 15,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 4,
+        "mainPageOrder": 1,
+        "name": "LastPrice",
+        "title": "آخرین قیمت و درصد",
+        "filterTitle": "آخرین قیمت ",
+        "filterOrder": 190,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 19,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "StockLastPrice",
+        "pushEventProp": "LastPrice",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 10,
+        "name": "TradeCount",
+        "title": "تعداد معاملات",
+        "filterTitle": "تعداد معاملات",
+        "filterOrder": 190,
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 3,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "TradesNumber",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 71,
+        "mainPageOrder": 1,
+        "name": "LastPriceChangePercent2",
+        "title": "%آخرین قیمت",
+        "filterTitle": "درصد آخرین قیمت",
+        "filterOrder": 190,
+        "categoryId": 1,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 72,
+        "mainPageOrder": 1,
+        "name": "ClosingPriceTodayChangePercent2",
+        "title": "%قیمت پایانی",
+        "filterTitle": "درصد قیمت پایانی",
+        "filterOrder": 190,
+        "categoryId": 1,
+        "suffix": "%",
+        "filterType": 0,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 73,
+        "name": "ClosingPriceToday2",
+        "title": "قیمت پایانی",
+        "filterTitle": "قیمت پایانی",
+        "filterOrder": 190,
+        "categoryId": 1,
+        "suffix": "",
+        "filterType": 0,
+        "data": [0, null],
+        "dataType": 1,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "ClosePrice",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 6,
+        "name": "ClosingPriceToday",
+        "title": "قیمت پایانی و درصد",
+        "filterTitle": "قیمت پایانی",
+        "filterOrder": 191,
+        "categoryId": 1,
+        "suffix": "ریال",
+        "filterType": 0,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "StockClosePrice",
+        "pushEventProp": "ClosePrice",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 77,
+        "name": "Return",
+        "title": "بازده",
+        "filterTitle": "بازده",
+        "filterOrder": 310,
+        "categoryId": 3,
+        "suffix": "%",
+        "filterType": 16,
+        "data": [
+          {
+            "Key": "ReturnOf7DaysAgo",
+            "Value": "بازده هفته"
+          },
+          {
+            "Key": "ReturnOf30DaysAgo",
+            "Value": "بازده ماه"
+          },
+          {
+            "Key": "ReturnOf90DaysAgo",
+            "Value": "بازده 3 ماه"
+          },
+          {
+            "Key": "ReturnOf180DaysAgo",
+            "Value": "بازده 6 ماه"
+          },
+          {
+            "Key": "ReturnOf365DaysAgo",
+            "Value": "بازده 1 سال"
+          },
+          {
+            "Key": "ReturnOf3YearsAgo",
+            "Value": "بازده 3 سال"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 14,
+        "name": "PToE",
+        "title": "P/E ttm",
+        "filterTitle": "P/E ttm",
+        "filterOrder": 500,
+        "categoryId": 5,
+        "filterType": 2,
+        "data": {},
+        "dataType": 16,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 15,
+        "name": "PToS",
+        "title": "P/S ttm",
+        "filterTitle": "P/S ttm",
+        "filterOrder": 510,
+        "categoryId": 5,
+        "filterType": 2,
+        "data": {},
+        "dataType": 16,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 16,
+        "name": "PToB",
+        "title": "P/B",
+        "filterTitle": "P/B",
+        "filterOrder": 520,
+        "categoryId": 5,
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 16,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 17,
+        "name": "PToD",
+        "title": "P/D",
+        "filterTitle": "P/D",
+        "filterOrder": 530,
+        "categoryId": 5,
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 16,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 18,
+        "name": "Roe",
+        "title": "ROE",
+        "filterTitle": "ROE",
+        "filterOrder": 540,
+        "categoryId": 5,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 19,
+        "name": "Roa",
+        "title": "ROA",
+        "filterTitle": "ROA",
+        "filterOrder": 550,
+        "categoryId": 5,
+        "suffix": "%",
+        "filterType": 2,
+        "data": {},
+        "dataType": 7,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 20,
+        "unit": "(سهم)",
+        "name": "IndividualBuyQuantity",
+        "title": "حجم خرید حقیقی ",
+        "filterTitle": "حجم خرید حقیقی",
+        "filterOrder": 600,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 21,
+        "unit": "(حجم)",
+        "name": "IndividualBuyPercentage",
+        "title": "% خرید حقیقی ",
+        "filterTitle": "درصد <span class=\"green\">خرید</span> حقیقی",
+        "filterOrder": 610,
+        "categoryId": 6,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [0, 100],
+        "dataType": 20,
+        "dataTypeParams": [20],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 22,
+        "unit": "(سهم)",
+        "name": "IndividualSellQuantity",
+        "title": "حجم فروش حقیقی",
+        "filterTitle": "حجم فروش حقیقی",
+        "filterOrder": 610,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 26,
+        "name": "CorporationBuyQuantity",
+        "title": "حجم خرید حقوقی ",
+        "filterTitle": "حجم خرید حقوقی ",
+        "filterOrder": 620,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 30,
+        "name": "IndividualBuyCapital",
+        "title": "ارزش خرید حقیقی",
+        "filterTitle": "ارزش <span class=\"green\">خرید</span> حقیقی",
+        "filterOrder": 620,
+        "categoryId": 6,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 23,
+        "unit": "(حجم)",
+        "name": "IndividualSellPercentage",
+        "title": "% فروش حقیقی ",
+        "filterTitle": "درصد <span class=\"red\">فروش</span> حقیقی",
+        "filterOrder": 630,
+        "categoryId": 6,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [0, 100],
+        "dataType": 20,
+        "dataTypeParams": [22],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 28,
+        "name": "CorporationSellQuantity",
+        "title": "حجم فروش حقوقی ",
+        "filterTitle": "حجم فروش حقوقی ",
+        "filterOrder": 630,
+        "suffix": "سهم",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 31,
+        "name": "IndividualSellCapital",
+        "title": "ارزش فروش حقیقی",
+        "filterTitle": "ارزش <span class=\"red\">فروش</span> حقیقی",
+        "filterOrder": 640,
+        "categoryId": 6,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 27,
+        "unit": "(حجم)",
+        "name": "CorporationBuyPercentage",
+        "title": "% خرید حقوقی",
+        "filterTitle": " درصد <span class=\"green\">خرید</span> حقوقی ",
+        "filterOrder": 650,
+        "categoryId": 6,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [0, 100],
+        "dataType": 20,
+        "dataTypeParams": [26],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 32,
+        "name": "CorporationBuyCapital",
+        "title": "ارزش خرید حقوقی",
+        "filterTitle": "ارزش <span class=\"green\">خرید</span> حقوقی",
+        "filterOrder": 660,
+        "categoryId": 6,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 29,
+        "unit": "(حجم)",
+        "name": "CorporationSellPercentage",
+        "title": "% فروش حقوقی ",
+        "filterTitle": "درصد <span class=\"red\">فروش</span> حقوقی ",
+        "filterOrder": 670,
+        "categoryId": 6,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [0, 100],
+        "dataType": 20,
+        "dataTypeParams": [28],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 33,
+        "name": "CorporationSellCapital",
+        "title": "ارزش فروش حقوقی",
+        "filterTitle": "ارزش <span class=\"red\">فروش</span> حقوقی",
+        "filterOrder": 680,
+        "categoryId": 6,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 130,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 34,
+        "name": "MaximumCashFlow",
+        "title": "خالص ورود و خروج پول",
+        "filterTitle": "خالص ورود و خروج پول",
+        "filterOrder": 705,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": {},
+        "dataType": 29,
+        "dataTypeParams": [],
+        "minWidth": 190,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 36,
+        "name": "IndividualBuyPerCapita",
+        "title": "سرانه خرید",
+        "filterTitle": "سرانه خرید",
+        "filterOrder": 710,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": {},
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 37,
+        "name": "IndividualSellPerCapita",
+        "title": " سرانه فروش",
+        "filterTitle": " سرانه فروش",
+        "filterOrder": 720,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": {},
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 38,
+        "name": "CustomerPowerByFormula",
+        "title": "قدرت خرید",
+        "filterTitle": "قدرت خرید",
+        "filterOrder": 730,
+        "categoryId": 7,
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 4,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 35,
+        "name": "IndividualBuyMinusSellPerCapital",
+        "title": "خالص خرید هر حقیقی",
+        "filterTitle": "خالص خرید هر حقیقی",
+        "filterOrder": 740,
+        "categoryId": 7,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": {},
+        "dataType": 29,
+        "dataTypeParams": [],
+        "minWidth": 140,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 39,
+        "name": "MarketCode",
+        "title": " بازار",
+        "filterTitle": " بازار",
+        "filterOrder": 800,
+        "categoryId": 8,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": 1,
+            "Value": "بورس"
+          },
+          {
+            "Key": 2,
+            "Value": "فرابورس"
+          },
+          {
+            "Key": 4,
+            "Value": "پایه فرابورس"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 40,
+        "name": "IndustryCode",
+        "title": "زمینه فعالیت",
+        "filterTitle": "زمینه فعالیت",
+        "filterOrder": 810,
+        "categoryId": 8,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": "Consumer Discretionary",
+            "Value": "مصرفی دوره ای"
+          },
+          {
+            "Key": "Health care",
+            "Value": "بهداشتی"
+          },
+          {
+            "Key": "Materials",
+            "Value": "مواد پایه"
+          },
+          {
+            "Key": "Consumer Staples",
+            "Value": "مصرفی غیردوره ای"
+          },
+          {
+            "Key": "Information Technology",
+            "Value": "تکنولوژی"
+          },
+          {
+            "Key": "financials",
+            "Value": "خدمات مالی"
+          },
+          {
+            "Key": "Real state",
+            "Value": "املاک و مستغلات"
+          },
+          {
+            "Key": "Utilities",
+            "Value": "خدمات رفاهی"
+          },
+          {
+            "Key": "industrials",
+            "Value": "صنعتی"
+          },
+          {
+            "Key": "Communication Services",
+            "Value": "خدمات ارتباطی"
+          },
+          {
+            "Key": "Energy",
+            "Value": "انرژی"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 41,
+        "name": "SectorCode",
+        "title": "صنعت",
+        "filterTitle": "صنعت",
+        "filterOrder": 820,
+        "categoryId": 8,
+        "filterType": 3,
+        "data": [
+          {
+            "Key": "55",
+            "Value": "هتل و رستوران"
+          },
+          {
+            "Key": "43",
+            "Value": "مواد و محصولات دارویی"
+          },
+          {
+            "Key": "53",
+            "Value": "سیمان، اهک و گچ"
+          },
+          {
+            "Key": "27",
+            "Value": "فلزات اساسی"
+          },
+          {
+            "Key": "49",
+            "Value": "کاشی و سرامیک"
+          },
+          {
+            "Key": "44",
+            "Value": "محصولات شیمیایی"
+          },
+          {
+            "Key": "72",
+            "Value": "رایانه و فعالیت های وابسته به ان"
+          },
+          {
+            "Key": "54",
+            "Value": "سایر محصولات کانی غیرفلزی"
+          },
+          {
+            "Key": "29",
+            "Value": "ماشین الات و تجهیزات"
+          },
+          {
+            "Key": "66",
+            "Value": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی"
+          },
+          {
+            "Key": "73",
+            "Value": "اطلاعات و ارتباطات"
+          },
+          {
+            "Key": "56",
+            "Value": "سرمایه گذاریها"
+          },
+          {
+            "Key": "34",
+            "Value": "خودرو و ساخت قطعات"
+          },
+          {
+            "Key": "28",
+            "Value": "ساخت محصولات فلزی"
+          },
+          {
+            "Key": "13",
+            "Value": "استخراج کانه های فلزی"
+          },
+          {
+            "Key": "39",
+            "Value": "شرکتهای چند رشته ای صنعتی"
+          },
+          {
+            "Key": "25",
+            "Value": "لاستیک و پلاستیک"
+          },
+          {
+            "Key": "70",
+            "Value": "انبوه سازی، املاک و مستغلات"
+          },
+          {
+            "Key": "67",
+            "Value": "فعالیتهای کمکی به نهادهای مالی واسط"
+          },
+          {
+            "Key": "42",
+            "Value": "محصولات غذایی و اشامیدنی به جز قند و شکر"
+          },
+          {
+            "Key": "40",
+            "Value": "عرضه برق، گاز، بخارواب گرم"
+          },
+          {
+            "Key": "57",
+            "Value": "بانکها و موسسات اعتباری"
+          },
+          {
+            "Key": "20",
+            "Value": "محصولات چوبی"
+          },
+          {
+            "Key": "38",
+            "Value": "قند و شکر"
+          },
+          {
+            "Key": "19",
+            "Value": "دباغی، پرداخت چرم و ساخت انواع پاپوش"
+          },
+          {
+            "Key": "60",
+            "Value": "حمل ونقل، انبارداری و ارتباطات"
+          },
+          {
+            "Key": "64",
+            "Value": "مخابرات"
+          },
+          {
+            "Key": "11",
+            "Value": "استخراج نفت گاز و خدمات جنبی جز اکتشاف"
+          },
+          {
+            "Key": "31",
+            "Value": "ماشین الات و دستگاه های برقی"
+          },
+          {
+            "Key": "21",
+            "Value": "محصولات کاغذی"
+          },
+          {
+            "Key": "01",
+            "Value": "زراعت و خدمات وابسته"
+          },
+          {
+            "Key": "58",
+            "Value": "سایر واسطه گریهای مالی"
+          },
+          {
+            "Key": "74",
+            "Value": "خدمات فنی و مهندسی"
+          },
+          {
+            "Key": "17",
+            "Value": "منسوجات"
+          },
+          {
+            "Key": "23",
+            "Value": "فراورده های نفتی، کک و سوخت هسته ای"
+          },
+          {
+            "Key": "47",
+            "Value": "خرده فروشی،باستثنای وسایل نقلیه موتوری"
+          },
+          {
+            "Key": "22",
+            "Value": "انتشار، چاپ و تکثیر"
+          },
+          {
+            "Key": "32",
+            "Value": "ساخت دستگاه ها و وسایل ارتباطی"
+          },
+          {
+            "Key": "14",
+            "Value": "استخراج سایر معادن"
+          },
+          {
+            "Key": "10",
+            "Value": "استخراج زغال سنگ"
+          },
+          {
+            "Key": "45",
+            "Value": "پیمانکاری صنعتی"
+          },
+          {
+            "Key": "26",
+            "Value": "تولید محصولات کامپیوتری الکترونیکی ونوری"
+          },
+          {
+            "Key": "61",
+            "Value": "حمل و نقل آبی"
+          },
+          {
+            "Key": "50",
+            "Value": "تجارت عمده وخرده فروشی وسایط نقلیه موتور"
+          },
+          {
+            "Key": "93",
+            "Value": "فعالیتهای فرهنگی و ورزشی"
+          },
+          {
+            "Key": "90",
+            "Value": "فعالیت های هنری، سرگرمی و خلاقانه"
+          },
+          {
+            "Key": "71",
+            "Value": "فعالیت مهندسی، تجزیه، تحلیل و ازمایش فنی"
+          },
+          {
+            "Key": "46",
+            "Value": "تجارت عمده فروشی به جز وسایل نقلیه موتور"
+          }
+        ],
+        "dataType": 10,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 43,
+        "name": "ScaleId",
+        "title": "مقیاس",
+        "filterTitle": "مقیاس",
+        "filterOrder": 830,
+        "categoryId": 8,
+        "filterType": 4,
+        "data": [
+          {
+            "Key": 1,
+            "Value": "بزرگ"
+          },
+          {
+            "Key": 0,
+            "Value": "متوسط"
+          },
+          {
+            "Key": -1,
+            "Value": "کوچک"
+          }
+        ],
+        "dataType": 0,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      },
+      {
+        "id": 42,
+        "name": "MarketCapital",
+        "title": " ارزش بازار (مقیاس)",
+        "filterTitle": " ارزش بازار",
+        "filterOrder": 840,
+        "categoryId": 8,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 25,
+        "dataTypeParams": [43],
+        "minWidth": 130,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 55,
+        "name": "FloatingStockCapital",
+        "title": "ارزش شناور",
+        "filterTitle": "ارزش شناور",
+        "filterOrder": 870,
+        "categoryId": 8,
+        "suffix": "ریال",
+        "filterType": 2,
+        "data": [0, null],
+        "dataType": 23,
+        "dataTypeParams": [],
+        "minWidth": 125,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "ریال",
+        "isFixed": false
+      },
+      {
+        "id": 74,
+        "name": "FloatingStocksPercent",
+        "title": " % شناور",
+        "filterTitle": "درصد شناور",
+        "filterOrder": 880,
+        "categoryId": 8,
+        "suffix": "%",
+        "filterType": 1,
+        "data": [0, 100],
+        "dataType": 27,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": " ",
+        "pushEventProp": " ",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": " ",
+        "isFixed": false
+      },
+      {
+        "id": 91,
+        "name": "SessionTime",
+        "title": "رویداد پیشرو",
+        "filterTitle": "رویداد پیشرو",
+        "filterOrder": 890,
+        "categoryId": 8,
+        "filterType": 11,
+        "data": [
+          {
+            "Key": true,
+            "Value": "دارد"
+          },
+          {
+            "Key": false,
+            "Value": "ندارد"
+          }
+        ],
+        "dataType": 8,
+        "dataTypeParams": [],
+        "minWidth": 97,
+        "pushEventName": "",
+        "pushEventProp": "",
+        "disabled": false,
+        "disabledFilters": [],
+        "tooltip": "",
+        "isFixed": false
+      }
+    ],
+    "categories": [
+      {
+        "id": 1,
+        "title": "نبض بازار "
+      },
+      {
+        "id": 3,
+        "title": "بازدهی"
+      },
+      {
+        "id": 5,
+        "title": "بنیادی"
+      },
+      {
+        "id": 6,
+        "title": "حقیقی و حقوقی"
+      },
+      {
+        "id": 7,
+        "title": "معاملات حقیقی"
+      },
+      {
+        "id": 8,
+        "title": "اطلاعات پایه"
+      }
+    ],
+    "groups": [
+      {
+        "columns": [66, 5, 7, 8, 83, 9, 10, 82, 11, 12, 99],
+        "title": "نبض بازار",
+        "id": 1
+      },
+      {
+        "columns": [66, 71, 72, 56, 57, 58, 59, 60, 61, 99],
+        "title": "بازدهی",
+        "id": 2
+      },
+      {
+        "columns": [66, 73, 13, 14, 15, 16, 17, 18, 19, 52, 54, 53, 99],
+        "title": "بنیادی",
+        "id": 3
+      },
+      {
+        "columns": [66, 21, 23, 27, 29, 30, 31, 32, 33, 99],
+        "title": "حقیقی و حقوقی",
+        "id": 4
+      },
+      {
+        "columns": [66, 34, 36, 37, 38, 35, 99],
+        "title": "معاملات حقیقی",
+        "id": 5
+      },
+      {
+        "columns": [66, 39, 40, 41, 42, 55, 74, 43, 45, 91, 99],
+        "title": "اطلاعات پایه",
+        "id": 6
+      }
+    ],
+    "strategies": [],
+    "typeFilter": {
+      "title": "مقیاس",
+      "data": [
+        {
+          "label": "سهم بزرگ",
+          "preDefinedValues": [
+            {
+              "columnId": 43,
+              "value": "[\"1\"]"
+            }
+          ],
+          "count": 157
+        },
+        {
+          "label": "سهم متوسط",
+          "preDefinedValues": [
+            {
+              "columnId": 43,
+              "value": "[\"0\"]"
+            }
+          ],
+          "count": 472
+        },
+        {
+          "label": "سهم کوچک",
+          "preDefinedValues": [
+            {
+              "columnId": 43,
+              "value": "[\"-1\"]"
+            }
+          ],
+          "count": 155
+        }
+      ]
+    }
+  }
+}

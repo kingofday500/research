@@ -1,0 +1,164 @@
+@use '../../shared/variables';
+ .compare_landing {
+     h3 {
+      font-size: 3rem;
+      font-weight: 900;
+      white-space: pre-line;
+    }
+     .big_btn {
+    min-width: 9.375rem;
+    margin-top: 0.9375rem;
+  }
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-height: 38.75rem;
+    max-width: 90rem;
+    margin: auto;
+
+    .details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .content {
+      // background-color: rgba(255, 255, 255, 1);
+      height: 42.25rem;
+      position: relative;
+
+      .floating_box {
+        border-radius: 1rem;
+        box-shadow: 0rem 0.0914rem 0.4573rem 0rem rgba(0, 0, 0, 0.2);
+
+        &.transparent {
+          box-shadow: unset;
+          border: none;
+        }
+
+        &.no_side_padding {
+          padding: 1rem 0;
+        }
+
+        .item {
+          align-items: center;
+          background-color: var(--bg);
+          border-radius: 1.5625rem;
+          display: flex;
+          flex-direction: column;
+          gap: 1rem;
+          justify-content: center;
+          position: relative;
+
+          h5 {
+            font-weight: 700;
+            color: var(--text);
+          }
+
+          :global {
+            .list {
+              li {
+                padding: 0.5rem 0.25rem;
+                font-size: 0.625rem;
+              }
+            }
+          }
+
+          .arrow_container {
+            position: absolute;
+
+            &.portfo {
+              left: -3.4375rem;
+              top: -1.25rem;
+            }
+
+            &.compare {
+              left: -3.125rem;
+              top: 1.25rem;
+            }
+          }
+        }
+      }
+
+      @mixin ripple($duration, $delay) {
+        opacity: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        content: '';
+        height: 100%;
+        width: 100%;
+        background: #f3f3f3;
+        border-radius: 1.25rem;
+        animation-name: ripple;
+        animation-duration: $duration;
+        animation-delay: $delay;
+        animation-iteration-count: infinite;
+        animation-timing-function: cubic-bezier(0.65, 0, 0.34, 1);
+        z-index: -1;
+      }
+
+      @keyframes ripple {
+        from {
+          opacity: 1;
+          transform: scale3d(0.75, 0.75, 1);
+        }
+
+        to {
+          opacity: 0;
+          transform: scale3d(2, 2, 1);
+        }
+      }
+
+      .box_shadow {
+        box-shadow: 0.1875rem -0.1875rem 1.875rem 0rem rgba(0, 0, 0, 0.25);
+        transform: scale(0);
+        opacity: 0;
+        transition: all 0.25s;
+        border-radius: 1.25rem;
+        position: absolute;
+        left: 22.375rem;
+        top: 16.625rem;
+
+        .safe_card {
+          padding: 1.875rem 1.75rem;
+          background: var(--bg);
+          border-radius: 1.25rem;
+          position: relative;
+
+          &::after {
+            @include ripple(1.5s, 0s);
+          }
+        }
+
+        &.hovered {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    }
+
+    @media (max-width: variables.$xl) {
+      min-height: auto;
+
+      :global {
+        .col {
+          display: flex;
+          flex-flow: column;
+          align-items: center;
+          gap: 1.5rem;
+        }
+      }
+
+      h3 {
+        text-align: center;
+      }
+
+    }
+  }

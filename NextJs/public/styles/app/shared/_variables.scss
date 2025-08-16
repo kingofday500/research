@@ -1,0 +1,94 @@
+$xs: 576px;
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1200px;
+$xxl: 1600px;
+@mixin vScroll($width:0.375rem) {
+  overflow-y: auto;
+  scrollbar-color: var(--disabledBorder) transparent;
+  scrollbar-width: thin; /* For Firefox */
+  &::-webkit-scrollbar {
+    width: $width!important;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent!important;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: var(--disabledBorder)!important;
+    border-radius: 0.1875rem!important;
+    width: $width!important;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: var(--gray)!important;
+  }
+
+  &::-moz-scrollbar {
+    width: $width!important;
+  }
+
+  /* Handle */
+  &::-moz-scrollbar-thumb {
+    background: var(--disabledBorder)!important;
+    border-radius: 0.1875rem!important;
+    width: $width!important;
+  }
+
+  /* Handle on hover */
+  &::-moz-scrollbar-thumb:hover {
+    background: var(--gray)!important;
+  }
+}
+@mixin hScroll($heigth:0.375rem) {
+  scrollbar-color: var(--disabledBorder) transparent;
+  scrollbar-width: thin; /* For Firefox */
+  &::-webkit-scrollbar {
+    height: $heigth;
+    margin-bottom: 0.3125rem;
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: transparent;
+    margin-bottom: 0.3125rem;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--disabledBorder);
+    border-radius: 0.1875rem;
+    height: $heigth;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: var(--gray);
+  }
+
+  &::-moz-scrollbar {
+    height: 0.375rem;
+    margin-bottom: 0.3125rem;
+  }
+
+  &::-moz-scrollbar-thumb {
+    background: var(--disabledBorder);
+    border-radius: 0.1875rem;
+    height: $heigth;
+  }
+
+  &::-moz-scrollbar-thumb:hover {
+    background: var(--gray);
+  }
+}
+@mixin hideScrollBar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+
+  /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

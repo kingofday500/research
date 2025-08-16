@@ -1,0 +1,136 @@
+{
+  "pageProps": {
+    "pageTitle": "صندوق سرمایه گذاری سهامی اهرمی شتاب آگاه (ممتاز) | ریسرچ آگاه\r\n",
+    "pageDescription": "سرمایه گذاری بر روی صندوق سهامی اهرمی شتاب آگاه (ممتاز) و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+    "pageCanonicalUrl": "https://research.agah.com/fund/etf/leverage/14012255020_A01",
+    "pageNotification": "",
+    "heading": ""
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "محصولات شیمیایی",
+          "value": 17.16
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 11.97
+        },
+        {
+          "key": "سرمایه گذاریها",
+          "value": 7.72
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 7.54
+        },
+        {
+          "key": "حمل ونقل، انبارداری و ارتباطات",
+          "value": 6.43
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 91.24
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 7.75
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 1
+        }
+      ],
+      "lastStockHoldersAsKeyValue": [
+        {
+          "key": "ETFكدرزروصندوقهاي سرمايه گذاري قابل معامله",
+          "value": 27.93
+        },
+        {
+          "key": "شخص حقيقي",
+          "value": 2.79
+        },
+        {
+          "key": "PRXسبد-شرك58163--شرك79350-",
+          "value": 1.39
+        },
+        {
+          "key": "صندوق سرمايه گذاري صندوق درصندوق صنم",
+          "value": 1.21
+        },
+        {
+          "key": "شركت سرمايه گذاري ارشك -سهامي عام -",
+          "value": 1.2
+        },
+        {
+          "key": "PRXسبد-شرك17217--شرك86290-",
+          "value": 1.1
+        }
+      ]
+    },
+    "isComingSoon": false,
+    "nationalCode": "14012255020_A01",
+    "instrumentIsin": "IRT1SHTF0001",
+    "name": "سهامی اهرمی شتاب آگاه",
+    "leverageInfo": {
+      "nav": 28762030659766,
+      "leverageRatioMultipliedByAssetStructureStockPercent": 0.931,
+      "assetDate": "2025-01-10",
+      "siblingPageUrl": "/fund/mutual/leverage/14012255020_A02"
+    },
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShareVisible": true,
+      "purchaseNavPerShareVisible": true,
+      "statisticalNavPerShareVisible": true,
+      "sellStatisticalNavDifferencePercentVisible": true,
+      "assetDate": "2025-01-10",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 2500000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 72.062,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacityVisible": false,
+      "investmentManagers": "مونا حامی احمدی,علی سماعی,حمیدرضا ملکوتی خواه",
+      "auditor": "موسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود",
+      "marketing": "",
+      "marketingVisible": true,
+      "webSite": "https://shetabfund.ir/",
+      "trustee": "موسسه حسابرسی و بهبود سیستم های مدیریت حسابرسین",
+      "leverageRatio": 1.02,
+      "leverageRatioVisible": true,
+      "minimumProfitPeriodVisible": true,
+      "minimumProfitPercent": 31,
+      "maximumProfitPercent": 35,
+      "leverageRatioMultipliedByAssetStructureStockPercent": 0.931,
+      "leverageRatioMultipliedByAssetStructureStockPercentVisible": true,
+      "sellNavPerShare": 15965,
+      "purchaseNavPerShare": 16167
+    }
+  }
+}

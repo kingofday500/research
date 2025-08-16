@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "id": "100005",
+      "title": "تب کاستوم 1",
+      "columnInfoIds": [1, 2, 3],
+      "entityIds": []
+    }
+  ],
+  "errorMessage": null,
+  "isSuccess": true
+}

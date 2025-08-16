@@ -1,0 +1,32 @@
+
+
+.disclosuresEvent {
+
+
+  .container {
+    overflow: auto;
+    max-height: 495px;
+    .titleWrapper{
+      white-space: nowrap;
+    }
+    table {
+      tbody {
+        tr {
+          td {
+            .columnHoverLink {
+              color: var(--blue);
+              text-decoration: unset;
+              visibility: hidden;
+            }
+          }
+
+          &:hover {
+            .columnHoverLink {
+              visibility: visible;
+            }
+          }
+        }
+      }
+    }
+  }
+}

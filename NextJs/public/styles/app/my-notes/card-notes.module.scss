@@ -1,0 +1,100 @@
+@use '../shared/variables';
+
+.note-card {
+  min-width: 14rem;
+  width: 14rem;
+  background-color: var(--bg);
+  border-radius: 0.375rem;
+  padding: 0;
+  .menu.horizontal {
+    height: 44px;
+  }
+  .header-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    h2 {
+      transition: all 0.3s ease-in-out;
+      &:hover {
+        color: var(--blue);
+      }
+    }
+
+    .more-icon {
+      transform: rotate(90deg);
+      align-items: flex-end;
+    }
+  }
+  .body-card {
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+    padding: 0.5rem 1rem;
+    display: flex;
+    max-height: 9.75rem;
+    overflow-y: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 150px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20.73px;
+
+    .sticky_card_footer {
+      position: sticky;
+      bottom: -8px;
+      padding-bottom: 0.5rem;
+      background-color: var(--bg);
+      padding-top: 14px;
+    }
+    .more-description {
+      background-color: var(--bg);
+      color: var(--blue);
+      cursor: pointer;
+    }
+    .time-create {
+      text-align: left;
+      font-size: 12px;
+    }
+  }
+  .footer-card {
+    padding: 0.5rem 1rem;
+    .reminder {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      .reminder-time {
+        display: flex;
+        gap: 10px;
+        flex: 1;
+      }
+    }
+    .no-reminder {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    width: 100%;
+  }
+}
+.more_description_modal {
+  max-width: 420px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20.73px;
+}
+.header-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  h2 {
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+}
+.delete-footer {
+  display: flex;
+  gap: 8px;
+}

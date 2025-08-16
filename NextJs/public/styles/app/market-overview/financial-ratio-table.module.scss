@@ -1,0 +1,40 @@
+
+@import '../shared/cells/cell-progress';
+
+.wrapper {
+
+  gap: 8px;
+  flex-direction: column;
+  display: flex;
+
+  .header{
+    justify-content: space-between;
+    display: flex;
+  }
+
+  .tooltipWrapper{
+    gap: 8px;
+    display: flex;
+  }
+  .wrapper_table {
+    max-height: 36.6875rem;
+
+    .coGroup-profile_column {
+      color: var(--text);
+      text-decoration: unset;
+      font-weight: 700;
+
+      &:hover {
+        color: var(--blue);
+      }
+    }
+
+   
+  }
+}
+
+// @media (max-width: variables.$xl) {
+//   #co-group-symbols {
+//     max-height: unset;
+//   }
+// }

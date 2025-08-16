@@ -1,0 +1,42 @@
+@use '../../shared/variables';
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+
+  @media only screen and (max-width: variables.$md) {
+    margin-top: 0.625rem;
+  }
+
+  .hx {
+    font-style: normal;
+    // font-weight: 700;
+    font-size: 0.875rem;
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+    &.select-hx {
+      font-size: inherit;
+    }
+    .tooltip {
+      svg {
+        vertical-align: middle;
+      }
+    }
+  }
+
+  .toggle {
+    display: inline-flex;
+    label {
+      margin-right: 0.25rem;
+    }
+  }
+}
+.legendsWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}

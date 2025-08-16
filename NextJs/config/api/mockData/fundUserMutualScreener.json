@@ -1,0 +1,85 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "columnGroups": [
+      {
+        "userId": "280c7dd5-5801-4de4-bc8d-3db45cd845bf",
+        "title": "تست 1",
+        "columns": [132, 161, 1, 2, 3, 57, 60, 115, 4, 59, 9, 8, 83, 56],
+        "entityIds": ["10320624310", "14005547430"],
+        "id": "78614c99-6d5f-4e0b-84fe-a30113ddb013",
+        "createdAt": "2023-08-07T20:24:26.2019487"
+      },
+      {
+        "userId": "200c7dd5-5801-4de4-bc8d-3db45cd845bf",
+        "title": "تست 2",
+        "columns": [132, 161, 1, 2, 3, 57, 60, 115, 4, 59, 9, 8, 83, 56],
+        "entityIds": ["10320624310", "14005547430"],
+        "id": "70614c99-6d5f-4e0b-84fe-a30113ddb013",
+        "createdAt": "2023-08-07T20:24:26.2019487"
+      }
+    ],
+    "strategies": [
+      {
+        "preDefinedValues": [
+          {
+            "value": "[\"7\"]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[\"TG-2A9ADE2\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "title": "فیلتر 1",
+        "id": 1
+      }
+    ]
+  }
+}

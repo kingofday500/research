@@ -1,0 +1,13 @@
+{
+  "pageProps": {
+    "pageTitle": "نقشه بازار بورس و صندوق های سرمایه گذاری | آگاه ریسرچ",
+    "pageDescription": "مشاهده تغییرات آنلاین بازار صندوق های سرمایه گذاری و بورس ایران به صورت نقشه بازار (هیت مپ) در دسته بندی هایی مانند: خدمات مالی، صنعتی و انرژی.",
+    "pageCanonicalUrl": "https://betaresearch.agah.com/tools/market-map",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {}
+}

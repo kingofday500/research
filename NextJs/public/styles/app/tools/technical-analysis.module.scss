@@ -1,0 +1,11 @@
+@use "../shared/variables" as v;
+#beforeLoading {
+    height: calc(100vh - 70px);
+}
+.tvContainer{
+    height: calc(100vh - 90px);
+    @media (max-width: v.$xl)
+    {
+        height: calc(100vh - 130px);
+    }
+}

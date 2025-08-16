@@ -1,0 +1,126 @@
+{
+    "pageProps": {
+      "pageTitle": "صندوق سرمایه گذاری هستی بخش آگاه | ریسرچ آگاه",
+      "pageDescription": "سرمایه گذاری بر روی صندوق هستی بخش آگاه و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+      "pageCanonicalUrl": "https://research.agah.com/fund/etf/14004856587",
+      "pageNotification": "",
+      "heading": "  "
+    },
+    "errorMessage": "",
+    "isSuccess": true,
+    "statusCode": 200,
+    "data": {
+      "name": "هستی بخش آگاه",
+      "nationalCode": "14004856587",
+      "combination": {
+        "industryStructure5MostAsKeyValue": [
+          {
+            "key": "محصولات شیمیایی",
+            "value": 15.474
+          },
+          {
+            "key": "فلزات اساسی",
+            "value": 11.603
+          },
+          {
+            "key": "بانکها و موسسات اعتباری",
+            "value": 9.309
+          },
+          {
+            "key": "مواد و محصولات دارویی",
+            "value": 5.839
+          },
+          {
+            "key": "خرده فروشی،باستثنای وسایل نقلیه موتوری",
+            "value": 5.184
+          }
+        ],
+        "allAssetsListAsKeyValue": [
+          {
+            "key": "سهام",
+            "value": 93.58
+          },
+          {
+            "key": "نقد و بانک",
+            "value": 0.03
+          },
+          {
+            "key": "اوراق مشارکت",
+            "value": 0
+          },
+          {
+            "key": "واحدهای صندوق",
+            "value": 0
+          },
+          {
+            "key": "گواهی سپرده کالایی",
+            "value": 5.27
+          },
+          {
+            "key": "سایر دارایی ها",
+            "value": 1.11
+          }
+        ],
+        "premiumOwnersAsKeyValue": [
+          {
+            "key": "شرکت کارگزاری آگاه (سهامی خاص)",
+            "value": 95
+          },
+          {
+            "key": "شرکت سبدگردان آگاه (سهامی خاص)",
+            "value": 5
+          }
+        ],
+        "lastStockHoldersAsKeyValue": [
+          {
+            "key": "ETFكدرزروصندوقهاي سرمايه گذاري قابل معامله",
+            "value": 78.406
+          },
+          {
+            "key": "صندوق سرمايه گذاري ياقوت آگاه",
+            "value": 2.862
+          },
+          {
+            "key": "موسسه صندوق بيمه اجتماعي روستائيان وعشاير",
+            "value": 1.125
+          }
+        ]
+      },
+      "isComingSoon": false,
+      "icon": "/public/funds/14004856587.jpg",
+      "instrumentIsin": "IRT3SAGF0001",
+      "furtherInfo": {
+        "indexNameVisible": false,
+        "sellNavPerShare": 193130,
+        "purchaseNavPerShare": 194438,
+        "statisticalNavPerShareVisible": true,
+        "statisticalNavPerShare": 191815,
+        "sellStatisticalNavDifferencePercentVisible": true,
+        "sellStatisticalNavDifferencePercent": -0.681,
+        "assetDate": "2025-01-10",
+        "baseIndustryVisible": false,
+        "baseCommodityName": "",
+        "baseCommodityNameVisible": false,
+        "lastProfitDateVisible": false,
+        "unitProfitVisible": false,
+        "unitProfitEfficientVisible": false,
+        "unitProfitYearlyVisible": false,
+        "profitsContinuationsStatusVisible": false,
+        "totalNumberOfInvestmentUnits": 800000000,
+        "totalNumberOfInvestmentUnitsVisible": true,
+        "completedCapacityPercent": 21.593,
+        "completedCapacityPercentVisible": true,
+        "remainingInvestmentCapacityVisible": false,
+        "investmentManagers": "ارشاد آخونددزفولی,فریبرز محمدی فرد,مهرزاد منتظری",
+        "auditor": "موسسه حسابرسی فریوران راهبرد",
+        "marketing": "صندوق سرمایه گذاری اختصاصی بازارگردانی آگاه",
+        "marketingVisible": true,
+        "fundGuarantor": "",
+        "fundGuarantorVisible": false,
+        "webSite": "http://www.hbagahfund.com",
+        "trustee": "موسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود",
+        "purchaseNavPerShareVisible": true,
+        "sellNavPerShareVisible": true
+      }
+    }
+  }

@@ -1,0 +1,176 @@
+@use '../../shared/variables';
+
+.top-five-industries {
+
+  .topFiveJustify{
+    display: flex;
+    justify-content: center;
+  }
+  .container_chart_and_filter {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  :global {
+    .switch {
+      justify-content: flex-start;
+      flex-flow: row-reverse;
+      align-items: center;
+      gap: 0.625rem;
+
+      .switch-labels {
+        span {
+          font-size: 0.8125rem;
+        }
+      }
+    }
+
+    .vertical-scroll-bar {
+      &::-webkit-scrollbar {
+        height: 0.1875rem;
+      }
+    }
+  }
+
+  table {
+    border-spacing: 0;
+    border-collapse: collapse;
+    width: 100%;
+
+    .funds {
+      .fund-column {
+        width: 100%;
+        max-width: 16.66%;
+        padding: 0 2px;
+        position: relative;
+        cursor: pointer;
+        user-select: none;
+
+        @media only screen and (max-width: variables.$md) {
+          min-width: 9.375rem;
+        }
+
+        .fund-name {
+          white-space: nowrap;
+        }
+
+        .index-1 {
+          border-top: solid 3px var(--purple);
+        }
+
+        .index-2 {
+          border-top: solid 3px var(--turquise);
+        }
+
+        .index-3 {
+          border-top: solid 3px var(--orange);
+        }
+
+        .index-4 {
+          border-top: solid 3px var(--blue);
+        }
+
+        .index-5 {
+          border-top: solid 3px var(--red);
+        }
+        div {
+          display: flex;
+          flex-direction: column;
+          height: 58px;
+          align-items: center;
+          justify-content: center;
+
+          .date {
+            font-weight: 400;
+            margin-top: 4px;
+          }
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        border-bottom: solid 1px var(--border);
+
+        td {
+          height: 40px;
+          white-space: nowrap;
+
+          &:first-child {
+            position: sticky;
+            display: flex;
+            align-items: center;
+            right: 0;
+            background: var(--bg);
+            z-index: 9;
+          }
+          .circle-shape {
+            border-radius: 100px;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            span {
+              background-color: var(--pics);
+              display: inline-block;
+              border-radius: 100px;
+              cursor: pointer;
+              min-width: 5%;
+              min-height: 5%;
+              position: relative;
+
+              &.empty {
+                min-width: auto;
+                min-height: auto;
+              }
+            }
+            .color-1 {
+              &:hover {
+                background-color: var(--purple);
+              }
+            }
+
+            .color-2 {
+              &:hover {
+                background-color: var(--turquise);
+              }
+            }
+
+            .color-3 {
+              &:hover {
+                background-color: var(--orange);
+              }
+            }
+
+            .color-4 {
+              &:hover {
+                background-color: var(--blue);
+              }
+            }
+
+            .color-5 {
+              &:hover {
+                background-color: var(--red);
+              }
+            }
+          }
+
+          &.values {
+            span {
+              display: flex;
+              justify-content: center;
+            }
+
+            &.bubble {
+              span {
+                justify-content: center;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "popularPosts": [],
+    "hotNews": [
+      {
+        "publishDateTime": "2024-12-28T10:50:00+03:30",
+        "tags": [{ "label": "45454545", "pageUrl": "test" }],
+        "source": "نبض بازار",
+        "sourceUrl": "web_publisher:nabzebaazaar.com",
+        "lead": "امروز (شنبه) قیمت پژو پارس XU7p در بازار آزاد تهران 775 میلیون تومان شد.",
+        "title": "قیمت خودرو امروز 8 دی 1403",
+        "image": "https://nabzebaazaar.com/files/fa/news/1403/10/8/386475_924.jpg",
+        "id": "web_post:nabzebaazaar.com:91f6d5722b45df22a576b8545fe338a09feddd96"
+      },
+      {
+        "publishDateTime": "2024-12-28T11:20:00+03:30",
+        "tags": [{ "label": "45454545", "pageUrl": "test" }],
+        "source": "گسترش",
+        "sourceUrl": "web_publisher:gostaresh.news",
+        "lead": "سال 2024 برای دنیای کریپتو سالی پر از تحولات بود؛ از ظهور نوآوری ها و پروژه های جدید گرفته تا موانع و چالش هایی که پیشرفت این صنعت را تهدید می کرد. با این حال، افرادی بودند که نه تنها از این چالش ها عبور کردند، بلکه با تلاش و پشتکار خود باعث شدند که اعتماد و امید به آینده کریپتو و بلاکچین همچنان زنده بماند. این چهره های برجسته، هر کدام با دیدگاه های منحصر به فرد و ابتکارات خلاقانه شان، مسیر دنیای کریپتو را تغییر دادند و در راستای پیشرفت این صنعت، حمایت از جوامع و ایجاد تحولات مثبت، شایسته دریافت هدایای ویژه ای زیر درخت کریسمس هستند. بیایید نگاهی به این لیست ویژه بیندازیم و ببینیم کدام نام ها در سال 2024 دنیای کریپتو را متحول کردند.",
+        "title": "7 هدیه جذاب بابانوئل برای بازار ارز دیجیتال | کادوی ویژه برای این افراد است",
+        "image": "https://cdn.gostaresh.news/thumbnail/yFwMuYijl7Fz/MPG-GGKSFzLCrjpM5307pPl6zF97oQefSuk2EILNlfnsVjRMQpdrwpXRBeqa6Tcp/ارز-دیجیتال.jpg",
+        "id": "web_post:gostaresh.news:0b227efe788540e4e0914c92e3c1208124c68f9a"
+      },
+      {
+        "publishDateTime": "2024-12-28T11:24:31+03:30",
+        "instruments": [],
+        "source": "نقدینه",
+        "sourceUrl": "web_publisher:naghdineh.com",
+        "lead": "نقدینه - طرح فروش فوق العاده و پیش فروش هفت محصول گروه صنعتی ایران خودرو که از دوم دی ماه آغاز شده بود، امشب به پایان خواهد رسید.",
+        "title": "امشب مهلت ثبت درخواست محصولات ایران خودرو به پایان می رسد",
+        "image": "https://naghdineh.ir/images/page/116/Thumb/116320_Page_ .jpg",
+        "id": "web_post:naghdineh.com:2b2a673eb7a95db516a7a98682bd84d0cc7cfea5"
+      }
+    ],
+    "categories": [
+      {
+        "subCategories": [
+          {
+            "name": "صنایع",
+            "id": 103,
+            "posts": [
+              {
+                "publishDateTime": "2024-12-28T12:14:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:donyayebourse.com",
+                "lead": "صندوق های درآمد ثابت، از بهترین و کم ریسک ترین روش های سرمایه گذاری در سال 1403 شناخته می شوند و انتظار می رود که آن ها در سال های آینده هم چنین لقب هایی را با خود یدک بکشند.",
+                "title": "مقایسه بهترین صندوق های درآمد ثابت در ایران",
+                "id": "web_post:donyayebourse.com:a0b8f4616459ad398f8c55577e1d5f995711957b"
+              },
+              {
+                "publishDateTime": "2024-12-28T11:05:26+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:donyayekhodro.com",
+                "lead": "درحال حاضر، بخش قابل توجهی از سهام این دو خودروساز به صورت سهام تودلی در اختیار شرکت های زیرمجموعه آن ها قرار دارد. دولت به عنوان سهامدار عمده، حق دارد از این سهام به نفع منافع ملی استفاده کند.",
+                "title": "سهام دولت در ایران خودرو و سایپا با افزایش قیمت هر سهم آن ها واگذار می شود",
+                "image": "https://media.donyayekhodro.com/d/2024/12/28/4/76584.jpg?ts=1735371308000",
+                "id": "web_post:donyayekhodro.com:3f71e00d01232b826452875bb377d3730d5a5b7a"
+              },
+              {
+                "publishDateTime": "2024-12-28T10:48:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:chilanonline.com",
+                "lead": "در آخرین رده بندی عرضه ی شمش فولادی در بورس کالا کشور، شرکت فولاد خوزستان به تنهایی و بی اعتنا به محدودیت های انرژی جایگاه نخست را به خود اختصاص داد و بار دیگر ثابت کرد، موفقیت اتفاقی نیست و به عواملی فراتر از سخت افزارها بستگی دارد. معامله بیش از 900 هزار تن در بورس کالای در نه ماهه ی نخست سال، به معنای شناسایی کامل نیازهای بازار و مشتریان داخلی است.",
+                "title": "شیب صعودی فخوز این بار در بورس کالا",
+                "id": "web_post:chilanonline.com:02bad05b6950099cb88cefe2cb8172258cd3befa"
+              },
+              {
+                "publishDateTime": "2024-12-28T10:05:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:jahaneghtesad.com",
+                "lead": "26 آبان ماه خبری مبنی بر افزایش 30 درصدی قیمت کارخانه ای خودروهای سایپا و ایران خودرو منتشر شد. روز بعد از آن، دو خودروساز فهرست جدید قیمت محصولات خود را با افزایش 30 تا 35 درصدی منتشر کردند.",
+                "title": "وعده جهش تولید مدیرعامل ایران خودرو توخالی بود؟",
+                "image": "https://cdn.jahaneghtesad.com/thumbnail/KBtaI1eL4S8B/KqBa6Ezj7JVeYKcgZcGGFOhu-e0trX-HTMyZS4jT_dZL1hMy4O0gfEaCj8fbYuon/5918834.jpg",
+                "id": "web_post:jahaneghtesad.com:535106c05bfd2fb8ae89b2b72e2c7bb239f331a7"
+              },
+              {
+                "publishDateTime": "2024-12-28T09:20:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:nabzebourse.com",
+                "lead": "به منظور بررسی وضعیت اطلاعاتی ناشر، نماد معاملاتی حگهر حداکثر تا تاریخ تعلیق شد.",
+                "title": "حگهر تا چه تاریخی تعلیق شد؟",
+                "image": "https://nabzebourse.com/files/fa/news/1403/10/8/245389_232.jpg",
+                "id": "web_post:nabzebourse.com:987a25b929495e9dc50af982cb966dc5099b6052"
+              },
+              {
+                "publishDateTime": "2024-12-26T20:07:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:irna.ir",
+                "lead": "بجنورد- ایرنا- معاون رییس جمهور در امور توسعه روستایی و مناطق محروم کشور گفت: فرش دستباف ایرانی در گذشته جزو کالاهای اصلی صادارتی بوده است که احیای این ظرفیت در دستورکار دولت چهاردهم قرار می گیرد.",
+                "title": "حسین زاده: ظرفیت های صادرات فرش ایرانی احیا می شود",
+                "image": "https://img9.irna.ir/d/r2/2024/12/26/4/171583939.jpg?ts=1735230210836",
+                "id": "web_post:irna.ir:30f176d8e644585e88453536250e7dd3c883c449"
+              },
+              {
+                "publishDateTime": "2024-12-26T09:17:55+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:iranjib.ir",
+                "lead": "در حالی که محصولات خودروسازان داخلی به صورت میانگین حدودا بین 30 تا 40 درصد افزایش قیمت داشتند، خودرو سهند پارس خودرو با افزایش …",
+                "title": "ارزش خرید خودرو سهند در بازار ایران",
+                "image": "https://www.iranjib.ir/uploads/111472.jpg",
+                "id": "web_post:iranjib.ir:e7f7c2df754a015a9164081b01e55659d75e8eee"
+              },
+              {
+                "publishDateTime": "2024-12-25T18:02:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:irna.ir",
+                "lead": "بجنورد-ایرنا- «غلامرضا نوری قزلجه» وزیر جهاد کشاورزی امروز چهارشنبه از نمایشگاه تخصصی کشاورزی بجنورد بازدید کرد.",
+                "title": "وزیر جهاد کشاورزی از نمایشگاه تخصصی کشاورزی در بجنورد بازدید کرد",
+                "image": "https://img9.irna.ir/d/r2/2024/12/25/4/171582210.jpg?ts=1735137437499",
+                "id": "web_post:irna.ir:de2468e0ea42a704aa5bee761ab2d5ef244ccde7"
+              },
+              {
+                "publishDateTime": "2024-12-25T17:31:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:nabzebaazaar.com",
+                "lead": "سیمان بهبهان یکی از شرکت های فرعی شستا صورت ریز دعوی های حقوقی را منتشر نموده است.",
+                "title": "بررسی پرونده های حقوق سیمان بهبهان",
+                "image": "https://nabzebaazaar.com/files/fa/news/1403/10/5/385364_566.jpg",
+                "id": "web_post:nabzebaazaar.com:6166df82900e343d428b361bdf802adac30f207a"
+              }
+            ]
+          },
+          { "name": "بازار", "id": 104 },
+          { "name": "بانک و اوراق بدهی", "id": 108 }
+        ],
+        "name": "اخبار بورس",
+        "id": 100,
+        "showStockFilters": false
+      },
+      {
+        "subCategories": [
+          {
+            "name": "مسکن",
+            "id": 112,
+            "posts": [
+              {
+                "publishDateTime": "2024-12-28T12:53:50+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:naghdineh.com",
+                "lead": "نقدینه - سید محسن فاضلیان، عضو هیات مدیره و معاون مدیرعامل در امور اعتباری بانک مسکن از افتتاح حساب یک میلیون و 239 هزار و 394 نفر در بانک مسکن خبر داد و گفت: قرارداد تسهیلاتی 375 هزار و 380 واحد در این بانک منعقد شده است.",
+                "title": "انعقاد قرارداد تسهیلاتی 375 هزار و 380 واحد نهضت ملی در بانک مسکن",
+                "image": "https://naghdineh.ir/images/page/116/Thumb/116327_Page_article.jpg",
+                "id": "web_post:naghdineh.com:c2cde36159e59248732ac6c5779967e61a3c5f8b"
+              },
+              {
+                "publishDateTime": "2024-12-28T12:32:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:fararu.com",
+                "lead": "قیمت خانه های کلنگی در محله های شمال شهر پایتخت سرسام آور هستند. خانه ای با زیربنای 350 متر در تجریش متری بیش از 428 میلیون تومان قیمت گذاری شده است. قیمت کل این خانه 150 میلیارد تومان است! خانه ی کلنگی دیگری در حوالی تجریش با زیربنای 500 متر، 140 میلیارد تومان می ارزد!",
+                "title": "قیمت نجومی خانه های کلنگی در تهران؛ این خانه 20 میلیارد تومان!",
+                "id": "web_post:fararu.com:fccee1f8ad0df4383a1247652e7e5719c725a1a4"
+              },
+              {
+                "publishDateTime": "2024-12-28T12:07:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:nabzebourse.com",
+                "lead": "بررسی های وزارت رفاه اجتماعی نشان می دهد در سال 1401 تعداد خانوارهای مستاجر درگیر فقر دچار کم برآوردی بوده و 26 درصد برآورد شده است. در صورتی که با افزایش هزینه های تامین مسکن (اجاره بها)، این رقم به 33 درصد می رسد.",
+                "title": "جهش 7 درصدی نرخ فقر صرفا با اجاره بها در کشور",
+                "image": "https://nabzebourse.com/files/fa/news/1403/10/8/245508_493.jpg",
+                "id": "web_post:nabzebourse.com:fc3cbb230ebc6da92b953562a2d172f9124de75f"
+              },
+              {
+                "publishDateTime": "2024-12-28T12:01:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:mehrnews.com",
+                "lead": "زنجان-رئیس اداره برنامه ریزی مسکن و بازآفرینی راه و شهرسازی زنجان، گفت: 6 هزار و 697 واحد مسکونی حمایتی زنجان برای تقسیط وام به بانک معرفی شد.",
+                "title": "6 هزار و 697 واحد مسکونی حمایتی زنجان برای تقسیط وام به بانک معرفی شد",
+                "image": "https://media.mehrnews.com/d/2020/01/18/4/3353621.jpg",
+                "id": "web_post:mehrnews.com:ff7e796ec1429b9a33ddef3264f82e06a7f842a5"
+              },
+              {
+                "publishDateTime": "2024-12-28T12:00:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:gostaresh.news",
+                "lead": "در بازار مسکن پردیس، برخی از آگهی های منتشرشده با قیمت های غیرواقعی و گمراه کننده همراه هستند. به عنوان نمونه، یک واحد مسکونی در فاز 11 پردیس با قیمت 2 میلیارد و 200 میلیون تومان آگهی شده است، اما پس از تماس با آگهی دهنده مشخص می شود که چنین واحدی با این قیمت یا وجود ندارد یا قیمت واقعی آن بسیار بیشتر است.",
+                "title": "قیمت خانه در پردیس (8 دی 1403) + جدول",
+                "image": "https://cdn.gostaresh.news/thumbnail/0qsLw8hnUhGT/MPG-GGKSFzLCrjpM5307pPl6zF97oQefSuk2EILNlfk9YlsYzvVS0ZXRBeqa6Tcp/مسکن-مهر-پردیس.jpg",
+                "id": "web_post:gostaresh.news:90f8676f46b47e9a0b7a82107c926ac299318ab5"
+              },
+              {
+                "publishDateTime": "2024-12-28T11:57:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:fekreeghtesadi.ir",
+                "lead": "بانک مسکن با هدف افزایش رضایتمندی و تجربه مثبت در متقاضیان طرح تسهیلاتی ثمر، نسبت به تداوم افزایش ضریب برابری امتیاز تسهیلات این طرح در سال دوم اقدام کرد و دوره موثر محاسبه امتیاز تسهیلاتی در طرح ثمر را به دو سال افزایش داد. متقاضیان طرح ثمر از این پس می توانند پس از کامل شدن",
+                "title": "شرایط جدید دریافت تسهیلات طرح ثمر بانک مسکن",
+                "id": "web_post:fekreeghtesadi.ir:983ae1f577ca876b64ac4bd50c4767a846047e5e"
+              },
+              {
+                "publishDateTime": "2024-12-28T11:46:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:fekreeghtesadi.ir",
+                "lead": "دکتر فرزانه صادق وزیر راه و شهرسازی در سفر به استان خراسان شمالی گفت: بانک مسکن سهم خود در تامین مالی نهضت ملی مسکن را به خوبی ایفا کرده و وظیفه قانونی خود را در ترازی بسیار بالا به انجام رسانده است. وزیر راه و شهرسازی در گفتگو با خبرنگار استانی پایگاه خبری بانک مسکن",
+                "title": "بانک مسکن در ترازی بسیار بالا به تامین مالی نهضت ملی مسکن کمک کرده است",
+                "image": "https://tejaratava.ir/wp-content/uploads/2024/12/44-124.jpg",
+                "id": "web_post:fekreeghtesadi.ir:4f554a0bb1dbb7837ddf285f02be2cc3bd1a51a9"
+              },
+              {
+                "publishDateTime": "2024-12-28T11:40:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:gostaresh.news",
+                "lead": "عضو هیئت مدیره انجمن انبوه سازان مسکن اظهار داشت که دولت همچنان تمایل به نقش آفرینی مستقیم در بازار مسکن دارد و نمی تواند خود را متقاعد کند تا از تصدی گری در این حوزه کناره گیری کند. وی تصریح کرد که ادامه این مداخله ها مانع اصلی در مسیر بهبود و رونق بازار مسکن است و تا زمانی که چنین رویکردی ادامه یابد، نباید انتظار تحول مثبتی در این بازار داشت.",
+                "title": "مسکن ملی در یک قدمی پرتگاه | آرزوی این دهک ها بر باد رفت",
+                "image": "https://cdn.gostaresh.news/thumbnail/TghZgzM2xFyn/MPG-GGKSFzLCrjpM5307pPl6zF97oQefSuk2EILNlfnh6BMEIcxONpXRBeqa6Tcp/مسکن-ملی.jpg",
+                "id": "web_post:gostaresh.news:8725edf2ed72f973e66c8804157266a29efa4d2d"
+              },
+              {
+                "publishDateTime": "2024-12-28T11:26:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:eghtesaad24.ir",
+                "lead": "مطابق گزارش های وزارت کار در حد فاصل سال های 1395تا 1401، تعداد خانوار های مستاجر درگیر فقر در کشور رشدی 48 درصدی داشته است.",
+                "title": "آمار تکان دهنده از رشد فقر مطلق مستاجران",
+                "image": "https://eghtesaad24.ir/files/fa/news/1403/10/8/766464_662.jpg",
+                "id": "web_post:eghtesaad24.ir:431f409f319165835f7fe205d7ab47b3d870b6af"
+              }
+            ]
+          },
+          { "name": "خودرو", "id": 113 },
+          { "name": "ارز و طلا", "id": 114 },
+          { "name": "رمز ارز", "id": 115 }
+        ],
+        "name": "اخبار سایر بازارها",
+        "id": 110,
+        "showStockFilters": false
+      },
+      {
+        "subCategories": [
+          {
+            "name": "اقتصاد ایران",
+            "id": 122,
+            "posts": [
+              {
+                "publishDateTime": "2024-12-28T13:17:57+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:iranjib.ir",
+                "lead": "به اطلاع می رساند طرح فروش نقدی مرحله ای کشنده فوتون H5 در روز دوشنبه مورخ 1403/10/10 راس ساعت 10 صبح آغاز می گردد.",
+                "title": "طرح فروش نقدی فوتون 460 ایران خودرو دیزل (دی 1403)",
+                "image": "https://www.iranjib.ir/uploads/111530.jpg",
+                "id": "web_post:iranjib.ir:2c6f9029cb5c646ea927852e858e3f35e947dfae"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:13:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:eghtesaad24.ir",
+                "lead": "درآمد بیمه تجارت نو در ادامه روند رو به صعود خود در 9 ماه نخست سال 1403 با رشد 106 درصدی نسبت به مدت مشابه سال گذشته، از مرز 5 هزار میلیارد تومان عبور کرد و با",
+                "title": "درآمد بیمه تجارت نو از ایستگاه 5 همت عبور کرد",
+                "image": "https://eghtesaad24.ir/files/fa/news/1403/10/8/766608_114.jpg",
+                "id": "web_post:eghtesaad24.ir:0a7a22f87eaada259d0d9961ccd8b53ba09a6a44"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:13:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:jahaneghtesad.com",
+                "lead": "جلسه مدیر عامل شرکت سنگ آهن مرکزی ایران با شرکت سرمایه گذاری خطر پذیر",
+                "title": "جلسه مدیر عامل شرکت سنگ آهن مرکزی ایران با شرکت سرمایه گذاری خطر پذیر",
+                "image": "https://cdn.jahaneghtesad.com/thumbnail/2zKYQvtGbMsY/KqBa6Ezj7JVeYKcgZcGGFOhu-e0trX-HTMyZS4jT_dYfudgfh3aJA0aCj8fbYuon/IMG_20241228_130952_353.jpg",
+                "id": "web_post:jahaneghtesad.com:3b4dd586ad29b406bfcf0eb779723bf5d16f8a51"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:12:31+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:gostaresh.news",
+                "lead": "قیمت دینار عراق در بازار آزاد امروز را می توانید در این جدول مشاهده نمایید. با توجه به نوسانات قیمت دلار در روز جاری قیمت ارزهای دیگری مثل دینار عراق هم دچار افزایش قیمت شده است.",
+                "title": "قیمت دینار عراق تحت تاثیر جهش دلار + جدول 8 دی",
+                "image": "https://cdn.gostaresh.news/thumbnail/GTdEvn4Mkcei/MPG-GGKSFzLCrjpM5307pPl6zF97oQefSuk2EILNlfluo0TJaWW-0pXRBeqa6Tcp/قیمت-دینار-عراق.jpg",
+                "id": "web_post:gostaresh.news:ba31e17e525a8a1c65982a6a681059e56903d286"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:10:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:eghtesaad24.ir",
+                "lead": "حقوق بازنشستگان در سال 1403 بدون تاخیر - و در برخی ماه ها حداکثر با 2 یا 3 روز تاخیر - واریز شده است و انتظار می رود در 3 ماه باقیمانده سال نیز بازنشستگان مختلف",
+                "title": "بازنشستگان تا پایان 1403 چقدر حقوق می گیرند؟",
+                "image": "https://eghtesaad24.ir/files/fa/news/1403/10/8/766600_322.png",
+                "id": "web_post:eghtesaad24.ir:c6b7eb7c0c581bf4fcb07d3ba1c3d3d73cc94921"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:08:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:asriran.com",
+                "lead": "ثبت درخواست خودرویی، تاثیری در اولویت متقاضیان نخواهد داشت و فرآیند اولویت بندی (قرعه کشی) پس از اتمام مهلت ثبت نام انجام خواهد شد.",
+                "title": "امشب مهلت ثبت درخواست محصولات ایران خودرو به پایان می رسد",
+                "image": "https://cdn.asriran.com/files/fa/news/1403/10/8/2041111_575.jpg",
+                "id": "web_post:asriran.com:0bdcf6f71a2590523d89bcf63ea1dad803b5fcd5"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:07:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:nabzebaazaar.com",
+                "lead": "ثبت نام سایپا ویژه دی 1403 آغاز شد.",
+                "title": "با 290 میلیون خودرو بخرید + جزئیات",
+                "image": "https://nabzebaazaar.com/files/fa/news/1403/10/8/386572_807.jpg",
+                "id": "web_post:nabzebaazaar.com:4a1a88f1f7032e63e02fb2a496c2335cd7324de7"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:07:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:irna.ir",
+                "lead": "کرج - ایرنا - مدیرکل صنعت ف معدن و تجارت استان البرز اعلام کرد: 25 شرکت تولیدی و صنعتی این استان از شرکت توزیع نیروی برق البرز مجوز اولیه ساخت و راه اندازی نیروگاه های خورشیدی دریافت کردند.",
+                "title": "25 شرکت تولیدی در البرز مجوز اولیه ساخت نیروگاه را دریافت کردند",
+                "image": "https://img9.irna.ir/d/r2/2024/12/28/4/171585872.jpg?ts=1735377809881",
+                "id": "web_post:irna.ir:34a6b5a6e45f8423d17538dc8daefd384b5a2d4f"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:03:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:ifb.ir",
+                "lead": "",
+                "title": "روزهای پررونق بازارهای جدید فرابورس",
+                "image": "http://www.ifb.ir/ImageHandler.aspx?id=1\u0026file=طرح های 1401:طرح بازار.jpg",
+                "id": "web_post:ifb.ir:b5749cf5e2d727d1bec8b679f52027205f7f2c7a"
+              }
+            ]
+          }
+        ],
+        "name": "اخبار اقتصاد کلان",
+        "id": 120,
+        "showStockFilters": false
+      },
+      {
+        "subCategories": [
+          {
+            "name": "اخبار سیاسی",
+            "id": 133,
+            "posts": [
+              {
+                "publishDateTime": "2024-12-28T13:15:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:irna.ir",
+                "lead": "تهران-ایرنا- فایننشال تایمز با اشاره به نگرش تجدیدنظرطلبانه دونالد ترامپ رئیس جمهوری منتخب آمریکا، به ترسیم 5 سناریوی احتمالی پرداخته که ممکن است چهره جهان را در سال 2025 تغییر دهد.",
+                "title": "جهان 2025؛ سناریوهای احتمالی در تغییر «نظم جهانی» با شعار «اول آمریکا» ترامپ",
+                "image": "https://img9.irna.ir/d/r2/2024/12/28/0/171585692.png?ts=1735374774307",
+                "id": "web_post:irna.ir:38bb50b1ad3ebdefa17c4844714e8d0c4edbeee7"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:15:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:irna.ir",
+                "lead": "تهران-ایرنا- منابع خبری از سفر یک هیات بحرینی به دمشق پایتخت سوریه خبر دادند.",
+                "title": "سفر هیات بحرینی به دمشق",
+                "image": "https://img9.irna.ir/d/r2/2024/06/29/4/171246551.jpg?ts=1719669633594",
+                "id": "web_post:irna.ir:9e69d33ef8a2f44c664d3506dce0c9a7cdf105f2"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:14:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:fararu.com",
+                "lead": "اسرائیل در سال های اخیر عملیات های محرمانه ای برای برقراری ارتباط با بشار اسد و اطرافیان او انجام داده است. در همین راستا، افسران اطلاعاتی پیام هایی از طریق واتساپ با نام «موسی» ارسال کردند که به مقامات عالی رتبه در دمشق رسید.",
+                "title": "رابطه محرمانه تیم اطلاعاتی اسرائیل با حکومت بشار؛ پیام های تل آویو با نام «موسی» ارسال می شد",
+                "id": "web_post:fararu.com:4629a710bb57f15d803d24721cd7f154249a5e96"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:11:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:imna.ir",
+                "lead": "سخنگوی وزارت امور خارجه گفت: عراقچی با همتای چینی خود، عضو دفتر سیاسی کمیته مرکزی حزب کمونیست چین و وزیر امور خارجه این کشور، درباره طیف وسیعی از مسائل دوجانبه، منطقه ای و بین المللی مورد علاقه مشترک، گفت وگوهای جامع بسیار پرباری داشت.",
+                "title": "گزارش بقایی از سفر وزیر امور خارجه به چین",
+                "image": "https://media.imna.ir/d/2024/12/28/4/2136139.jpg?ts=1735378092000",
+                "id": "web_post:imna.ir:b0f3ede133a124483c8bc16780120d1d7ce51461"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:10:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:asriran.com",
+                "lead": "\"گرگ رومن\" مدیر اندیشکده محافظه کار \"انجمن خاورمیانه\" آمریکا به دولت آتی ترامپ پیشنهاد داده در قالب یک راهبرد جامع برای تغییر رژیم در ایران، عمل کرده و انرژی خود را صرف کار دیگری نکند.",
+                "title": "پیشنهادهای مدیر اندیشکده \"انجمن خاورمیانه\" آمریکا به ترامپ برای \"تغییر رژیم\" در ایران",
+                "image": "https://cdn.asriran.com/files/fa/news/1403/10/8/2041112_906.jpg",
+                "id": "web_post:asriran.com:3702a97e1208df2ea964df7232e547e576ad5fa8"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:10:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:asriran.com",
+                "lead": "کره شمالی به یک عامل کلیدی برای روسیه در حفظ سرعت عملیات خود (به ویژه در تامین گلوله های توپخانه) تبدیل شده است. کره شمالی در مقابل انتظارات زیادی دارد؛ از جمله دریافت جت های جنگنده MiG-29 و Su-27. با این حال، با توجه به اینکه دشمنان کره شمالی جنگنده هایی بسیار قوی تر و مدرن تر از جنگنده های نسل چهارمی قدیمی دارند، مشخص نیست که چقدر مفید خواهند بود (حتی در حالی که آنها یک ارتقا بزرگ نسبت به جنگنده های موجود کره شمالی هستند).",
+                "title": "معامله روسیه و کره شمالی: جنگنده های Su-27 و MiG-29 در مقابل گلوله توپخانه و سرباز (+عکس)",
+                "image": "https://cdn.asriran.com/files/fa/news/1403/10/8/2041093_145.jpg",
+                "id": "web_post:asriran.com:63d16fd0d72ba97a7fe8ebddfe9a9f1d25ee14a0"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:03:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:mehrnews.com",
+                "lead": "گزارش دادستانی کره جنوبی حاکی از آن است که رئیس جمهور معلق این کشور در زمان صدور فرمان حکومت نظامی سوم دسامبر، به ارتش «حکم تیر» داده بود!",
+                "title": "یون سوک یول در زمان حکومت نظامی «حکم تیر» داده بود",
+                "image": "https://media.mehrnews.com/d/2024/12/28/4/5307051.jpg?ts=1735377324848",
+                "id": "web_post:mehrnews.com:8e83cdd0e576fc812c130bd6bc2f6929ea03eaf6"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:03:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:jamejamonline.ir",
+                "lead": "بر اساس گزارش شبکه العهد عراق، پیکر سید حسن نصرالله، دبیرکل شهید حزب الله لبنان در نزدیکی جاده قدیمی منتهی به فرودگاه بین المللی بیروت به خاک سپرده و سپس در آن مکان زیارتگاهی ساخته خواهد شد.",
+                "title": "ببینید | آخرین جزئیات محل احتمالی دفن و زمان تشییع پیکر سید حسن نصرالله اعلام شد",
+                "image": "https://jamejamonline.ir/files/fa/news/1403/10/8/1369503_208.jpg",
+                "id": "web_post:jamejamonline.ir:e22feaa3341fe874238dca7d659222e44be04926"
+              },
+              {
+                "publishDateTime": "2024-12-28T13:02:00+03:30",
+                "instruments": [],
+                "sourceUrl": "web_publisher:mehrnews.com",
+                "lead": "با سرنگونی نظام بشار اسد و سیطره تروریست ها بر سوریه آمار قتل و جنایت در این کشور به ویژه در استان حمص رکورد زده است.",
+                "title": "اسپوتنیک: قتل و جنایت در استان حمص سوریه رکورد زده است",
+                "image": "https://media.mehrnews.com/d/2024/12/26/4/5304449.jpg?ts=1735204392223",
+                "id": "web_post:mehrnews.com:2f38488d78d184b21d60bfcc69665ad0a5737917"
+              }
+            ]
+          }
+        ],
+        "name": "اخبار سیاسی",
+        "id": 130,
+        "showStockFilters": false
+      }
+    ]
+  }
+}

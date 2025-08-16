@@ -1,0 +1,447 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "indicators": {
+      "oneDay": {
+        "summary": {
+          "action": -1,
+          "value": 38.095,
+          "buyValue": 4,
+          "tooltip": null,
+          "sellValue": 9,
+          "neutralValue": 8
+        },
+        "movingAverageState": {
+          "action": -2,
+          "value": 0.0,
+          "buyValue": 0,
+          "tooltip": null,
+          "sellValue": 8,
+          "neutralValue": 0
+        },
+        "oscillatorState": {
+          "action": 1,
+          "value": 61.538,
+          "buyValue": 4,
+          "tooltip": null,
+          "sellValue": 1,
+          "neutralValue": 8
+        },
+        "movingAverages": [
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک ساده 20 دوره",
+            "studyType": "SMA",
+            "studyParams": { "in_0": 20, "in_1": "close" },
+            "valueAll": [12453.6],
+            "value": 12453.6,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک ساده 50 دوره",
+            "studyType": "SMA",
+            "studyParams": { "in_0": 50, "in_1": "close" },
+            "valueAll": [12349.28],
+            "value": 12349.28,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک ساده 100 دوره",
+            "studyType": "SMA",
+            "studyParams": { "in_0": 100, "in_1": "close" },
+            "valueAll": [12524.96],
+            "value": 12524.96,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک ساده 200 دوره",
+            "studyType": "SMA",
+            "studyParams": { "in_0": 200, "in_1": "close" },
+            "valueAll": [11087.09],
+            "value": 11087.09,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک نمایی 20 دوره",
+            "studyType": "EMA",
+            "studyParams": {
+              "in_0": 20,
+              "in_1": "close",
+              "in_2": 0,
+              "in_3": "SMA",
+              "in_4": 20
+            },
+            "valueAll": [12571.312],
+            "value": 12571.312,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک نمایی 50 دوره",
+            "studyType": "EMA",
+            "studyParams": {
+              "in_0": 50,
+              "in_1": "close",
+              "in_2": 0,
+              "in_3": "SMA",
+              "in_4": 50
+            },
+            "valueAll": [12438.701],
+            "value": 12438.701,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک نمایی 100 دوره",
+            "studyType": "EMA",
+            "studyParams": {
+              "in_0": 100,
+              "in_1": "close",
+              "in_2": 0,
+              "in_3": "SMA",
+              "in_4": 100
+            },
+            "valueAll": [12136.859],
+            "value": 12136.859,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "میانگین متحرک نمایی 200 دوره",
+            "studyType": "EMA",
+            "studyParams": {
+              "in_0": 200,
+              "in_1": "close",
+              "in_2": 0,
+              "in_3": "SMA",
+              "in_4": 200
+            },
+            "valueAll": [11381.313],
+            "value": 11381.313,
+            "action": -1
+          }
+        ],
+        "oscillators": [
+          {
+            "tooltip": "",
+            "title": "RSI (14)",
+            "studyType": "Relative Strength Index",
+            "studyParams": { "in_0": 14, "in_1": "SMA", "in_3": 14 },
+            "valueAll": [53.359],
+            "value": 53.359,
+            "action": -1
+          },
+          {
+            "tooltip": "",
+            "title": "Stochastic RSI (14,5,5,8)",
+            "studyType": "Stochastic RSI",
+            "studyParams": { "in_0": 14, "in_1": 8, "in_2": 5, "in_3": 5 },
+            "valueAll": [62.591, 27.795],
+            "value": 62.591,
+            "action": 1
+          },
+          {
+            "tooltip": "",
+            "title": "Stochastic RSI (21,9,9,13)",
+            "studyType": "Stochastic RSI",
+            "studyParams": { "in_0": 21, "in_1": 13, "in_2": 8, "in_3": 9 },
+            "valueAll": [82.642, 70.046],
+            "value": 82.642,
+            "action": 1
+          },
+          {
+            "tooltip": "",
+            "title": "Stochastic K (14)",
+            "studyType": "Stochastic",
+            "studyParams": null,
+            "valueAll": [54.408, 63.747],
+            "value": 54.408,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "ADX (14)",
+            "studyType": "Average Directional Index",
+            "studyParams": { "in_0": 14, "in_1": 14 },
+            "valueAll": [41.507, 50.943],
+            "value": 41.507,
+            "action": 1
+          },
+          {
+            "tooltip": "",
+            "title": "ADX (11)",
+            "studyType": "Average Directional Index",
+            "studyParams": { "in_0": 11, "in_1": 11 },
+            "valueAll": [35.721, 45.35],
+            "value": 35.721,
+            "action": 1
+          },
+          {
+            "tooltip": "",
+            "title": "CCI (14)",
+            "studyType": "Commodity Channel Index",
+            "studyParams": { "in_0": 14, "in_1": "SMA", "in_2": 9 },
+            "valueAll": [12.101],
+            "value": 12.101,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "CCI (20)",
+            "studyType": "Commodity Channel Index",
+            "studyParams": { "in_0": 20, "in_1": "SMA", "in_2": 9 },
+            "valueAll": [42.337],
+            "value": 42.337,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "CCI (30)",
+            "studyType": "Commodity Channel Index",
+            "studyParams": { "in_0": 30, "in_1": "SMA", "in_2": 9 },
+            "valueAll": [45.761],
+            "value": 45.761,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "MACD (6,13,1)",
+            "studyType": "MACD",
+            "studyParams": {
+              "in_0": 30,
+              "in_1": 13,
+              "in_2": "close",
+              "in_3": 1
+            },
+            "valueAll": [66.12, 66.12, 0.0],
+            "value": 66.12,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "MACD (12,26,9)",
+            "studyType": "MACD",
+            "studyParams": {
+              "in_0": 12,
+              "in_1": 26,
+              "in_2": "close",
+              "in_3": 9
+            },
+            "valueAll": [129.444, 111.127, 18.317],
+            "value": 129.444,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "MACD (24,52,18)",
+            "studyType": "MACD",
+            "studyParams": {
+              "in_0": 24,
+              "in_1": 52,
+              "in_2": "close",
+              "in_3": 18
+            },
+            "valueAll": [110.131, 51.758, 58.373],
+            "value": 110.131,
+            "action": 0
+          },
+          {
+            "tooltip": "",
+            "title": "Bull/Bear Power",
+            "studyType": "",
+            "studyParams": null,
+            "valueAll": [
+              -125.851, 63.0, -1.145, 144.149, 188.0, 123.202, -188.851, -43.851
+            ],
+            "value": -125.851,
+            "action": 0
+          }
+        ]
+      },
+      "oneWeek": null,
+      "oneMonth": null
+    },
+    "pivots": {
+      "lastMonth": [
+        {
+          "model": "R3",
+          "classic": 38881.0,
+          "fibonacci": 32127.0,
+          "woodie": 39316.0,
+          "camarilla": 23834.45,
+          "dm": 0.0
+        },
+        {
+          "model": "R2",
+          "classic": 32127.0,
+          "fibonacci": 27299.284,
+          "woodie": 32344.5,
+          "camarilla": 22675.967,
+          "dm": 0.0
+        },
+        {
+          "model": "R1",
+          "classic": 26243.0,
+          "fibonacci": 24316.716,
+          "woodie": 26678.0,
+          "camarilla": 21517.483,
+          "dm": 29185.0
+        },
+        {
+          "model": "PP",
+          "classic": 19489.0,
+          "fibonacci": 19489.0,
+          "woodie": 19706.5,
+          "camarilla": 27309.9,
+          "dm": 20960.0
+        },
+        {
+          "model": "S1",
+          "classic": 13605.0,
+          "fibonacci": 14661.284,
+          "woodie": 14040.0,
+          "camarilla": 19200.517,
+          "dm": 16547.0
+        },
+        {
+          "model": "S2",
+          "classic": 6851.0,
+          "fibonacci": 11678.716,
+          "woodie": 7068.5,
+          "camarilla": 18042.033,
+          "dm": 0.0
+        },
+        {
+          "model": "S3",
+          "classic": 967.0,
+          "fibonacci": 6851.0,
+          "woodie": 1402.0,
+          "camarilla": 16883.55,
+          "dm": 0.0
+        }
+      ],
+      "lastSeason": [
+        {
+          "model": "R3",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "R2",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "R1",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "PP",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S1",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S2",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S3",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        }
+      ],
+      "lastYear": [
+        {
+          "model": "R3",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "R2",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "R1",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "PP",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S1",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S2",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        },
+        {
+          "model": "S3",
+          "classic": 0.0,
+          "fibonacci": 0.0,
+          "woodie": 0.0,
+          "camarilla": 0.0,
+          "dm": 0.0
+        }
+      ]
+    }
+  }
+}

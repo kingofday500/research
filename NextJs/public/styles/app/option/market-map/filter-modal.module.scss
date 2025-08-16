@@ -1,0 +1,106 @@
+@use '../../shared/variables';
+
+#market-map-filters-modal {
+  :global {
+    @import '../../shared/filters-items-old/index';
+
+    .modal-content {
+      padding-top: 0;
+      padding-bottom: 0;
+
+      #filters {
+        height: calc(100dvh - 105px);
+        gap: 0;
+
+        .filter-content {
+          max-height: calc(100% - 80px);
+        }
+
+        .checkbox-control {
+          min-width: 8rem;
+        }
+
+        .actions {
+          display: flex;
+          justify-content: space-between;
+          max-height: 4.6875rem;
+
+          .count {
+            display: inline-flex;
+            gap: 0.5rem;
+
+            .all {
+              font-weight: 700;
+              font-size: 1rem;
+            }
+
+            .types-count {
+              display: inline-flex;
+              gap: 0.25rem;
+              font-size: 0.75rem;
+            }
+          }
+
+          .buttons {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+
+            button {
+              display: inline-flex;
+              width: 7rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    :global {
+      .modal-content {
+        padding-left: 0;
+        padding-right: 0;
+        #filters {
+          height: calc(100dvh - 70px);
+          :global(#filter-items) {
+            padding: 0 1.875rem;
+          }
+          .checkbox-list-filter {
+            .checkbox-control {
+              min-width: auto;
+            }
+          }
+
+          .actions {
+            padding: 0 1.875rem;
+            max-height: 100px;
+            height: 100px;
+            .buttons {
+              width: 100%;
+              flex-direction: row-reverse;
+              button {
+                font-size: 1rem;
+                &:first-child {
+                  white-space: nowrap;
+                }
+                &:last-child {
+                  flex: 1;
+                }
+              }
+            }
+            .count {
+              display: none;
+            }
+
+            // .count {
+            //   .count-details {
+            //     display: none;
+            //   }
+            // }
+          }
+        }
+      }
+    }
+  }
+}

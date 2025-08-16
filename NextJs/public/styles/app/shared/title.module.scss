@@ -1,0 +1,42 @@
+@use '../shared//variables';
+
+.title {
+  display: flex;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0;
+  &.x-extra-large {
+    font-size: 2.25rem;
+  }
+  &.extra-large {
+    font-size: 1.5rem;
+  }
+  &.large {
+    font-size: 1.125rem;
+  }
+  &.medium {
+    font-size: 1rem;
+  }
+  &.small {
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: variables.$xl) {
+    &.mobile-x-extra-large {
+      font-size: 2.25rem;
+    }
+    &.mobile-extra-large {
+      font-size: 1.5rem;
+    }
+    &.mobile-large {
+      font-size: 1.125rem;
+    }
+    &.mobile-medium {
+      font-size: 1rem;
+    }
+    &.mobile-small {
+      font-size: 0.875rem;
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#FROM node:18-alpine AS base
+FROM repo.asax.ir/baseiamge/custom:20-alpine AS builder
+
+# Set the working directory in the container
+WORKDIR /app/NextJs
+
+# Copy package.json and package-lock.json to the container
+COPY ./NextJs/package.json ./
+
+# Install git before running npm install
+RUN sed -i 's/https:\/\/dl-cdn.alpinelinux.org\/alpine/https:\/\/repo.asax.ir\/repository\/dl-cdn.alpinelinux.org--alpine/' /etc/apk/repositories
+RUN apk add --no-cache git
+
+RUN sed -i 's/https:\/\/dl-cdn.alpinelinux.org\/alpine/https:\/\/repo.asax.ir\/repository\/dl-cdn.alpinelinux.org--alpine/' /etc/apk/repositories
+RUN apk add --no-cache python3 make g++ git
+
+# Add repo npm registry
+# ENV SASS_BINARY_SITE=https://repo.asax.ir/repository/FileRepo/Ansible/Test/
+RUN npm config set registry "https://repo.asax.ir/public/npm/"
+
+# Install dependencies
+RUN npm install  --verbose
+
+# Copy the entire project to the container
+COPY ./NextJs .
+
+WORKDIR /app/NextJs
+# Build the Nuxt.js project for kuber
+RUN npm run build-beta
+
+# Base image for running the application
+FROM repo.asax.ir/baseiamge/custom:20-alpine
+
+# Set the working directory in the container
+WORKDIR /app
+
+RUN npm cache clean --force
+RUN npm config set registry "https://repo.asax.ir/public/npm/"
+
+
+# Copy the built Nuxt.js project from the builder stage
+COPY --from=builder /app/NextJs/.next/standalone/ ./
+COPY --from=builder /app/NextJs/server.js ./server.js
+COPY --from=builder /app/NextJs/.next/static ./.next/static
+COPY --from=builder /app/NextJs/public ./public
+#copy all caches but need to edit (it runs one time)
+COPY --from=builder /app/NextJs/.next/cache/ ./.next
+COPY --from=builder /app/NextJs/env/.env.build-beta ./.env.production
+RUN ls -aR  | egrep -v '^\.$|^\.\.$'
+
+
+ENV TZ=Asia/Tehran
+
+EXPOSE 80
+
+ENV PORT 80
+# set hostname to localhost
+ENV HOSTNAME "0.0.0.0"
+
+# Start the Nuxt.js application in production mode with SSR
+CMD ["sh", "-c", "node server.js"]

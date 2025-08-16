@@ -1,0 +1,17 @@
+.labelItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: rgba(213, 241, 255, 0.3);
+  position: relative;
+  font-size: 13px;
+  font-weight: bold;
+  
+  .indicator {
+    display: block;
+    position: absolute;
+    width: 4px;
+    right: 0;
+    height: 100%;
+  }
+}

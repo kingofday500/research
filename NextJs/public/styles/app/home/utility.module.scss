@@ -1,0 +1,188 @@
+@use '../shared/variables';
+
+.container {
+  width: 100%;
+  max-width: 1720px;
+  margin: 0 auto;
+
+  @media (max-width: 1720px) {
+    max-width: 1720px;
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @media (max-width: variables.$xl) {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 900;
+  white-space: pre-line;
+
+  @media (max-width: variables.$xl) {
+    font-size: 1rem;
+  }
+}
+
+.label {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+@mixin boxesWrapper {
+  flex: 1;
+  height: 38.125rem;
+  width: -webkit-fill-available;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &.hovered {
+    overflow: hidden;
+  }
+
+  .hoverImage {
+    position: relative;
+    transition: all 0.3s ease;
+    transform: scale(0);
+    visibility: hidden;
+
+    &.hovered {
+      visibility: visible;
+      transform: scale(1);
+      z-index: 100;
+      border-radius: 20px;
+      background-color: var(--bg);
+      animation: ripple 1500ms infinite;
+
+      @keyframes ripple {
+        0% {
+          box-shadow:
+            0 0 0 0px transparent,
+            0 0 0 0px #fff,
+            0 0 0 0px transparent,
+            0 0 0 0px #fff,
+            0 0 0 0px transparent,
+            0 0 0 0px #fff,
+            0 0 0 0px transparent,
+            0 0 0 0px #fff;
+        }
+
+        100% {
+          box-shadow:
+            0 0 0 15px transparent,
+            0 0 0 17px rgba(255, 255, 255, 0),
+            0 0 0 40px transparent,
+            0 0 0 42px rgba(255, 255, 255, 0),
+            0 0 0 70px transparent,
+            0 0 0 72px rgba(255, 255, 255, 0),
+            0 0 0 105px transparent,
+            0 0 0 107px rgba(255, 255, 255, 0);
+        }
+      }
+
+      img {
+        box-shadow: 3px -3px 30px rgba(0, 0, 0, 0.25);
+        border-radius: 20px;
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    .hoverImage {
+      display: none;
+    }
+  }
+}
+
+
+// .virtualize_container {
+//   flex: 1;
+//   height: 38.125rem;
+//   width: -webkit-fill-available;
+//   position: relative;
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   @media (max-width: variables.$xl) {
+//       display: none;
+//   }
+// }
+// .center_image {
+//   position: relative;
+//   transition: all 0.3s ease;
+//   transform: scale(0);
+//   visibility: hidden;
+// }
+// .show_center_image {
+//   visibility: visible;
+//   transform: scale(1);
+//   z-index: 100;
+//   border-radius: 20px;
+//   background-color: var(--bg);
+//   animation: ripple 1500ms infinite;
+//   @keyframes ripple {
+//     0% {
+//       box-shadow:
+//         0 0 0 0px transparent,
+//         0 0 0 0px #fff,
+//         0 0 0 0px transparent,
+//         0 0 0 0px #fff,
+//         0 0 0 0px transparent,
+//         0 0 0 0px #fff,
+//         0 0 0 0px transparent,
+//         0 0 0 0px #fff;
+//     }
+//     100% {
+//       box-shadow:
+//         0 0 0 15px transparent,
+//         0 0 0 17px rgba(255, 255, 255, 0),
+//         0 0 0 40px transparent,
+//         0 0 0 42px rgba(255, 255, 255, 0),
+//         0 0 0 70px transparent,
+//         0 0 0 72px rgba(255, 255, 255, 0),
+//         0 0 0 105px transparent,
+//         0 0 0 107px rgba(255, 255, 255, 0);
+//     }
+//   }
+//   img {
+//     box-shadow: 3px -3px 30px rgba(0, 0, 0, 0.25);
+//     border-radius: 20px;
+//   }
+// }
+.labelContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+
+  button {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  a {
+    max-width: max-content;
+  }
+
+  @media (max-width: variables.$xl) {
+    display: none;
+    // gap: 16px;
+    // >svg {
+    //   width: 32px;
+    // }
+
+    // a,
+    // button {
+    //   max-width: unset;
+    //   width: 100%;
+    //   order: 4;
+    // }
+  }
+
+}

@@ -1,0 +1,38 @@
+@use "../../shared/variables";
+
+.heat-map {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  .empty-list {
+    height: calc(100vh - 100px);
+  }
+  :global {
+    #chart-container {
+      canvas {
+        width: 100%;
+      }
+    }
+  }
+
+  &:has(.breadcrumb) {
+    :global {
+      #chart-container {
+        height: calc(100vh - 200px);
+      }
+    }
+  }
+  @import "./toolbar";
+
+  @media (max-width: variables.$xl) {
+    :global {
+      #toolbar {
+        display: none !important;
+      }
+      #chart-container {
+        height: calc(100vh - 244px);
+      }
+    }
+  }
+}

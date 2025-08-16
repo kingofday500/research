@@ -1,0 +1,100 @@
+@use '../shared/variables';
+
+.pulseOfMarketWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.pulseOfMarketWrapperTable {
+  max-height: 301px;
+
+  .progress_cell_wrapper {
+    width: 130px;
+  }
+
+  :global {
+    thead {
+      th {
+        &:first-child {
+          border-left: unset;
+          border-radius: 0px 6px 6px 0px;
+        }
+
+        &:last-child {
+          border-right: unset;
+          border-radius: 6px 0px 0px 6px;
+        }
+
+        &.asc,
+        &.desc {
+          border-bottom: 2px solid var(--blue);
+        }
+      }
+
+      background-color: var(--hover);
+    }
+
+    tr:hover {
+      td {
+        border: 0;
+      }
+    }
+
+    td {
+      &:first-child {
+        border-radius: 0px 6px 6px 0px;
+      }
+
+      &:last-child {
+        border-radius: 6px 0px 0px 6px;
+      }
+    }
+  }
+
+  .industryIndexTitle {
+    @media (max-width: variables.$xl) {
+      margin-bottom: 10px;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+
+
+
+      th,
+      td {
+        display: table-cell;
+      }
+
+      thead {
+        th {
+
+          &:nth-child(3),
+          &:nth-child(4),
+          &:nth-child(5) {
+            display: none;
+          }
+        }
+      }
+
+      tr {
+
+        td {
+
+          &:nth-child(3),
+          &:nth-child(4),
+          &:nth-child(5) {
+            display: none;
+          }
+        }
+      }
+   
+  }
+
+}

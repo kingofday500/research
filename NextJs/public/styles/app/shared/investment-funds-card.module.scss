@@ -1,0 +1,18 @@
+.investment_funds {
+    width: 300px;
+    height: max-content;
+
+    .rowWrapper {
+        display: flex;
+        gap: 8px;
+    }
+
+    .liheight {
+        padding: 7px 0 8px !important;
+
+        &:last-child {
+            border-bottom: unset;
+        }
+    }
+
+}

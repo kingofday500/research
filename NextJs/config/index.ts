@@ -1,0 +1,88 @@
+const config = {
+  outerNextServerUrl: process.env.NEXT_PUBLIC_OUTER_NEXT_SERVER_URL,
+  useMockForAllApis: process.env.NEXT_PUBLIC_USE_MOCK_FOR_ALL_APIS === 'true',
+  revalidateSitemap: 10 * 1000,
+  lastBuildDateTime: new Date().toISOString(),
+  requestTimeout: 10000,
+  defaultSymbol: 'IRT3SAGF0001',
+  goftinoBaseUrl: process.env.NEXT_PUBLIC_GOFTINO_URL,
+  authApiAddressPrefix: '/api',
+  backendApiAddressPrefix:
+    process.env.NODE_ENV === 'development' ? '/api' : '/backend',
+  breakpoints: {
+    xs: 576,
+    sm: 576,
+    md: 768,
+    lg: 992,
+    xl: 1200,
+    xxl: 1600,
+  },
+  salt: 'kingofday',
+  stockScreenerColumns: {
+    isin: 'InstrumentIsin',
+    name: 'Symbol',
+    isOkToTrade: 'IsOkToTrade',
+  },
+  fundscreenerColumns: {
+    forAgah: 'BelongToAgah',
+    forAgahGroup: 'cellGroup',
+    name: 'Name',
+    etf: 'IsEtf',
+    actions: 'asa-actions',
+    type: 'FundTypeCode',
+    nationalCode: 'NationalCode',
+    nickName: 'NickName',
+    manager: 'Manager',
+    tag: 'Tag',
+    website: 'WebSite',
+    icon: 'Icon',
+    isBookmarked: 'IsBookmarked',
+    fundLifeTime: 'LifeTime',
+    activityStartDate: 'ActivityStartDate',
+    instrumentName: 'InstrumentName',
+    marketing: 'Marketing',
+    profitDate: 'ProfitDate',
+    industryStructure5MostPercent: 'IndustryStructure5MostPercent',
+    corporationPercent: 'CorporationPercent',
+    lastUpdateDateTime: 'LastUpdateDateTime',
+    reOpeningStartTime: 'TradingStartTime',
+    fundType: 'FundType',
+    isComingSoon: 'IsComingSoon',
+    pageUrl: 'PageUrl',
+    //columnId: "columnId"
+  },
+  preconnectUrls: [
+    'https://www.googletagmanager.com',
+    'https://www.googleadservices.com',
+    'https://doubleclick.net',
+    'https://www.clarity.ms',
+    'https://www.google.com',
+    'https://hotjar.com',
+    'https://goftino.agah.com',
+    'https://yektanet.com',
+    'https://yandex.ru',
+  ],
+};
+export const fundScreenerColumnsWidth = {
+  [config.fundscreenerColumns.name]: {
+    min: 284,
+    max: undefined,
+  },
+  [config.fundscreenerColumns.type]: {
+    min: 110,
+    max: 140,
+  },
+  [config.fundscreenerColumns.marketing]: {
+    min: undefined,
+    max: 200,
+  },
+  [config.fundscreenerColumns.profitDate]: {
+    min: undefined,
+    max: 150,
+  },
+  [config.fundscreenerColumns.corporationPercent]: {
+    min: 150,
+    max: undefined,
+  },
+};
+export default config;

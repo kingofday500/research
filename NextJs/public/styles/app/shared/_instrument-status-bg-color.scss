@@ -1,0 +1,28 @@
+@use '../shared/variables';
+
+// Helper mixin for gradient background
+@mixin gradient-background($start-color, $end-color) {
+  background: linear-gradient(
+      180deg,
+      $start-color 0%,
+      $end-color 100%
+    ),
+    linear-gradient(180deg, $end-color 0%, $end-color 100%);
+}
+
+// Main mixin for modal background
+@mixin modal-background($color-variable) {
+  :global {
+    .modal-body {
+      @include gradient-background(rgba(19, 23, 34, 0.5), $color-variable);
+    }
+  }
+}
+
+@mixin shared-modal-styles {
+  :global {
+    .btn-close:not(:hover) svg {
+      color: var(--bg);
+    }
+  }
+}

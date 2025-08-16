@@ -1,0 +1,102 @@
+@use '../../shared/variables';
+.fund_landing_search {
+  position: relative;
+
+  :global {
+    .card {
+      position: absolute;
+      height: auto;
+      width: 48vw;
+      z-index: 55;
+    }
+
+    .input-wrapper {
+      background-color: var(--bg);
+      width: 25.0625rem;
+    }
+  }
+  .list {
+    max-height: 280px;
+    .row_list {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      width: 100%;
+      span {
+        flex: 1;
+      }
+    }
+  }
+  .list_items {
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    color: var(--text);
+    min-width: 9.375rem;
+    direction: rtl !important;
+    justify-content: flex-start;
+    &:first-child {
+      // flex:auto!important;
+      // min-width: 18.75rem;
+      :global(.avatar) {
+        max-width: 24px;
+      }
+    }
+
+    &:nth-child(2),
+    &:nth-child(3) {
+      @media (max-width: variables.$sm) {
+        display: none;
+      }
+    }
+
+    .fund_name {
+      display: flex;
+      gap: 0.55rem;
+      font-weight: 700;
+      font-size: 0.8125rem;
+    }
+  }
+
+  .head {
+    display: flex;
+    position: sticky;
+    top: 0;
+    background-color: var(--bg);
+    z-index: 9;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.9375rem;
+
+    span {
+      flex: 1;
+      color: #8a9ab5;
+      font-size: 0.6875rem;
+      min-width: 9.375rem;
+      text-align: right;
+      opacity: 0.75;
+
+      &:first-child {
+        min-width: 12.75rem;
+      }
+
+      &:nth-child(2),
+      &:nth-child(3) {
+        @media (max-width: variables.$sm) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    :global {
+      .input-wrapper {
+        width: 100%;
+      }
+
+      .card {
+        width: -webkit-fill-available;
+      }
+    }
+  }
+}

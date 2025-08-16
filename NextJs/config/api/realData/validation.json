@@ -1,0 +1,13 @@
+{
+  "date": {
+    "moreThanToday": "زمان انتخاب شده نمی تواند جلو تر از روز جاری باشد",
+    "theStartTimeCannotBeGreaterThanTheEndTime": "زمان شروع نمیتواند از زمان پایان بیشتر باشد",
+    "theEndTimeCannotBeLessThanTheStartTime": "زمان پایان نمی تواند کمتر از زمان شروع باشد",
+    "basedOnTheExistingNatureItCannotBeLess": "زمان انتخاب شده براساس ساختار موجود نمیتواند کمتر از این تاربخ باشد",
+    "basedOnTheExistingNatureItCannotBeMore": "زمان انتخاب شده براساس ساختار موجود نمیتواند بیشتر از این تاربخ باشد"
+  },
+  "numberRange": {
+    "moreThanMaxLimit": "مقدار وارد شده نباید از حداکثر مقدار تعیین شده  ({max}) بیشتر باشد.",
+    "lessThanMinLimit": "مقدار وارد شده نباید از حداقل مقدار تعیین شده ({min}) کمتر باشد."
+  }
+}

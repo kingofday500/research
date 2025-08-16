@@ -1,0 +1,56 @@
+@use "../shared/variables";
+.tooltip {
+    font-family: inherit !important;
+    border-radius: 10px;
+    min-width: 275px !important;
+
+    :global {
+        * {
+            font-family: inherit !important;
+        }
+
+        h1 {
+            font-size: 14px;
+        }
+
+        .introjs-tooltiptext {
+            padding-top: .725rem;
+            padding-bottom: .25rem;
+            opacity: 0.7;
+        }
+
+        .introjs-skipbutton {
+            right: auto;
+            left: 0;
+        }
+
+        .introjs-button {
+            border-radius: 6px;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            font-weight: 400 !important;
+            text-align: center;
+        }
+
+        .introjs-nextbutton {
+            background: var(--blue) !important;
+            color: var(--bg) !important;
+            min-width: 100px;
+        }
+
+        .introjs-bullets {
+            display: none!important;
+        }
+        @media (min-width: variables.$xl) {
+
+            .introjs-tooltipbuttons {
+                display: flex;
+                justify-content: flex-end;
+            }
+          }
+    }
+}
+
+.highlight {
+    border-radius: 16px !important;
+}

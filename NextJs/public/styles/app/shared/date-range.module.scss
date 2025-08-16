@@ -1,0 +1,10 @@
+.date-range {
+    display: flex;
+    gap: 0.625rem;
+    position: relative;
+    .input-group {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+    }
+}

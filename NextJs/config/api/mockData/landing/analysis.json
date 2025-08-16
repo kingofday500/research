@@ -1,0 +1,60 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "title": "تحلیل روند شاخص کل در هفته جاری",
+      "image": "https://ava.agah.com/api/Public/File/Download?uniqueId=abc123",
+      "id": "anl-1001",
+      "publishDateTime": "2025-08-05T09:15:00.000Z",
+      "tags": [
+        {
+          "pageUrl": "/tags/market-analysis",
+          "label": "تحلیل بازار"
+        },
+        {
+          "pageUrl": "/tags/tehran-stock",
+          "label": "بورس تهران"
+        }
+      ],
+      "source": "آوای آگاه",
+      "sourceUrl": "ava.agah.com/content/analysis-1001",
+      "lead": "در این تحلیل به بررسی تأثیر عوامل کلان اقتصادی بر شاخص کل بورس پرداخته ایم."
+    },
+    {
+      "title": "نقش صنعت خودروسازی در بازگشت بازار",
+      "image": "https://ava.agah.com/api/Public/File/Download?uniqueId=def456",
+      "id": "anl-1002",
+      "publishDateTime": "2025-08-04T16:45:00.000Z",
+      "tags": [
+        {
+          "pageUrl": "/tags/auto-industry",
+          "label": "خودروسازی"
+        }
+      ],
+      "source": "آوای آگاه",
+      "sourceUrl": "ava.agah.com/content/analysis-1002",
+      "lead": "تحلیل کارشناسانه در مورد وضعیت فعلی صنعت خودرو و تأثیر آن بر شاخص کل."
+    },
+    {
+      "title": "بررسی نمادهای دارای بیشترین ورود نقدینگی",
+      "image": "https://ava.agah.com/api/Public/File/Download?uniqueId=ghi789",
+      "id": "anl-1003",
+      "publishDateTime": "2025-08-03T11:00:00.000Z",
+      "tags": [
+        {
+          "pageUrl": "/tags/liquidity",
+          "label": "ورود نقدینگی"
+        },
+        {
+          "pageUrl": "/tags/stock-picks",
+          "label": "نمادهای برتر"
+        }
+      ],
+      "source": "آوای آگاه",
+      "sourceUrl": "ava.agah.com/content/analysis-1003",
+      "lead": "در این مقاله نمادهایی که بیشترین ورود نقدینگی را در هفته اخیر داشته اند بررسی می شود."
+    }
+  ]
+}

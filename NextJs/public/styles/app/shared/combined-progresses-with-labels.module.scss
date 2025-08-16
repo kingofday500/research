@@ -1,0 +1,75 @@
+@use './variables';
+
+.progress-bar {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 5px;
+
+  &.columnReverse {
+    flex-direction: column;
+  }
+
+  ul li:first-child {
+    border-radius: 3px 0px 0px 3px;
+  }
+
+  ul li:last-child {
+    border-radius: 0px 3px 3px 0px;
+  }
+
+  .bars {
+    list-style: none;
+    display: flex;
+    gap: 3px;
+    flex-flow: row-reverse;
+
+    li {
+      opacity: 0.8;
+      transition: all 0.3s ease-in-out;
+    }
+  }
+
+
+  .texts {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row-reverse;
+
+    .labelWrapper {
+      display: flex;
+      gap: 1.25rem;
+      padding-left: 20px;
+      padding-right: 20px;
+
+      &:first-child {
+        flex-direction: row-reverse;
+      }
+
+      @media (max-width: variables.$xl) {
+        padding: 0px;
+      }
+
+    }
+
+    .exteraLabelText {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--icon);
+
+      @media (max-width: variables.$xl) {
+        display: none;
+      }
+    }
+
+    li {
+      text-align: left;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    .texts {
+      width: auto !important;
+    }
+  }
+}

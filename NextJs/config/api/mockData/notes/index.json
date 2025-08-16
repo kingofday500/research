@@ -1,0 +1,27 @@
+{
+  "pageProps": {
+    "pageTitle": "یادداشت های من | آگاه ریسرچ ",
+    "pageDescription": "صفحه یادداشت های انتشار برای مشاهده یادداشت های برداشته شده توسط هر کاربر در سامانه آگاه ریسرچ ",
+    "pageCanonicalUrl": "https://research.agah.com/account/my-notes",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "total": 1,
+    "data": [
+      {
+        "id": 39,
+        "entityId": "iro1pklj0001",
+        "icon": "/public/instruments/IRO1PKLJ0001.jpg",
+        "createdAt": "2024-09-11T16:43:28.8895415",
+        "description": "<p>test1</p>",
+        "pageUrl": "/stock/IRO1PKLJ0001",
+        "title": "فارس",
+        "alt": "تصویر نماد فارس"
+      }
+    ]
+  }
+}

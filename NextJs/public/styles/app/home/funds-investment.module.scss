@@ -1,0 +1,169 @@
+@use '../../app/shared/variables';
+@use './utility.module.scss' as u;
+
+.fundsInvestment {
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 2rem 5rem 4rem 5rem;
+
+    .boxesWrapper {
+        @include u.boxesWrapper;
+
+        .topFundsBox {
+            .rowContainer {
+                display: flex;
+                max-width: 600px;
+
+                .topFunds {
+
+                    .main_cell {
+                        max-width: 200px;
+                        min-width: 200px;
+                    }
+
+                    .fund_manager {
+                        max-width: 140px;
+                        min-width: 140px;
+                    }
+
+                    // width: 550px;
+                    h3 {
+                        font-size: 1.125rem;
+                    }
+
+                    .table_container {
+                        max-height: 265px;
+
+                        table {
+                            thead {
+                                th {
+                                    &:last-child {
+                                        min-width: 109px;
+                                    }
+
+                                    &.manager-header {
+                                        text-align: right;
+                                    }
+                                }
+                            }
+
+                            tbody {
+                                tr {
+                                    td {
+                                        padding: 0.5rem !important;
+                                        height: 40px !important;
+
+                                        .title {
+                                            text-overflow: ellipsis;
+                                            overflow: hidden;
+                                            margin-bottom: 0;
+                                            direction: rtl;
+                                        }
+
+                                        .manager-column {
+                                            text-align: right;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .tag {
+                        margin-right: 0.625rem;
+                    }
+                }
+            }
+        }
+
+        .box {
+            .label {
+                display: flex;
+                gap: 8px;
+                font-size: 1rem;
+                font-weight: 700;
+
+            }
+        }
+
+        .assetValuesBox {
+            .asset_value_chart {
+                display: flex;
+                gap: 1.125rem;
+                align-items: center;
+                justify-content: space-between;
+
+                .asset_value_chart_label {
+                    font-size: 0.875rem;
+
+                    .label_title {
+                        font-weight: 700;
+                        color: var(--pics);
+                    }
+
+                    .label_subTitle {
+                        font-weight: 500;
+                        color: var(--gray);
+                    }
+
+                    white-space: noWrap;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+                }
+            }
+        }
+
+        .investmentFundsBox {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+    }
+
+    @media (max-width: variables.$xxl) {
+        .topFundsBox {
+            right: 0px !important;
+        }
+
+        .bestFunds {
+            right: 600px !important;
+        }
+
+        .assetValuesBox {
+            right: 20px !important;
+        }
+
+        .investmentFundsBox {
+            right: 525px !important;
+        }
+
+        .compareBox {
+            right: 310px !important;
+        }
+
+        .arrowLeftBox {
+            right: 210px !important;
+        }
+
+        .returnsTrendBox {
+            right: 560px !important;
+        }
+    }
+
+    @media (max-width: 1366px) {
+        .topFundsBox {
+            right: 0px !important;
+        }
+
+        .bestFunds {
+            &.hovered {
+                left: 0px !important;
+            }
+        }
+            .top_funds_label {
+      font-weight: 700;
+      font-size: 0.875rem;
+    }
+    }
+}

@@ -1,0 +1,46 @@
+@use './mixin.module.scss' as mixin;
+.wrapper {
+  .more_icon {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    gap: 0.25rem;
+    padding: 10px 4px 10px 2px;
+    width: 54px;
+    color: var(--text);
+  }
+}
+.modal {
+  @include mixin.modal_styles;
+  .category_wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 4.5rem 0.75rem 1.5rem;
+    gap: 20px;
+    .category_item {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .category_title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 24px;
+    }
+  }
+  .route_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    // justify-content: space-between;
+    padding: 6px;
+    background: var(--bg);
+    border-radius: 8px;
+    .route_item {
+      width: 106px;
+      height: 100px;
+    }
+  }
+}

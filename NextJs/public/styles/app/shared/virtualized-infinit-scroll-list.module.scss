@@ -1,0 +1,14 @@
+@use '../shared/variables' as v;
+.virualizedInfinitScrollList {
+  height: 100%;
+  @include v.vScroll(6px);
+  .empty_wrapper {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  :global {
+    @import '../../../../node_modules/react-virtualized/styles';
+  }
+}

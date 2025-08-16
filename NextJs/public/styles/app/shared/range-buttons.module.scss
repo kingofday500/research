@@ -1,0 +1,17 @@
+.rangeButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.625rem;
+  button {
+    padding: 0.25rem 0.625rem!important;
+    height: auto;
+    line-height: normal;
+    &:global(:not(.active)) {
+      color: var(--text);
+      &:hover {
+        background-color: var(--hover);
+        color: var(--text);
+      }
+    }
+  }
+}

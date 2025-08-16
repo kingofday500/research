@@ -1,0 +1,236 @@
+{
+  "pageProps": {
+    "pageTitle": "صندوق سرمایه گذاری یاقوت آگاه | ریسرچ آگاه",
+    "pageDescription": "سرمایه گذاری بر روی صندوق یاقوت آگاه و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+    "pageCanonicalUrl": "/fund/etf/14008995656",
+    "pageNotification": "",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "topInfo": {
+      "icon": "/public/funds/14008995656.jpg",
+      "instrumentIsin": "IRT1YGHT0001",
+      "name": "یاقوت آگاه",
+      "nickName": "یاقوت آگاه",
+      "dividendIntervalPeriod": 0,
+      "sellNavPerShareLive": 21555,
+      "sellNavPerShareLiveUpdateDateTime": "2024-01-29T13:17:47",
+      "bubbleLive": 0.116,
+      "fundType": "درآمد ثابت",
+      "dateTime": "2024-01-29T15:00:09.93",
+      "symbol": "یاقوت",
+      "lastPrice": 21580,
+      "lastPriceChangePercent": 0.065,
+      "closingPriceToday": 21580,
+      "closingPriceTodayChangePercent": 0.065,
+      "instrumentState": {
+        "key": "A",
+        "title": "مجاز",
+        "color": "Green"
+      },
+      "timeTable": {
+        "preOpening": "2025-07-09T08:45:00+03:30",
+        "continuousTrading": "2025-07-09T09:00:30+03:30",
+        "endOfConsultation": "2025-07-09T17:30:00+03:30"
+      },
+      "tradeCapital": 2786873782201,
+      "tsetmcURL": "http://www.tsetmc.com/Loader.aspx?ParTree=151311\u0026i=1438514795814416"
+    },
+    "isComingSoon": false,
+    "icon": "/public/funds/14008995656.jpg",
+    "instrumentIsin": "IRT1YGHT0001",
+    "operation": {
+      "fundDate": "2024-01-28",
+      "activityStartDate": "2020-04-08",
+      "indexComplexReturn": {
+        "returnOf1DaysAgo": -0.365,
+        "returnOf7DaysAgo": -1.225,
+        "returnOf30DaysAgo": -2.861,
+        "returnOf90DaysAgo": 7.019,
+        "returnOf180DaysAgo": 6.351,
+        "returnOf365DaysAgo": 37.484,
+        "returnOf3YearsAgo": 75.563,
+        "returnOf5YearsAgo": 1223.901,
+        "returnOf10YearsAgo": 2460.781,
+        "returnOfBeginningDay": 22824.538
+      }
+    },
+    "trends": {
+      "activityStartDate": "2020-04-08",
+      "isProfitSharingAtAll": false,
+      "isSahami": false,
+      "lastTrendDate": "2024-01-28",
+      "isDaramadSabet": true
+    },
+    "symbolTradingInfo": {
+      "symbol": "یاقوت",
+      "lowestPrice": 21579,
+      "highestPrice": 21581,
+      "closingPriceYesterday": 21566,
+      "closingPriceToday": 21580,
+      "bubbleLive": 0.116,
+      "sellNavPerShareLive": 21555,
+      "sellNavPerShareLiveUpdateDateTime": "2024-01-29T13:17:47",
+      "highPriceThreshold": 23722,
+      "lowPriceThreshold": 19410,
+      "individualSellCapital": 1796836845490,
+      "corporationSellCapital": 990066198225,
+      "individualBuyCapital": 1597308409142,
+      "corporationBuyCapital": 1189594634573,
+      "individualBuyCount": 2808,
+      "corporationBuyCount": 12,
+      "corporationSellCount": 15,
+      "individualSellCount": 2517,
+      "tsetmcURL": "http://www.tsetmc.com/Loader.aspx?ParTree=151311\u0026i=1438514795814416",
+      "instrumentIsin": "IRT1YGHT0001",
+      "tradeCapital": 2786873782201,
+      "tradeQuantity": 129144203,
+      "tradeCount": 6461
+    },
+    "summary": {
+      "manager": "سبدگردان آگاه",
+      "dividendIntervalPeriod": 0,
+      "activityStartDate": "2020-04-08",
+      "nav": 81655712923081
+    },
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "صندوق سرمایه گذاری قابل معامله",
+          "value": 1.943
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 0.522
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 0.416
+        },
+        {
+          "key": "سیمان، اهک و گچ",
+          "value": 0.287
+        },
+        {
+          "key": "شرکتهای چند رشته ای صنعتی",
+          "value": 0.258
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 3.28
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 46.64
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 42.38
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 6.85
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 0.85
+        }
+      ],
+      "premiumOwnersAsKeyValue": [
+        {
+          "key": "شرکت سبدگردان آگاه(سهامی خاص)",
+          "value": 99
+        },
+        {
+          "key": "شرکت مشاور سرمایه گذاری آوای آگاه(سهامی خاص)",
+          "value": 1
+        }
+      ],
+      "lastStockHoldersAsKeyValue": [
+        {
+          "key": "ETFکدرزروصندوقهای سرمایه گذاری قابل معامله",
+          "value": 24.23
+        },
+        {
+          "key": "شرکت آگه پردازان هوشمند-سهامی خاص -",
+          "value": 3.63
+        },
+        {
+          "key": "شرکت پتروشیمی نوری -سهامی عام -",
+          "value": 3.13
+        },
+        {
+          "key": "شرکت سرمایه گذاری ارشک -سهامی عام -",
+          "value": 2.59
+        },
+        {
+          "key": "شرکت سبدگردان آگاه -سهامی خاص -",
+          "value": 2.25
+        },
+        {
+          "key": "BFMصندوق سرمایه گذاری .ا.ب .آگاه",
+          "value": 2.04
+        },
+        {
+          "key": "شرکت اسپرلوس همراهان هوشمند-سهامی خاص -",
+          "value": 1.64
+        },
+        {
+          "key": "شرکت همراه کسب وکارهای هوشمند-سهامی خاص -",
+          "value": 1.31
+        },
+        {
+          "key": "شرکت سرمایه گذاری سپه -سهامی عام -",
+          "value": 1.19
+        },
+        {
+          "key": "شرکت تامین سرمایه خلیج فارس -سهامی عام -",
+          "value": 1.11
+        },
+        {
+          "key": "PRXسبد-شرک56359--شرک08683-",
+          "value": 1.03
+        }
+      ]
+    },
+    "name": "یاقوت آگاه",
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShare": 21556,
+      "purchaseNavPerShare": 21567,
+      "statisticalNavPerShare": 21522,
+      "sellStatisticalNavDifferencePercent": -0.158,
+      "assetDate": "2024-01-28",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 5000000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 75.76,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacityVisible": false,
+      "investmentManagers": "علیرضا حجت نیا,قاسم آزاد,معصومه شهبازی",
+      "auditor": "موسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود",
+      "marketing": "صندوق سرمایه گذاری اختصاصی بازارگردانی آگاه",
+      "marketingVisible": true,
+      "fundGuarantor": "",
+      "fundGuarantorVisible": false,
+      "webSite": "http://www.yaghootfund.ir",
+      "trustee": "مؤسسه حسابرسی و خدمات مدیریت سامان پندار"
+    }
+  }
+}

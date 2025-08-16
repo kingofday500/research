@@ -1,0 +1,12 @@
+@mixin modal_styles {
+  &.modal {
+    :global(.modal-content) {
+      margin-top: 0 !important;
+      padding: 0 !important;
+      max-height: 100% !important;
+    }
+    :global(.modal-body) {
+      background-color: var(--hover);
+    }
+  }
+}

@@ -1,0 +1,230 @@
+@use '../../shared/variables';
+
+.site-search-modal {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg);
+  z-index: 1000;
+  padding: 1.25rem 3.75rem;
+  max-height: initial;
+  align-items: flex-start;
+
+  .searchModalWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .close_icon {
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    border-radius: 6px;
+    padding: 4px;
+
+    &:hover {
+      background-color: var(--hover);
+    }
+  }
+
+  :global {
+    .form-control {
+      max-width: 742px;
+      flex: 1;
+
+      .input-wrapper {
+        min-height: 54px;
+      }
+
+      @media only screen and (max-width: variables.$md) {
+        max-width: 90%;
+      }
+    }
+  }
+
+  .list {
+    height: calc(100dvh - 250px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    &:hover {
+      &::-webkit-scrollbar {
+        display: block;
+      }
+
+      li {
+        &:hover {
+          cursor: pointer;
+          background-color: var(--hover);
+        }
+      }
+    }
+  }
+
+
+  .listItem {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+
+    .text {
+      direction: rtl;
+      text-align: right;
+      font-size: .875rem;
+      font-weight: 700;
+
+      .company-name {
+        font-size: 0.625rem;
+        opacity: 0.75;
+      }
+    }
+  }
+
+  // &:not(.with-title) {
+  //   margin-top: 1.25rem;
+
+  //   @media only screen and (max-width: variables.$md) {
+  //     padding: 1.5rem 1.25rem 2.5rem 1.25rem;
+  //     margin-top: 0;
+  //   }
+  // }
+  .result {
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    > div {
+      flex: 1;
+    }
+  }
+
+  .result,
+  .tab-result {
+    margin-top: 4.0625rem;
+    height: auto;
+
+    .tab-title-wrapper {
+      display: flex;
+      gap: 0.2188rem;
+
+      :global {
+        .search-badge {
+          display: flex;
+          color: var(--bg);
+          font-size: 0.625rem;
+          font-weight: 700;
+          width: 1rem;
+          height: 1rem;
+          justify-content: center;
+          align-items: center;
+          border-radius: 6.25rem;
+          background: var(--blue);
+        }
+      }
+    }
+
+    .head {
+      background: var(--hover);
+      border-radius: 6px;
+      margin-bottom: 1.25rem;
+      padding: 0.3125rem 0.625rem;
+      display: flex;
+      align-items: center;
+      flex-direction: row-reverse;
+      justify-content: flex-end;
+      gap: 0.625rem;
+      font-size: 0.875rem;
+      font-weight: bold;
+
+
+      @media(max-width: variables.$xl) {
+        display: none;
+
+      }
+
+    }
+
+    :global {
+      .tabs {
+        .tab-nav-list {
+          justify-content: space-between;
+
+          .tab-title {
+            gap: 0.3125rem;
+
+            &.active {
+              .icon {
+                svg {
+                  stroke: var(--blue);
+                }
+              }
+            }
+
+            .icon {
+              svg {
+                vertical-align: middle;
+              }
+            }
+          }
+        }
+
+        .tab-result {
+          margin-top: 2.25rem;
+        }
+
+        .coming-soon-text {
+          white-space: nowrap;
+        }
+      }
+    }
+
+    .btn-close {
+      left: 0.625rem !important;
+      top: 2.1875rem !important;
+      margin: 0 !important;
+    }
+  }
+
+  :global {
+    .modal-coming-soon {
+      max-height: 315px;
+    }
+  }
+
+  .titleWrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .listItemWrapper {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .additional_fundType {
+    font-size: 0.625rem;
+    color: var(--text);
+    opacity: 0.5;
+  }
+
+  @media only screen and (max-width: variables.$xl) {
+    padding: 24px 20px;
+  }
+}
+
+.resualtLoading {
+  display: flex;
+  justify-content: center;
+  height: 100px;
+  align-items: end;
+
+  @media(max-width: variables.$xl) {
+    display: none;
+
+  }
+}

@@ -1,0 +1,7 @@
+@use '../shared/variables';
+
+.breadcrumb-wrapper {
+  @media (max-width: variables.$xl) {
+    margin-top: 1rem;
+  }
+}

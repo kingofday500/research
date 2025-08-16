@@ -1,0 +1,20 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "bookmarks": [],
+    "columnGroups": [
+      {
+        "userId": "833876cb-0069-4c78-863f-b2a97692d2ea",
+        "title": "تب 100",
+        "columns": [132, 161, 166, 1, 2, 3, 57, 77, 115, 4, 60, 56],
+        "defaultColumnGroupId": null,
+        "id": "b71bba4c-43ed-4453-a5e4-fd90c1fdb73d",
+        "hashId": null,
+        "createdAt": "2024-08-27T12:41:56.5900428"
+      }
+    ],
+    "strategies": []
+  }
+}

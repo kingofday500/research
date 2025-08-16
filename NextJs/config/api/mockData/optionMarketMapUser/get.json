@@ -1,0 +1,12 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "id": "d89f9943-4854-4598-d4ee-08dd393229d2",
+      "title": "تست 23",
+      "preDefinedValues": [{ "filterInfoId": 3, "value": "[\"اختیار خرید\"]" }]
+    }
+  ]
+}

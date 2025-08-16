@@ -1,0 +1,44 @@
+.wrapper {
+  overflow: auto;
+
+  :global {
+    @import './custom-style-table';
+  }
+}
+.message-modal {
+  :global {
+    .modal-body {
+      .modal-content {
+        min-height: 21.1875rem;
+      }
+    }
+  }
+  .modal-title-text {
+    a {
+      display: flex;
+      align-items: center;
+      color: var(--blue);
+      gap: 0.3125rem;
+      font-weight: 700;
+      font-size: 0.8125rem;
+      text-decoration: none;
+    }
+  }
+
+  .modal-description {
+    max-width: 40.6875rem;
+    margin-top: 0.625rem;
+    font-size: 0.8125rem;
+    line-height: 1.3125rem;
+  }
+  &:global(.fullscreen) {
+    .modal-description {
+      max-width: 100%;
+    }
+  }
+
+  .cursorPointer {
+    cursor: pointer;
+  }
+
+}

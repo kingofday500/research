@@ -1,0 +1,112 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "tradingInfo": {
+      "bestLimits": [
+        {
+          "rowPlace": 1,
+          "buyQuantity": 100,
+          "buyNumber": 50,
+          "buyPrice": 149.5,
+          "sellPrice": 150.5,
+          "sellNumber": 60,
+          "sellQuantity": 120
+        },
+        {
+          "rowPlace": 2,
+          "buyQuantity": 80,
+          "buyNumber": 30,
+          "buyPrice": 149.0,
+          "sellPrice": 151.0,
+          "sellNumber": 55,
+          "sellQuantity": 110
+        },
+        {
+          "rowPlace": 3,
+          "buyQuantity": 60,
+          "buyNumber": 20,
+          "buyPrice": 148.5,
+          "sellPrice": 151.5,
+          "sellNumber": 45,
+          "sellQuantity": 90
+        },
+        {
+          "rowPlace": 4,
+          "buyQuantity": 40,
+          "buyNumber": 10,
+          "buyPrice": 148.0,
+          "sellPrice": 152.0,
+          "sellNumber": 35,
+          "sellQuantity": 70
+        },
+        {
+          "rowPlace": 5,
+          "buyQuantity": 20,
+          "buyNumber": 5,
+          "buyPrice": 147.5,
+          "sellPrice": 152.5,
+          "sellNumber": 25,
+          "sellQuantity": 50
+        }
+      ],
+      "bestLimitTotal": {
+        "updateDatetime": "2025-05-31T11:06:18.955Z",
+        "sellTotalQuantity": 440,
+        "buyTotalQuantity": 300
+
+      },
+      "optionName": "ضسپا۴۰۰۳",
+      "tradedQuantity": 500,
+      "tradedCount": 25,
+      "notionalValue": 75000,
+      "contractSize": 100,
+      "requiredMargin": 1500,
+      "firstMargin": 500,
+      "bepDistance": 2.5,
+      "bep": 3.0,
+      "bepDistancePercent": 0.35,
+      "averageValueMonthly": 60000,
+      "averageQuantityMonthly": 400,
+      "customerPower": 120000,
+      "individualBuyQuantity": 200,
+      "individualSellQuantity": 150,
+      "corporationBuyQuantity": 300,
+      "corporationSellQuantity": 250,
+      "individualBuyCount": 10,
+      "individualSellCount": 8,
+      "corporationBuyCount": 12,
+      "corporationSellCount": 9
+    },
+    "furtherInfo": {
+      "optionName": "AAPL_150_C_20250318",
+      "instrumentIsin": "US0378331005",
+      "symbol": "AAPL",
+      "lastPrice": 150,
+      "lastPriceChangePercent": 1.67,
+      "closingPriceToday": 152,
+      "closingPriceTodayChangePercent": 1.33,
+      "tradeCapital": 1000000,
+      "tradeQuantity": 10000,
+      "ownershipChangePercentage": 0.5,
+      "maximumCashFlow": 200000,
+      "customerPower": 120000,
+      "closingPriceYesterday": 148,
+      "hightThresholdPercent": 5,
+      "highPriceThreshold": 140,
+      "highestPrice": 29,
+      "lowestPrice": 28,
+      "lowPriceThreshold": 130,
+      "individualBuyQuantity": 200,
+      "individualSellQuantity": 150,
+      "corporationSellQuantity": 180,
+      "corporationBuyQuantity": 220,
+      "individualBuyCount": 10,
+      "individualSellCount": 8,
+      "corporationBuyCount": 12,
+      "corporationSellCount": 9,
+      "averageQuantityMonthly": 500
+    }
+  }
+}

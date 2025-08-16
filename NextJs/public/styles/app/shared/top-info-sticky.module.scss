@@ -1,0 +1,188 @@
+@use "../shared/variables";
+.top-info-sticky {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  position: fixed;
+  z-index: 988;
+  right: 0;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  width: 100%;
+  gap: 8px;
+  background-color: var(--bg);
+  padding: 0.8125rem 0.75rem;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  border-top: 1px solid var(--border);
+
+  :global{
+  .logo{
+    display: flex;
+  }
+  .hx.label {
+    font-weight: 700;
+    text-align:center;
+  }
+  @media (max-width: variables.$md) {
+    padding: .625rem;
+    display: block;
+  }
+
+  .action button {
+    height: auto;
+    padding: 6px 10px;
+
+    @media (max-width: variables.$md) {
+      width: auto;
+    }
+
+  }
+
+  .vertical-scroll-bar {
+    @media (max-width: variables.$md) {
+      &::-webkit-scrollbar {
+        height: .1875rem;
+      }
+    }
+
+  }
+
+  .action button .text {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+  }
+
+  // @media (min-width: $md) {
+  display: flex;
+  padding: 0.3125rem 3.75rem;
+  flex-direction: row;
+  align-items: center;
+
+  .wrapper-name.row {
+    flex: inherit;
+  }
+
+  
+
+  .wrapper-name {
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+  
+    .logoWrapper{
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  .label {
+    font-size: 0.875rem;
+  }
+
+  .right-prices {
+    display: flex;
+    gap: 1.875rem;
+
+    @media (max-width: variables.$sm) {
+      white-space: nowrap;
+      justify-content: flex-start !important;
+    }
+
+    @media (max-width: variables.$xl) {
+      justify-content: space-around;
+    }
+
+    .price {
+      display: flex;
+      justify-content: space-between;
+      flex-direction: column;
+
+      @media (max-width: variables.$sm) {
+        text-align: center;
+      }
+
+      .top-title {
+        opacity: 0.75;
+      }
+
+      .price-number {
+        // font-size: 1.5rem;
+        font-size: .8125rem;
+        line-height: .75rem;
+        font-weight: 700;
+      }
+
+      .base-currency {
+        color: var(--green);
+        // margin-right: .625rem;
+      }
+
+      &.bubble {
+        align-self: flex-start;
+
+        .price-percent {
+          //   font-size: 1.5rem;
+          margin-right: 0;
+          font-weight: bold;
+        }
+      }
+
+      .price-percent {
+        font-size: .8125rem;
+        display: inline-block;
+        direction: ltr;
+        margin-right: .3125rem;
+      }
+    }
+  }
+
+  .action-mobile {
+    display: inline-block;
+  }
+
+  .action-desktop {
+    display: none;
+  }
+
+  @media (min-width: variables.$md) {
+    .action-mobile {
+      display: none;
+    }
+
+    .action-desktop {
+      align-items: center;
+      display: flex;
+    }
+  }
+}
+}
+
+.top-info-sticky-hide {
+  bottom: -45px;
+  // z-index: 998;
+  // @media (min-width: $md) {
+  bottom: unset;
+  top: 0;
+  // }
+}
+
+.top-info-sticky-show {
+  visibility: visible;
+  bottom: 0;
+  top: 60px;
+  bottom: unset;
+
+  @media (max-width: variables.$md) {
+    top: 3.625rem;
+
+  }
+    @media (max-width: variables.$xl) {
+  z-index: 998;
+  visibility: visible;
+  bottom: 0;
+  top: 48px;
+  bottom: unset;
+  }
+
+}

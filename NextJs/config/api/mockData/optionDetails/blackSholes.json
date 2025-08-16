@@ -1,0 +1,18 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 0,
+  "data": {
+    "underlyingAssetPrice":45,
+    "callDelta": 0.52,
+    "callGamma": 0.04,
+    "callTeta": -0.01,
+    "callVega": 0.12,
+    "callRho": 0.09,
+    "putDelta": -0.48,
+    "putGamma": 0.04,
+    "putTeta": -0.02,
+    "putVega": 0.12,
+    "putRho": -0.07
+  }
+}

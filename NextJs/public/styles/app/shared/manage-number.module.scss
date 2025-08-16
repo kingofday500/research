@@ -1,0 +1,43 @@
+@use '../shared/variables';
+
+.manage-number {
+  display: inline-block;
+  cursor: pointer;
+  direction: rtl !important;
+
+  &.disabled-tooltip {
+    cursor: default !important;
+  }
+
+  &.positive {
+    color: var(--green);
+  }
+
+  &.negative {
+    color: var(--red);
+  }
+
+  &.zero {
+    color: inherit;
+  }
+}
+
+.manage-number-separation {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+  gap: 4px;
+  .manage-number-separation_number {
+    display: inline-block;
+    direction: ltr;
+  }
+}
+.manage-number-separation_currency {
+  font-weight: normal;
+  font-size: 0.8125rem;
+  // margin-right: 3px;
+}
+.manage-number-separation_prefix {
+  // margin-left: 4px;
+}

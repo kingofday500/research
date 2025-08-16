@@ -1,0 +1,22 @@
+.noteWrapper{
+  gap: 8px;
+  display: flex;
+}
+.container {
+  .wrapper {
+    padding-bottom: 1.5rem;
+  }
+  .content {
+    font-weight: 400;
+    line-height: 21px;
+    text-align: justify;
+    padding: 0 10px;
+  }
+  .operation {
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    button {
+      width: 100%;
+    }
+  }
+}

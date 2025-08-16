@@ -1,0 +1,176 @@
+@use '../shared/variables';
+.wrapper_table_progress {
+  display: flex;
+  .table-progress {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    thead {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 1;
+
+      th {
+        font-weight: 700;
+        padding: 0 0.625rem;
+        line-height: 21px;
+        text-align: center;
+        position: relative;
+        user-select: none;
+        white-space: nowrap;
+        color: var(--text);
+        opacity: 0.75;
+        border-bottom: solid 1px var(--border);
+        border-top: solid 1px var(--border);
+
+        &.right {
+          text-align: right;
+        }
+
+        &.center {
+          text-align: center;
+        }
+
+        &.left {
+          text-align: left;
+        }
+
+        &.nowrap {
+          white-space: nowrap;
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        position: relative;
+        font-weight: 700;
+        z-index: 2;
+        height:var(--height-row) !important;
+        transition: all 0.5s ease-in-out;
+        transform: translateY(0px);
+        color: var(--color-row);
+        &::after {
+          transition: all 0.3s;
+          content: '';
+          display: block;
+          height:var(--height-row) !important;
+          background-color: var(--bg-progress);
+          width: var(--width-progress);
+          position: absolute;
+          top: 0;
+          z-index: 1;
+          opacity: 0.1;
+        }
+        &.first_progress::after {
+          background-color: var(--color-row);
+          left: 0.5px;
+        }
+        &.second_progress::after {
+          background-color: var(--color-row);
+          right: 0.5px;
+        }
+        td {
+          padding: 0.625rem;
+          border-bottom: solid 1px var(--border);
+          text-align: center;
+          direction: ltr;
+          height: 36px;
+          font-weight: 700;
+
+          .ticker-view {
+            justify-content: center;
+          }
+
+          &.right {
+            text-align: right;
+          }
+
+          &.center {
+            text-align: center;
+          }
+
+          &.left {
+            text-align: left;
+          }
+
+          &.nowrap {
+            white-space: nowrap;
+          }
+
+          .have-icon {
+            display: flex;
+            gap: 0.625rem;
+            justify-content: flex-end;
+            align-items: center;
+
+            a {
+              display: flex;
+              gap: 0.625rem;
+              justify-content: flex-end;
+              align-items: center;
+            }
+
+            img,
+            svg {
+              vertical-align: middle;
+              max-width: 24px;
+              border-radius: 100px;
+            }
+
+            a {
+              text-decoration: none;
+              color: inherit;
+            }
+          }
+
+          .chart-cell {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            direction: rtl;
+            padding: 0 1.25rem;
+          }
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: variables.$sm) {
+    overflow: auto;
+    td {
+      padding: 0.5rem;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    table {
+      &:first-child {
+        th {
+          &:first-child {
+            border-start-start-radius: 10px;
+            border-end-start-radius: 10px;
+          }
+        }
+      }
+      &:last-child {
+        th {
+          &:last-child {
+            border-start-end-radius: 10px;
+            border-end-end-radius: 10px;
+          }
+        }
+      }
+    }
+
+    thead {
+      th {
+        white-space: nowrap;
+        background-color: var(--hover);
+        color: var(--text);
+        opacity: 1;
+        padding: 0 0.5rem;
+      }
+    }
+  }
+}

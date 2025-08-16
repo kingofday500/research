@@ -1,0 +1,869 @@
+{
+  "pageProps": {
+    "pageTitle": "نمای لحظه ای بازار بورس ایران | ریسرچ آگاه",
+    "pageDescription": "در این صفحه از ریسرچ آگاه می توانید نمای لحظه ای بازار بورس ایران شامل: وضعیت شاخص ها، صفوف خرید و فروش، تغییرات سهامداران درصدی و غیره را مشاهده نمائید",
+    "pageCanonicalUrl": "https://research.agah.com/market-overview",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "totalTradeValue": 1196876649976094,
+    "isPreOpening": false,
+    "bourse": {
+      "today": [],
+      "tradeValue": 137745348788045
+    },
+    "faraBourse": {
+      "today": [],
+      "tradeValue": 879047180034848
+    },
+    "hamVazn": {
+      "today": []
+    },
+    "instrumentCashFlow": [
+      {
+        "pageUrl": "/stock/IRO1BPAR0001",
+        "value": 2396100482720,
+        "instrumentIsin": "IRO1BPAR0001",
+        "symbol": "وپارس"
+      },
+      {
+        "pageUrl": "/stock/IRO3SMBZ0001",
+        "value": 336207752950,
+        "instrumentIsin": "IRO3SMBZ0001",
+        "symbol": "حسینا"
+      },
+      {
+        "pageUrl": "/stock/IRO3ZGDZ0001",
+        "value": 293371338250,
+        "instrumentIsin": "IRO3ZGDZ0001",
+        "symbol": "دزاگرس"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSEP0001",
+        "value": 247757117100,
+        "instrumentIsin": "IRO1SSEP0001",
+        "symbol": "سپاها"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSAP0001",
+        "value": 216062658370,
+        "instrumentIsin": "IRO1SSAP0001",
+        "symbol": "وساپا"
+      },
+      {
+        "pageUrl": "/stock/IRO1PNES0001",
+        "value": -522244034855,
+        "instrumentIsin": "IRO1PNES0001",
+        "symbol": "شپنا"
+      },
+      {
+        "pageUrl": "/stock/IRO1MSMI0001",
+        "value": -522298263500,
+        "instrumentIsin": "IRO1MSMI0001",
+        "symbol": "فملی"
+      },
+      {
+        "pageUrl": "/stock/IRO1PNBA0001",
+        "value": -590680651070,
+        "instrumentIsin": "IRO1PNBA0001",
+        "symbol": "شبندر"
+      },
+      {
+        "pageUrl": "/stock/IRO1PKLJ0001",
+        "value": -655519201900,
+        "instrumentIsin": "IRO1PKLJ0001",
+        "symbol": "فارس"
+      },
+      {
+        "pageUrl": "/stock/IRO1FOLD0001",
+        "value": -1095024381820,
+        "instrumentIsin": "IRO1FOLD0001",
+        "symbol": "فولاد"
+      }
+    ],
+    "fundCashFlow": [
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14011317745",
+        "pageUrl": "/fund/etf/14011317745",
+        "value": 945055846171,
+        "symbol": "آوند"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14009565707",
+        "pageUrl": "/fund/etf/14009565707",
+        "value": 805243986566,
+        "symbol": "همای"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14008962873",
+        "pageUrl": "/fund/etf/14008962873",
+        "value": 676760333951,
+        "symbol": "افران"
+      },
+      {
+        "fundType": "کالایی",
+        "nationalCode": "14007587916",
+        "pageUrl": "/fund/etf/14007587916",
+        "value": 631931624391,
+        "symbol": "عیار"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14010227237",
+        "pageUrl": "/fund/etf/14010227237",
+        "value": 494142862923,
+        "symbol": "کارا"
+      },
+      {
+        "fundType": "سهامی",
+        "nationalCode": "14009108895",
+        "pageUrl": "/fund/etf/14009108895",
+        "value": -258225253560,
+        "symbol": "دارا یکم"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14011393032",
+        "pageUrl": "/fund/etf/14011393032",
+        "value": -266725476797,
+        "symbol": "لبخند"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14011520410",
+        "pageUrl": "/fund/etf/14011520410",
+        "value": -267813745019,
+        "symbol": "اعتبار"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14009649560",
+        "pageUrl": "/fund/etf/14009649560",
+        "value": -450136364390,
+        "symbol": "فردا"
+      },
+      {
+        "fundType": "درآمد ثابت",
+        "nationalCode": "14008995656",
+        "pageUrl": "/fund/etf/14008995656",
+        "value": -623906436057,
+        "symbol": "یاقوت"
+      }
+    ],
+    "bourseIndexAffects": [
+      {
+        "pageUrl": "/stock/IRO1PKLJ0001",
+        "instrumentIsin": "IRO1PKLJ0001",
+        "symbol": "فارس",
+        "icon": "/public/instruments/IRO1PKLJ0001.jpg",
+        "lastPriceChangePercent": -2.991,
+        "lastPrice": 10380,
+        "affect": -6582.83,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1FOLD0001",
+        "instrumentIsin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "icon": "/public/instruments/IRO1FOLD0001.jpg",
+        "lastPriceChangePercent": -2.998,
+        "lastPrice": 5500,
+        "affect": -5078.19,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1MSMI0001",
+        "instrumentIsin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "icon": "/public/instruments/IRO1MSMI0001.jpg",
+        "lastPriceChangePercent": -2.539,
+        "lastPrice": 8060,
+        "affect": -2934.06,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1PASN0001",
+        "instrumentIsin": "IRO1PASN0001",
+        "symbol": "پارسان",
+        "icon": "/public/instruments/IRO1PASN0001.jpg",
+        "lastPriceChangePercent": -2.996,
+        "lastPrice": 60220,
+        "affect": -1891.62,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1GDIR0001",
+        "instrumentIsin": "IRO1GDIR0001",
+        "symbol": "وغدیر",
+        "icon": "/public/instruments/IRO1GDIR0001.jpg",
+        "lastPriceChangePercent": -2.982,
+        "lastPrice": 10410,
+        "affect": -1557.31,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1TAMN0001",
+        "instrumentIsin": "IRO1TAMN0001",
+        "symbol": "شستا",
+        "icon": "/public/instruments/IRO1TAMN0001.png",
+        "lastPriceChangePercent": -2.915,
+        "lastPrice": 1332,
+        "affect": -1435.95,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO1GOLG0001",
+        "instrumentIsin": "IRO1GOLG0001",
+        "symbol": "کگل",
+        "icon": "/public/instruments/IRO1GOLG0001.jpg",
+        "lastPriceChangePercent": -2.987,
+        "lastPrice": 3378,
+        "affect": -1294,
+        "marketPositionColor": ""
+      }
+    ],
+    "faraBourseIndexAffects": [
+      {
+        "pageUrl": "/stock/IRO3MPGZ0001",
+        "instrumentIsin": "IRO3MPGZ0001",
+        "symbol": "ومپنا",
+        "lastPriceChangePercent": 2.999,
+        "lastPrice": 17860,
+        "affect": 18.35,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3SAIZ0001",
+        "instrumentIsin": "IRO3SAIZ0001",
+        "symbol": "وسپهر",
+        "lastPriceChangePercent": -2.981,
+        "lastPrice": 4393,
+        "affect": -14.16,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3EELZ0001",
+        "instrumentIsin": "IRO3EELZ0001",
+        "symbol": "انتخاب",
+        "icon": "/public/instruments/IRO3EELZ0001.png",
+        "lastPriceChangePercent": -2.954,
+        "lastPrice": 1840,
+        "affect": -11.63,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3SBLZ0001",
+        "instrumentIsin": "IRO3SBLZ0001",
+        "symbol": "فصبا",
+        "lastPriceChangePercent": -3,
+        "lastPrice": 4656,
+        "affect": -10.5,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3PNLZ0001",
+        "instrumentIsin": "IRO3PNLZ0001",
+        "symbol": "شاوان",
+        "icon": "/public/instruments/IRO3PNLZ0001.png",
+        "lastPriceChangePercent": -2.955,
+        "lastPrice": 21350,
+        "affect": -9.17,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3BSAP0001",
+        "instrumentIsin": "IRO3BSAP0001",
+        "symbol": "سامان",
+        "lastPriceChangePercent": -0.722,
+        "lastPrice": 1924,
+        "affect": -8.73,
+        "marketPositionColor": ""
+      },
+      {
+        "pageUrl": "/stock/IRO3SMBZ0001",
+        "instrumentIsin": "IRO3SMBZ0001",
+        "symbol": "حسینا",
+        "icon": "/public/instruments/IRO3SMBZ0001.jpg",
+        "lastPriceChangePercent": 2.805,
+        "lastPrice": 58650,
+        "affect": 7.26,
+        "marketPositionColor": ""
+      }
+    ],
+    "normalMarketCashFlow": [
+      "08:45|0",
+      "08:46|0",
+      "08:47|0",
+      "08:48|0",
+      "08:49|0",
+      "08:50|0",
+      "08:51|0",
+      "08:52|0",
+      "08:53|0",
+      "08:54|0",
+      "08:55|0",
+      "08:56|0",
+      "08:57|0",
+      "08:58|0",
+      "08:59|0",
+      "09:00|0",
+      "09:01|-21975568728",
+      "09:02|-227743720586",
+      "09:03|-472076251434",
+      "09:04|-501141928975",
+      "09:05|-443851525673",
+      "09:06|-519920124544",
+      "09:07|-490866806823",
+      "09:08|-635530435980",
+      "09:09|-651686350130",
+      "09:10|-625596069445",
+      "09:11|-493712518532",
+      "09:12|-528229977005",
+      "09:13|-512900909674",
+      "09:14|-571549514341",
+      "09:15|-620242311814",
+      "09:16|-695832813763",
+      "09:17|-810150872014",
+      "09:18|-857318481964",
+      "09:19|-1310348230626",
+      "09:20|-1906567175029",
+      "09:21|-2024607134573",
+      "09:22|-2306698555208",
+      "09:23|-2690094758306",
+      "09:24|-2923706086046",
+      "09:25|-3028542403010",
+      "09:26|-3184208014092",
+      "09:27|-3470851158483",
+      "09:28|-3661163616859",
+      "09:29|-3874998728979",
+      "09:30|-4332032922566",
+      "09:31|-5034062449942",
+      "09:32|-5176775682894",
+      "09:33|-5514978381402",
+      "09:34|-5645711370927",
+      "09:35|-5651725062235",
+      "09:36|-5845158122478",
+      "09:37|-6172749246806",
+      "09:38|-6276661686340",
+      "09:39|-6396189322632",
+      "09:40|-6454242395453",
+      "09:41|-6499983404825",
+      "09:42|-6568624214164",
+      "09:43|-6617554342853",
+      "09:44|-6839324238685",
+      "09:45|-7054961327044",
+      "09:46|-7440665746065",
+      "09:47|-7499501362209",
+      "09:48|-7587976144443",
+      "09:49|-7474926465747",
+      "09:50|-7536082887102",
+      "09:51|-7520416489627",
+      "09:52|-7486534622179",
+      "09:53|-7556919680655",
+      "09:54|-7591619499532",
+      "09:55|-7629129870167",
+      "09:56|-7681143396661",
+      "09:57|-7463479025332",
+      "09:58|-7455424882351",
+      "09:59|-7446681344205",
+      "10:00|-7549355570427",
+      "10:01|-7569906616333",
+      "10:02|-7353127136429",
+      "10:03|-7371575496220",
+      "10:04|-7410837713633",
+      "10:05|-7478578534099",
+      "10:06|-7906495923696",
+      "10:07|-7942152979220",
+      "10:08|-8053149016910",
+      "10:09|-8143063344308",
+      "10:10|-8262991219750",
+      "10:11|-8273779554042",
+      "10:12|-8446361758985",
+      "10:13|-8326347963361",
+      "10:14|-8262757550829",
+      "10:15|-8263503095110",
+      "10:16|-8278531739396",
+      "10:17|-8284990122477",
+      "10:18|-8229088180393",
+      "10:19|-8185869571122",
+      "10:20|-8212486594395",
+      "10:21|-8266218965313",
+      "10:22|-8291346648748",
+      "10:23|-8277864949934",
+      "10:24|-8258106175712",
+      "10:25|-8240526091828",
+      "10:26|-8268205991233",
+      "10:27|-8288991996554",
+      "10:28|-8297723240584",
+      "10:29|-8327084608920",
+      "10:30|-8303891128801",
+      "10:31|-8360853774771",
+      "10:32|-8347315976100",
+      "10:33|-8376046067582",
+      "10:34|-8349749643810",
+      "10:35|-8411060643264",
+      "10:36|-8391714692193",
+      "10:37|-8402679903277",
+      "10:38|-8397178924743",
+      "10:39|-8300622391511",
+      "10:40|-8314756317058",
+      "10:41|-8293008458745",
+      "10:42|-8302524697104",
+      "10:43|-8282965860052",
+      "10:44|-8354660362525",
+      "10:45|-8374125314048",
+      "10:46|-8366029154178",
+      "10:47|-8342595623097",
+      "10:48|-8328566431887",
+      "10:49|-8144098829423",
+      "10:50|-8136236260837",
+      "10:51|-8174191689545",
+      "10:52|-8100041945260",
+      "10:53|-8196889097180",
+      "10:54|-8252516975468",
+      "10:55|-8252939109216",
+      "10:56|-8344023345312",
+      "10:57|-8374273101814",
+      "10:58|-8385302948431",
+      "10:59|-8352372022128",
+      "11:00|-8375081406784",
+      "11:01|-8448445635427",
+      "11:02|-8485135641341",
+      "11:03|-8523760190520",
+      "11:04|-8586167514783",
+      "11:05|-8615786146134",
+      "11:06|-8710074476343",
+      "11:07|-8711528615581",
+      "11:08|-8742697595760",
+      "11:09|-8827955497319",
+      "11:10|-9061673355214",
+      "11:11|-9108546577516",
+      "11:12|-9086949796377",
+      "11:13|-9033123759290",
+      "11:14|-9024526160201",
+      "11:15|-9021209236879",
+      "11:16|-9084630156750",
+      "11:17|-9168258946841",
+      "11:18|-9424532748453",
+      "11:19|-9450531078375",
+      "11:20|-9499509092795",
+      "11:21|-9483640188749",
+      "11:22|-9514674973094",
+      "11:23|-9574518854290",
+      "11:24|-9615644468732",
+      "11:25|-9631403305387",
+      "11:26|-9670346799948",
+      "11:27|-9679874317156",
+      "11:28|-9703449118866",
+      "11:29|-9760906652400",
+      "11:30|-9762094507780",
+      "11:31|-9822546997660",
+      "11:32|-9908356097098",
+      "11:33|-9908274052475",
+      "11:34|-9941365646930",
+      "11:35|-10107545788198",
+      "11:36|-10088349288147",
+      "11:37|-10062474956637",
+      "11:38|-9992708606079",
+      "11:39|-10033998591781",
+      "11:40|-10038592343267",
+      "11:41|-9965280353573",
+      "11:42|-9853760452664",
+      "11:43|-9967061368969",
+      "11:44|-10190649880428",
+      "11:45|-10295474051939",
+      "11:46|-10368781318305",
+      "11:47|-10516784904839",
+      "11:48|-10610678225247",
+      "11:49|-10624253239083",
+      "11:50|-10644377866227",
+      "11:51|-10705001016465",
+      "11:52|-10732178926363",
+      "11:53|-10805806549767",
+      "11:54|-10910438710932",
+      "11:55|-11063871291594",
+      "11:56|-11108996058391",
+      "11:57|-11192399996821",
+      "11:58|-11224417991070",
+      "11:59|-11349398791376",
+      "12:00|-11405790149482",
+      "12:01|-11462362241090",
+      "12:02|-11619969044935",
+      "12:03|-11668571887196",
+      "12:04|-11808180592290",
+      "12:05|-11883495377127",
+      "12:06|-11981599143988",
+      "12:07|-12023145228897",
+      "12:08|-12028716085642",
+      "12:09|-12015167211342"
+    ],
+    "return": [
+      {
+        "pageUrl": "/stock/IRO3SYNZ0001",
+        "value": 5.882,
+        "instrumentIsin": "IRO3SYNZ0001",
+        "symbol": "ساینا"
+      },
+      {
+        "pageUrl": "/stock/IRO7FROP0001",
+        "value": 4.993,
+        "instrumentIsin": "IRO7FROP0001",
+        "symbol": "تفیرو"
+      },
+      {
+        "pageUrl": "/stock/IRO1PIAZ0001",
+        "value": 3.239,
+        "instrumentIsin": "IRO1PIAZ0001",
+        "symbol": "غاذر"
+      },
+      {
+        "pageUrl": "/stock/IRO3ALTP0001",
+        "value": 3,
+        "instrumentIsin": "IRO3ALTP0001",
+        "symbol": "فالوم"
+      },
+      {
+        "pageUrl": "/stock/IRO3MPGZ0001",
+        "value": 2.999,
+        "instrumentIsin": "IRO3MPGZ0001",
+        "symbol": "ومپنا"
+      },
+      {
+        "pageUrl": "/stock/IRO3SBLZ0001",
+        "value": -3,
+        "instrumentIsin": "IRO3SBLZ0001",
+        "symbol": "فصبا"
+      },
+      {
+        "pageUrl": "/stock/IRO3TOSZ0001",
+        "value": -3,
+        "instrumentIsin": "IRO3TOSZ0001",
+        "symbol": "توسن"
+      },
+      {
+        "pageUrl": "/stock/IRO3ZNDZ0001",
+        "value": -3,
+        "instrumentIsin": "IRO3ZNDZ0001",
+        "symbol": "ثرود"
+      },
+      {
+        "pageUrl": "/stock/IRO7ETMP0001",
+        "value": -4.912,
+        "instrumentIsin": "IRO7ETMP0001",
+        "symbol": "ثعتما"
+      },
+      {
+        "pageUrl": "/stock/IRO7SHIP0001",
+        "value": -4.98,
+        "instrumentIsin": "IRO7SHIP0001",
+        "symbol": "پشاهن"
+      }
+    ],
+    "topTradesQuantity": [
+      {
+        "pageUrl": "/stock/IRO1BPAR0001",
+        "value": 1254571089,
+        "instrumentIsin": "IRO1BPAR0001",
+        "symbol": "وپارس"
+      },
+      {
+        "pageUrl": "/stock/IRO1ZOBI0001",
+        "value": 966148283,
+        "instrumentIsin": "IRO1ZOBI0001",
+        "symbol": "ذوب"
+      },
+      {
+        "pageUrl": "/stock/IRO1BMLT0001",
+        "value": 949501165,
+        "instrumentIsin": "IRO1BMLT0001",
+        "symbol": "وبملت"
+      },
+      {
+        "pageUrl": "/stock/IRO1TAMN0001",
+        "value": 726459126,
+        "instrumentIsin": "IRO1TAMN0001",
+        "symbol": "شستا"
+      },
+      {
+        "pageUrl": "/stock/IRO1IKCO0001",
+        "value": 560126832,
+        "instrumentIsin": "IRO1IKCO0001",
+        "symbol": "خودرو"
+      },
+      {
+        "pageUrl": "/stock/IRO1FOLD0001",
+        "value": 399145970,
+        "instrumentIsin": "IRO1FOLD0001",
+        "symbol": "فولاد"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSCO0001",
+        "value": 306175121,
+        "instrumentIsin": "IRO1SSCO0001",
+        "symbol": "سیسکو"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSAP0001",
+        "value": 266373386,
+        "instrumentIsin": "IRO1SSAP0001",
+        "symbol": "وساپا"
+      },
+      {
+        "pageUrl": "/stock/IRO1BTEJ0001",
+        "value": 259664071,
+        "instrumentIsin": "IRO1BTEJ0001",
+        "symbol": "وتجارت"
+      },
+      {
+        "pageUrl": "/stock/IRO1ZMYD0001",
+        "value": 250735756,
+        "instrumentIsin": "IRO1ZMYD0001",
+        "symbol": "خزامیا"
+      }
+    ],
+    "topTradesCapital": [
+      {
+        "pageUrl": "/stock/IRO1BPAR0001",
+        "value": 4067556313355,
+        "instrumentIsin": "IRO1BPAR0001",
+        "symbol": "وپارس"
+      },
+      {
+        "pageUrl": "/stock/IRO3ZGDZ0001",
+        "value": 3469114000600,
+        "instrumentIsin": "IRO3ZGDZ0001",
+        "symbol": "دزاگرس"
+      },
+      {
+        "pageUrl": "/stock/IRO1BMLT0001",
+        "value": 2960195543418,
+        "instrumentIsin": "IRO1BMLT0001",
+        "symbol": "وبملت"
+      },
+      {
+        "pageUrl": "/stock/IRO1FOLD0001",
+        "value": 2205206368180,
+        "instrumentIsin": "IRO1FOLD0001",
+        "symbol": "فولاد"
+      },
+      {
+        "pageUrl": "/stock/IRO1IKCO0001",
+        "value": 1933857355989,
+        "instrumentIsin": "IRO1IKCO0001",
+        "symbol": "خودرو"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSAP0001",
+        "value": 1488793622730,
+        "instrumentIsin": "IRO1SSAP0001",
+        "symbol": "وساپا"
+      },
+      {
+        "pageUrl": "/stock/IRO1MSMI0001",
+        "value": 1285008281490,
+        "instrumentIsin": "IRO1MSMI0001",
+        "symbol": "فملی"
+      },
+      {
+        "pageUrl": "/stock/IRO1ZMYD0001",
+        "value": 1165868223274,
+        "instrumentIsin": "IRO1ZMYD0001",
+        "symbol": "خزامیا"
+      },
+      {
+        "pageUrl": "/stock/IRO1PNBA0001",
+        "value": 1136612227740,
+        "instrumentIsin": "IRO1PNBA0001",
+        "symbol": "شبندر"
+      },
+      {
+        "pageUrl": "/stock/IRO1SSCO0001",
+        "value": 1133758217798,
+        "instrumentIsin": "IRO1SSCO0001",
+        "symbol": "سیسکو"
+      }
+    ],
+    "instrumentsToday": [],
+    "topTradesSuspicious": [
+      {
+        "volumeAvg30Days": 5244066.67,
+        "tradeQuantity": 68348015,
+        "value": 12.409,
+        "pageUrl": "/stock/IRO7AVPP0001",
+        "instrumentIsin": "IRO7AVPP0001",
+        "symbol": "آواپارس"
+      },
+      {
+        "volumeAvg30Days": 129677.48,
+        "tradeQuantity": 2335363,
+        "value": 11.268,
+        "pageUrl": "/stock/IRO7ABGP0001",
+        "instrumentIsin": "IRO7ABGP0001",
+        "symbol": "کابگن"
+      },
+      {
+        "volumeAvg30Days": 742097.62,
+        "tradeQuantity": 5303834,
+        "value": 7.741,
+        "pageUrl": "/stock/IRO3GPHP0001",
+        "instrumentIsin": "IRO3GPHP0001",
+        "symbol": "دقاضی"
+      },
+      {
+        "volumeAvg30Days": 9488404.71,
+        "tradeQuantity": 93672904,
+        "value": 6.867,
+        "pageUrl": "/stock/IRO7VSNP0001",
+        "instrumentIsin": "IRO7VSNP0001",
+        "symbol": "وسین"
+      },
+      {
+        "volumeAvg30Days": 125607,
+        "tradeQuantity": 1191514,
+        "value": 5.676,
+        "pageUrl": "/stock/IRO1FTIR0001",
+        "instrumentIsin": "IRO1FTIR0001",
+        "symbol": "دفرا"
+      },
+      {
+        "volumeAvg30Days": 1371199.9,
+        "tradeQuantity": 8230591,
+        "value": 5.395,
+        "pageUrl": "/stock/IRO7KACP0001",
+        "instrumentIsin": "IRO7KACP0001",
+        "symbol": "سکارون"
+      },
+      {
+        "volumeAvg30Days": 7375821.81,
+        "tradeQuantity": 54647867,
+        "value": 4.945,
+        "pageUrl": "/stock/IRO7BSHP0001",
+        "instrumentIsin": "IRO7BSHP0001",
+        "symbol": "وشهر"
+      },
+      {
+        "volumeAvg30Days": 155888.67,
+        "tradeQuantity": 676629,
+        "value": 4.387,
+        "pageUrl": "/stock/IRO7KAFP0001",
+        "instrumentIsin": "IRO7KAFP0001",
+        "symbol": "شکف"
+      },
+      {
+        "volumeAvg30Days": 4748382.52,
+        "tradeQuantity": 17006237,
+        "value": 3.989,
+        "pageUrl": "/stock/IRO7NORP0001",
+        "instrumentIsin": "IRO7NORP0001",
+        "symbol": "ثنور"
+      },
+      {
+        "volumeAvg30Days": 12919524.14,
+        "tradeQuantity": 55312631,
+        "value": 3.977,
+        "pageUrl": "/stock/IRO1KHFZ0001",
+        "instrumentIsin": "IRO1KHFZ0001",
+        "symbol": "کحافظ"
+      }
+    ],
+    "stockHolders": [
+      {
+        "count": 6,
+        "tradeCapital": 3469114000600,
+        "tradeQuantity": 113973920,
+        "pageUrl": "/stock/IRO3ZGDZ0001",
+        "value": 3.925,
+        "instrumentIsin": "IRO3ZGDZ0001",
+        "symbol": "دزاگرس"
+      },
+      {
+        "count": 10,
+        "tradeCapital": 96062925330,
+        "tradeQuantity": 18930667,
+        "pageUrl": "/stock/IRO3SOJZ0001",
+        "value": 3.155,
+        "instrumentIsin": "IRO3SOJZ0001",
+        "symbol": "فسوژ"
+      },
+      {
+        "count": 0,
+        "tradeCapital": 62693818900,
+        "tradeQuantity": 2335363,
+        "pageUrl": "/stock/IRO7ABGP0001",
+        "value": 2.487,
+        "instrumentIsin": "IRO7ABGP0001",
+        "symbol": "کابگن"
+      },
+      {
+        "count": 3,
+        "tradeCapital": 445120016670,
+        "tradeQuantity": 52458372,
+        "pageUrl": "/stock/IRO3KVNZ0001",
+        "value": 1.778,
+        "instrumentIsin": "IRO3KVNZ0001",
+        "symbol": "کرومیت"
+      },
+      {
+        "count": 4,
+        "tradeCapital": 86637375657,
+        "tradeQuantity": 23179955,
+        "pageUrl": "/stock/IRO3ISLZ0001",
+        "value": 1.656,
+        "instrumentIsin": "IRO3ISLZ0001",
+        "symbol": "ولشرق"
+      },
+      {
+        "count": 8,
+        "tradeCapital": 230771455711,
+        "tradeQuantity": 93672904,
+        "pageUrl": "/stock/IRO7VSNP0001",
+        "value": 1.594,
+        "instrumentIsin": "IRO7VSNP0001",
+        "symbol": "وسین"
+      },
+      {
+        "count": 3,
+        "tradeCapital": 89908946173,
+        "tradeQuantity": 26437555,
+        "pageUrl": "/stock/IRO7ABYP0001",
+        "value": 1.467,
+        "instrumentIsin": "IRO7ABYP0001",
+        "symbol": "آبین"
+      },
+      {
+        "count": 7,
+        "tradeCapital": 62699705880,
+        "tradeQuantity": 17006237,
+        "pageUrl": "/stock/IRO7NORP0001",
+        "value": 1.417,
+        "instrumentIsin": "IRO7NORP0001",
+        "symbol": "ثنور"
+      },
+      {
+        "count": 6,
+        "tradeCapital": 165114670630,
+        "tradeQuantity": 13868462,
+        "pageUrl": "/stock/IRO1NOSH0001",
+        "value": 1.387,
+        "instrumentIsin": "IRO1NOSH0001",
+        "symbol": "غنوش"
+      },
+      {
+        "count": 12,
+        "tradeCapital": 73805564890,
+        "tradeQuantity": 4833348,
+        "pageUrl": "/stock/IRO1PIAZ0001",
+        "value": 1.381,
+        "instrumentIsin": "IRO1PIAZ0001",
+        "symbol": "غاذر"
+      }
+    ]
+  }
+}

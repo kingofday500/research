@@ -1,0 +1,17 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "preDefinedValues": [
+        {
+          "value": "[10,30]",
+          "filterInfoId": 1
+        }
+      ],
+      "title": "دسته 1",
+      "id": 1
+    }
+  ]
+}

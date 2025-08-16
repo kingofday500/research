@@ -1,0 +1,67 @@
+@use '../shared/variables';
+.container {
+  :global {
+    @import '../../../../node_modules/keen-slider/keen-slider.min';
+  }
+  .wrapper {
+    position: relative;
+    .slider_btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 5px 15px;
+      position: absolute;
+      z-index: 10;
+      width: 60px;
+      height: 60px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--bg);
+      box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+      border-radius: 100px;
+
+      &.right {
+        right: 10px;
+      }
+
+      &.left {
+        left: 10px;
+      }
+      &:global(.disabled) {
+        display: none;
+      }
+      &.cylinder {
+        height: 100%;
+        background-color: transparent;
+        box-shadow: unset;
+        border-radius: 12px;
+        width: 40px;
+        transition: all 0.3s ease;
+        svg {
+          min-width: 24px;
+        }
+        &:hover {
+          background-color: var(--hover);
+        }
+      }
+      &:hover {
+        svg path {
+          stroke: var(--blueHover);
+        }
+      }
+      &:active svg {
+        transform: scale(0.9);
+      }
+    }
+    :global(.keen-slider__slide) {
+      display: flex;
+      justify-content: center;
+    }
+    @media only screen and (max-width: variables.$xl) {
+      .slider_btn,
+      button {
+        display: none;
+      }
+    }
+  }
+}

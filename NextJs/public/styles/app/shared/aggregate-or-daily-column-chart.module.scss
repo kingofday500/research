@@ -1,0 +1,47 @@
+@use 'variables';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  :global {
+    .select-control {
+      min-width: 9.625rem;
+    }
+  }
+
+  @media (max-width: variables.$md) {
+.tooltipWrapper{
+   flex-direction: column-reverse;
+   span{
+  min-width: 7rem;
+    text-align:right;
+    white-space: wrap
+   }
+};
+    .header {
+      display: initial;
+
+      .aggregateLegends {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: right;
+      }
+
+      :global {
+        .select-control {
+          min-width: 100%;
+        }
+
+      }
+    }
+
+  }
+
+}

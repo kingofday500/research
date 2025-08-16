@@ -1,0 +1,22 @@
+@use "../../shared/variables";
+.filtersBtn{
+    position: relative;
+    white-space: nowrap;
+    svg{
+        color: var(--bg);
+    }
+    :global(.badge){
+        position: absolute;
+        bottom: -8px;
+        right: 100%;
+        transform: translateX(100%);
+    }
+    @media(max-width:variables.$xl){
+        svg{
+            color: var(--blue);
+        }
+        :global(.badge){
+            display: none;
+        }
+    }
+}

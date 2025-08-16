@@ -1,0 +1,78 @@
+@use '../shared/variables';
+
+.chartFilter {
+  max-width: 1720px;
+  margin: 0 auto;
+
+  .dateRangeFilter {
+    @media (max-width: variables.$xl) {
+      display: none;
+    }
+  }
+
+  .rangeButtonFilter {
+    @media (max-width: variables.$xl) {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+.chartFilterGlobalPrice {
+  max-width: 95%;
+  margin: 0 auto;
+  flex-flow: row-reverse;
+
+  button {
+    margin-top: 20px;
+    padding: 0.3rem 1rem !important;
+    height: auto;
+    line-height: normal;
+
+    :global(:not(.active)) & {
+      color: var(--textBtn);
+      font-weight: 700;
+      font-size: .8125rem;
+
+      &:hover {
+        background-color: var(--hover);
+        color: var(--blue);
+      }
+    }
+
+    :global(.active) & {
+      color: var(--blue);
+      background-color: var(--bg);
+      font-weight: 700;
+      font-size: .8125rem;
+
+      &:hover {
+        background-color: var(--hover);
+        color: var(--blue);
+      }
+    }
+  }
+
+  .dateRangeFilter {
+    @media (max-width: variables.$xl) {
+      display: none;
+    }
+  }
+
+  .rangeButtonFilter {
+    @media (max-width: variables.$xl) {
+      display: flex;
+      justify-content: center;
+
+      button {
+        padding: 0.25rem 0.6rem !important;
+        height: auto;
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    max-width: 100%;
+  }
+}
+

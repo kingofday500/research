@@ -1,0 +1,114 @@
+@use '../../shared/variables';
+   .funds_overview {
+      h3 {
+      font-size: 3rem;
+      font-weight: 900;
+      white-space: pre-line;
+    }
+    min-height: 30.5rem;
+    display: flex;
+    align-items: center;
+.big_btn {
+    min-width: 9.375rem;
+    margin-top: 0.9375rem;
+  }
+    .cards_container {
+      display: flex;
+      gap: 1.25rem;
+      position: relative;
+
+      .overflow_card {
+        display: flex;
+        padding: 1.25rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.25rem;
+        border-radius: 1.5625rem;
+        border: 0.0625rem solid var(--border);
+        background: var(--hover);
+        position: relative;
+        width: 100%;
+
+        h4 {
+          font-size: 1.25rem;
+          font-weight: 800;
+          line-height: 2.5rem;
+        }
+
+        :global {
+          .tab-nav-list {
+            justify-content: center;
+          }
+
+          .tab-content-list {
+            position: relative;
+            top: 4.4375rem;
+            margin-top: -4.4375rem;
+          }
+        }
+
+        .chart_wrapper {
+          border-radius: 0.75rem;
+          border: 0.0753rem solid var(--border);
+          background: var(--bg);
+          padding: 0.75rem;
+          min-height: 360px;
+
+          .cashflow_chart {
+            gap: 1.25rem;
+          }
+        }
+      }
+
+      .bg_container {
+        position: absolute;
+        left: -6.25rem;
+        bottom: -20.4375rem;
+        z-index: -1;
+      }
+    }
+
+    @media (max-width: variables.$xl) {
+      display: flex;
+      min-height: auto;
+    overflow: hidden;
+      .bg_container {
+        // inset: 0;
+        display: none;
+      }
+      :global {
+        .col {
+          display: flex;
+          flex-flow: column;
+          align-items: center;
+          gap: 1.5rem;
+        }
+      }
+
+      h3 {
+        text-align: center;
+      }
+
+      .cards_container {
+        flex-flow: column-reverse;
+        width: 100%;
+        padding: 1.5625rem;
+
+        .overflow_card {
+          padding: 1.25rem 0 0 0;
+
+          h4 {
+            font-size: 1rem;
+          }
+
+          :global {
+            .tab-content-list {
+              top: 0;
+              margin-top: 0;
+            }
+          }
+        }
+      }
+    }
+    
+  }

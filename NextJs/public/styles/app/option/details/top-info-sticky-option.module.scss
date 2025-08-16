@@ -1,0 +1,55 @@
+@use '../../shared/variables';
+.topInfoSticky {
+  display: flex;
+  padding: 0.3125rem 3.75rem;
+  visibility: hidden;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  z-index: 988;
+  right: 0;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  width: 100%;
+  gap: 8px;
+  background-color: var(--bg);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  border-top: 1px solid var(--border);
+  .baseInfo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    .label {
+      font-weight: 700;
+    }
+  }
+  .prices {
+    display: flex;
+    gap: 1.875rem;
+  }
+  &.topInfoStickyShow {
+    bottom: -45px;
+    bottom: unset;
+    top: 0;
+  }
+  &.topInfoStickyHide {
+    visibility: visible;
+    bottom: 0;
+    top: 60px;
+    bottom: unset;
+  }
+  .priceValue {
+    font-weight: 500;
+  }
+
+  @media (max-width: variables.$xl) {
+    padding: 0.3125rem 1rem;
+
+    &.topInfoStickyHide {
+      visibility: visible;
+      bottom: 0;
+      top: 48px;
+      bottom: unset;
+    }
+  }
+}

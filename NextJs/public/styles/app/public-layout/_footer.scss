@@ -1,0 +1,163 @@
+@use "../shared/variables";
+
+footer {
+    position: relative;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    background-color: var(--bg);
+    border-top: solid 1px var(--border);
+    padding-top: 46px;
+    padding-bottom: 23px;
+    // font-weight: 700;
+
+    .enamad-container {
+        text-align: center;
+    }
+
+    svg {
+        vertical-align: middle;
+    }
+
+    .social {
+        display: flex;
+        margin-top: 12px;
+
+        li {
+            margin-left: 0.625rem;
+        }
+    }
+
+    .contact-info {
+        display: flex;
+        align-items: flex-start;
+        flex-flow: column;
+        gap: .625rem;
+        margin-top: 1rem;
+        margin-bottom: .8rem;
+
+        a {
+            text-decoration: none;
+            color: var(--blue);
+            margin-right: 11.5px;
+            font-size: .875rem;
+        }
+    }
+
+    .address {
+        margin-top: 0.625rem;
+        display: flex;
+
+        @media only screen and (max-width: variables.$xl) {
+            margin-bottom: 0.625rem;
+        }
+
+        address {
+            display: inline;
+            margin-right: 0.625rem;
+            font-style: normal;
+            text-align: justify;
+            max-width: 270px;
+            line-height: 21px;
+            font-size: .875rem;
+        }
+
+        svg {
+            // width: 24px;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--blue);
+            margin-right: 0.25rem;
+        }
+    }
+
+    hr {
+        border: solid 1px var(--border);
+    }
+
+    section.items {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.625rem;
+        margin-bottom: 1.25rem;
+
+        .link-list {
+            margin: 0;
+
+            figcaption {
+                font-size: 1rem;
+                margin-bottom: 12px;
+                font-weight: 700;
+                line-height: 24px;
+            }
+
+            li {
+                margin-bottom: 0.625rem;
+                line-height: 21px;
+
+                &:hover {
+                    a {
+                        color: var(--blueHover);
+                    }
+                }
+
+                a {
+                    text-decoration: none;
+                    color: var(--text);
+                    font-size: .875rem;
+                }
+            }
+        }
+    }
+
+
+    .copyrights {
+        margin-top: 23px;
+        font-size: 10px;
+
+        .row {
+            justify-content: space-between;
+
+            .partners {
+                display: flex;
+                justify-content: flex-end;
+                gap: 16px;
+
+                a {
+                    opacity: 0.5;
+                    transition: ease 0.3s;
+                    display: inline-flex;
+
+                    &:hover {
+                        opacity: 1;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: variables.$xs) {
+    footer {
+        bottom: auto;
+        padding: 30px 26px 20px 26px;
+        margin-bottom: 75px;
+
+        .copyrights {
+            .row {
+                gap: 10px;
+
+                .partners {
+                    justify-content: center;
+                }
+
+                .text {
+                    text-align: center;
+                }
+            }
+        }
+    }
+}

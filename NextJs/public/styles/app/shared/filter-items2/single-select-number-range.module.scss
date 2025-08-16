@@ -1,0 +1,20 @@
+.singleSelectNumberRangeFilter {
+  gap: 1.75rem !important;
+  :global(.select-control) {
+    width: 12.5rem;
+  }
+
+  .ranges {
+    display: flex;
+    gap: 0.625rem;
+    :global(.input-group) {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+
+      :global(.input-wrapper) {
+        width: 4rem;
+      }
+    }
+  }
+}

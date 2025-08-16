@@ -1,0 +1,125 @@
+@use '../../shared/variables';
+$radius: 6px;
+$border: solid 1px var(--border);
+$paddingSide: 1.25rem;
+$contentsGap: 1.25rem;
+@mixin bg($color, $anchor) {
+  tbody {
+    tr {
+      position: relative;
+      &:after {
+        content: '';
+        position: absolute;
+        #{$anchor}: 0;
+        width: var(--progress-width);
+        // top: 0; // fix for ios version not detecting parent element
+         height: 40px;
+        background-color: $color;
+        opacity: 0.1;
+        z-index: -1;
+      }
+    }
+  }
+}
+.collapsedRow {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  flex: 1;
+  gap: 0.5rem;
+  height: 100dvh;
+  background-color: var(--bg);
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  .heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem $paddingSide !important;
+    border-bottom: 1px solid var(--border);
+    span {
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 1.5rem;
+    }
+  }
+  .content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: $contentsGap;
+    padding-left: $paddingSide !important;
+    padding-right: $paddingSide !important;
+    max-height: calc(100dvh - 100px);
+    overflow-y: auto;
+    .info {
+      display: flex;
+      flex-direction: column;
+      gap: $contentsGap - 0.5rem;
+
+      li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        strong {
+          font-weight: 700;
+          font-size: 0.875rem;
+        }
+      }
+    }
+    table {
+      border-collapse: separate;
+      border-spacing: 0;
+      thead {
+        th {
+          padding: 0.3125rem 0.5rem;
+          border-top: $border;
+          border-bottom: $border;
+        }
+        th:first-child {
+          border-top: $border;
+          border-right: $border;
+          border-bottom: $border;
+          border-top-right-radius: 6px;
+        }
+        th:last-child {
+          border-top: $border;
+          border-bottom: $border;
+          border-left: $border;
+          border-top-left-radius: $radius;
+        }
+      }
+      tbody {
+        td {
+          padding: 0.5rem;
+          border-bottom: $border;
+          height: 40px;
+        }
+        tr {
+          td:first-child {
+            border-right: $border;
+          }
+          td:last-child {
+            border-left: $border;
+          }
+        }
+        tr:last-child {
+          td:last-child {
+            border-bottom-left-radius: $radius;
+          }
+        }
+      }
+    }
+    .buyTbl {
+      @include bg(var(--green), right);
+    }
+    .sellTbl {
+      @include bg(var(--red), right);
+    }
+    .chartHeading {
+      font-size: 14px;
+    }
+  }
+}

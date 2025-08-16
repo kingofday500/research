@@ -1,0 +1,165 @@
+@use '../../shared/variables';
+.collapsedRow {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  position: fixed;
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  gap: 0.5rem;
+  height: 100dvh;
+  background-color: var(--bg);
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.collapsedRow .heading {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 1rem 1.25rem !important;
+  border-bottom: 1px solid var(--border);
+}
+
+.collapsedRow .heading span {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.5rem;
+}
+
+.collapsedRow .content {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 1.25rem;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
+}
+
+.collapsedRow .content .info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 0.75rem;
+}
+
+.collapsedRow .content .info li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.collapsedRow .content .info li strong {
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.collapsedRow .content table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.collapsedRow .content table thead th {
+  padding: 0.3125rem 0.5rem;
+  border-top: solid 1px var(--border);
+  border-bottom: solid 1px var(--border);
+}
+
+.collapsedRow .content table thead th:first-child {
+  border-top: solid 1px var(--border);
+  border-right: solid 1px var(--border);
+  border-bottom: solid 1px var(--border);
+  border-top-right-radius: 6px;
+}
+
+.collapsedRow .content table thead th:last-child {
+  border-top: solid 1px var(--border);
+  border-bottom: solid 1px var(--border);
+  border-left: solid 1px var(--border);
+  border-top-left-radius: 6px;
+}
+
+.collapsedRow .content table tbody td {
+  padding: 0.5rem;
+  border-bottom: solid 1px var(--border);
+  height: 40px;
+}
+
+.collapsedRow .content table tbody tr td:first-child {
+  border-right: solid 1px var(--border);
+}
+
+.collapsedRow .content table tbody tr td:last-child {
+  border-left: solid 1px var(--border);
+}
+
+.collapsedRow .content table tbody tr:last-child td:last-child {
+  border-bottom-left-radius: 6px;
+}
+
+.collapsedRow .content .buyTbl tbody tr {
+  position: relative;
+}
+
+.collapsedRow .content .buyTbl tbody tr:after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: var(--progress-width);
+  height: 40px;
+  background-color: var(--green);
+  opacity: 0.1;
+  z-index: -1;
+}
+
+.collapsedRow .content .sellTbl tbody tr {
+  position: relative;
+}
+
+.collapsedRow .content .sellTbl tbody tr:after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: var(--progress-width);
+  height: 40px;
+  background-color: var(--red);
+  opacity: 0.1;
+  z-index: -1;
+}
+
+.collapsedRow .content .chartHeading {
+  font-size: 14px;
+}
+/*# sourceMappingURL=mobile-collapsed-row.module.css.map */

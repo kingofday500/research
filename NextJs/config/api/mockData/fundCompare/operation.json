@@ -1,0 +1,82 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+      "10320506000": {
+          "fundReturnsModel": {
+              "day": 0.127,
+              "week": 0.49,
+              "month": 2.153,
+              "threeMonth": 6.547,
+              "sixMonth": 13.524,
+              "allTime": 2206.905,
+              "fundDate": "2025-04-19",
+              "fiveYear": 229.406,
+              "threeYear": 98.916,
+              "year": 28.206,
+              "tenYear": 878.044
+          },
+          "activityStartDate": "2011-04-04"
+      },
+      "14009488886": {
+          "fundReturnsModel": {
+              "day": 0.063,
+              "week": 0.501,
+              "month": 2.396,
+              "threeMonth": 7.437,
+              "sixMonth": 14.919,
+              "allTime": 122.706,
+              "fundDate": "2025-04-19",
+              "threeYear": 99.424,
+              "year": 31.26
+          },
+          "activityStartDate": "2021-09-15"
+      },
+      "14005622525": {
+          "fundReturnsModel": {
+              "day": 0.081,
+              "week": 0.539,
+              "month": 2.313,
+              "threeMonth": 7.091,
+              "sixMonth": 14.679,
+              "allTime": 714.97,
+              "fundDate": "2025-04-19",
+              "fiveYear": 202.38,
+              "threeYear": 104.835,
+              "year": 30.781
+          },
+          "activityStartDate": "2016-04-17"
+      },
+      "10320658317": {
+          "fundReturnsModel": {
+              "day": 0.077,
+              "week": 0.543,
+              "month": 2.367,
+              "threeMonth": 7.034,
+              "sixMonth": 14.481,
+              "allTime": 1677.682,
+              "fundDate": "2025-04-19",
+              "fiveYear": 202.171,
+              "threeYear": 99.852,
+              "year": 28.77,
+              "tenYear": 783.106
+          },
+          "activityStartDate": "2011-09-25"
+      },
+      "14009565707": {
+          "fundReturnsModel": {
+              "day": 0.078,
+              "week": 0.683,
+              "month": 2.42,
+              "threeMonth": 7.262,
+              "sixMonth": 14.644,
+              "allTime": 134.942,
+              "fundDate": "2025-04-19",
+              "threeYear": 105.468,
+              "year": 31.082
+          },
+          "activityStartDate": "2021-08-22"
+      }
+  }
+}

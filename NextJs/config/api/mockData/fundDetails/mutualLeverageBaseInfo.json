@@ -1,0 +1,135 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "topInfo": {
+      "isComingSoon": false,
+      "icon": "/public/funds/14012255020.png",
+      "name": "سهامی اهرمی شتاب آگاه",
+      "nickName": "سهامی اهرمی شتاب آگاه",
+      "fundType": "در سهام_عادی",
+      "assetDate": "2023-12-22",
+      "minimumProfitPeriod": 0,
+      "nav": 14848840289488,
+      "minimumYearlyEffectiveProfit": 26,
+      "maximumYearlyEffectiveProfit": 56
+    },
+    "summary": {
+      "manager": "سبدگردان آگاه",
+      "dividendIntervalPeriod": 0,
+      "activityStartDate": "2023-06-07",
+      "nav": 6119551358955
+    },
+    "isComingSoon": false,
+    "combination": {
+      "industryStructure5MostAsKeyValue": [],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 95.98
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 1.44
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 2.58
+        }
+      ],
+      "premiumOwnersAsKeyValue": [
+        {
+          "key": "سایر سرمایه گذاران سایر سرمایه گذاران",
+          "value": 56
+        },
+        {
+          "key": "شرکت سبدگردان آگاه(سهامی خاص)",
+          "value": 44
+        },
+        {
+          "key": "شرکت مشاور سرمایه گذاری آوای آگاه",
+          "value": 0
+        },
+        {
+          "key": "شرکت کارگزاری آگاه",
+          "value": 0
+        }
+      ],
+      "individualCorporationAsKeyValue": [
+        {
+          "key": "سرمایه گذار حقیقی",
+          "value": 0
+        },
+        {
+          "key": "سرمایه گذار حقوقی",
+          "value": 0
+        }
+      ]
+    },
+    "leverageInfo": {
+      "nav": 6119551358955,
+      "leverageRatio": 0.7,
+      "assetDate": "2023-12-22",
+      "nationalCode": "14012255020",
+      "businessKey": "14012255020_A01"
+    },
+    "trends": {
+      "activityStartDate": "2023-06-07",
+      "isProfitSharingAtAll": false,
+      "isSahami": true,
+      "lastTrendDate": "2023-12-22",
+      "isDaramadSabet": false
+    },
+    "operation": {
+      "fundDate": "2023-12-22",
+      "activityStartDate": "2023-06-07"
+    },
+    "icon": "/public/funds/14012255020.png",
+    "name": "سهامی اهرمی شتاب آگاه",
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShare": 11295,
+      "purchaseNavPerShare": 11295,
+      "statisticalNavPerShare": 0,
+      "sellStatisticalNavDifferencePercent": -100,
+      "assetDate": "2023-12-22",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 4500000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 0,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacity": 33885000,
+      "remainingInvestmentCapacityVisible": false,
+      "investmentManagers": "",
+      "marketingVisible": true,
+      "fundGuarantor": "",
+      "fundGuarantorVisible": true,
+      "webSite": "https://shetabfund.ir/",
+      "leverageRatio": 0.7,
+      "leverageRatioVisible": true,
+      "minimumYearlyEffectiveProfit": 26,
+      "maximumYearlyEffectiveProfit": 56,
+      "minimumProfitPeriodVisible": true
+    }
+  }
+}

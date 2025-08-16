@@ -1,0 +1,46 @@
+@use "../shared/variables";
+.release_note_summary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: var(--text);
+
+  & h2 {
+    white-space: nowrap;
+    font-size: 1.5rem;
+    @media only screen and (min-width: variables.$md) {
+      width: 130px;
+    }
+  }
+  & h5 {
+    font-size: .8125rem;
+  }
+}
+.release_note_wrapper_details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: justify;
+  margin-bottom: 0.75rem;
+  line-height: 20.73px;
+  & .release_note_details ul {
+    padding-inline-start: 38px;
+    list-style-type: circle;
+  }
+  & .release_note_details >  *  {
+    padding-inline-start: 20px;
+  }
+  .badge {
+    padding: 3.5px 10px;
+  }
+  & .wrapper_Badge.green :global(.badge) {
+    background-color: var(--green);
+  }
+  & .wrapper_Badge.orange :global(.badge) {
+    background-color: var(--orange);
+  }
+  & .wrapper_Badge.purple :global(.badge) {
+    background-color: var(--purple);
+  }
+}

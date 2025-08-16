@@ -1,0 +1,71 @@
+{
+  "data": {
+    "eventsItem": [
+      {
+        "date": "2022-09-23T06:00:00.000Z",
+        "title": "آگهی ثبت تصمیمات مجمع عمومی فوق العاده (بجز تغییرات سرمایه) دوره ۱۲ ماهه منتهی به ۱۴۰۱/۱۲/۲۹",
+        "codalLink": "#"
+      },
+      {
+        "date": "2023-01-31T06:00:00.000Z",
+        "title": "آگهی لورم ایپسوم جهت فروش لورم ایپسوم به قیمت لورم ایپسوم",
+        "codalLink": "#"
+      }
+    ],
+    "history": [
+      {
+        "category": "cashProfit",
+        "date": "2023-01-31T06:00:00.000Z",
+        "yearEndingInDate": "2023-01-31T06:00:00.000Z",
+        "dividedPercentage": 70,
+        "netProfit": 513,
+        "dividedNetAmount": 700,
+        "codal": "#"
+      },
+      {
+        "category": "cashProfit",
+        "date": "2023-01-31T06:00:00.000Z",
+        "yearEndingInDate": "2023-01-31T06:00:00.000Z",
+        "dividedPercentage": 30,
+        "netProfit": 123,
+        "dividedNetAmount": 800,
+        "codal": "#"
+      },
+      {
+        "category": "cashProfit",
+        "date": "2023-01-31T06:00:00.000Z",
+        "yearEndingInDate": "2023-01-31T06:00:00.000Z",
+        "dividedPercentage": 70,
+        "netProfit": 513,
+        "dividedNetAmount": 700,
+        "codal": "#"
+      },
+      {
+        "category": "capitalIncrease",
+        "date": "2023-01-31T06:00:00.000Z",
+        "capitalIncreasePercentage": 70,
+        "type": "20% آوره نقد <br />24% سود انباشته",
+        "capitalIncreaseAmount": 700000000000,
+        "codal": "#"
+      },
+      {
+        "category": "capitalIncrease",
+        "date": "2023-01-31T06:00:00.000Z",
+        "capitalIncreasePercentage": 9,
+        "type": "5% نقد <br />3.97% اندوخته طرح توسعه",
+        "capitalIncreaseAmount": 800000000000,
+        "codal": "#"
+      },
+      {
+        "category": "capitalIncrease",
+        "date": "2023-01-31T06:00:00.000Z",
+        "capitalIncreasePercentage": 52,
+        "type": "52% تجدید ارزیابی دارایی‌ها",
+        "capitalIncreaseAmount": 700000000000,
+        "codal": "#"
+      }
+    ]
+  },
+  "errorMessage": null,
+  "isSuccess": true
+}

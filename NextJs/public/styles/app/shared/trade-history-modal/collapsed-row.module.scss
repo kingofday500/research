@@ -1,0 +1,124 @@
+@use '../../shared/variables';
+$radius: 6px;
+$border: solid 1px var(--border);
+@mixin bg($color, $anchor) {
+  tbody {
+    tr {
+      position: relative;
+      &:after {
+        content: '';
+        position: absolute;
+        #{$anchor}: 0;
+        width: var(--progress-width);
+         // top: 0; // fix for ios version not detecting parent element
+         height: 40px;
+        background-color: $color;
+        opacity: 0.1;
+        //z-index: -1;
+      }
+    }
+  }
+}
+.collapsedRow {
+  display: flex;
+  padding: 0.75rem 1.5rem;
+  gap: 2rem;
+  .tbls {
+    min-width: 70%;
+    display: flex;
+border-radius: $radius;
+background-color: var(--bg);
+    table {
+      border-collapse: separate;
+      border-spacing: 0;
+      thead {
+        th {
+          padding: 0.3125rem 0.5rem;
+          border-top: $border;
+          border-bottom: $border;
+        }
+      }
+      tbody {
+        td {
+          padding: 0.5rem;
+          border-bottom: $border;
+        }
+      }
+    }
+    .buyTbl {
+      flex: 1;
+      @include bg(var(--green), left);
+      th:first-child {
+        border-top: $border;
+        border-right: $border;
+        border-bottom: $border;
+        border-top-right-radius: 6px;
+      }
+      th:last-child {
+        border-top: $border;
+        border-bottom: $border;
+      }
+      tbody {
+        tr {
+          td:first-child {
+            border-right: $border;
+          }
+        }
+        tr:last-child {
+          td:first-child {
+            border-bottom-right-radius: $radius;
+          }
+        }
+      }
+    }
+    .tblLabels {
+      min-width: 68px;
+      margin-left: -5px;
+      margin-right: -5px;
+      td {
+        text-align: center;
+      }
+    }
+    .sellTbl {
+      flex: 1;
+      @include bg(var(--red), right);
+      th:first-child {
+        border-top: $border;
+        border-bottom: $border;
+      }
+      th:last-child {
+        border-top: $border;
+        border-bottom: $border;
+        border-left: $border;
+        border-top-left-radius: $radius;
+      }
+      tbody {
+        tr {
+          td:last-child {
+            border-left: $border;
+          }
+        }
+        tr:last-child {
+          td:last-child {
+            border-bottom-left-radius: $radius;
+          }
+        }
+      }
+    }
+    .holder {
+      visibility: hidden;
+    }
+  }
+
+  #today-trade-history-chart {
+    flex: 1;
+  }
+  @media (max-width: variables.$xl) {
+    flex-direction: column;
+    gap: 0.5rem;
+    th {
+      white-space: nowrap;
+      font-size: 0.6875rem;
+    }
+  }
+}

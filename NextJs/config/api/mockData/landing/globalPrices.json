@@ -1,0 +1,566 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+      "metals": [
+          {
+              "name": "Gold Ounce",
+              "nameFa": "انس طلا",
+              "priceChange": -21.08,
+              "closingPrice": 3359.34,
+              "code": "XAUUSD",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Au.png",
+              "priceChangePercent": -0.62,
+              "dateTime": "2025-08-06T10:06:21Z"
+          },
+          {
+              "name": "Silver Ounce",
+              "nameFa": "انس نقره",
+              "priceChange": -0.14,
+              "closingPrice": 37.71,
+              "code": "XAGUSD",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Ag.png",
+              "priceChangePercent": -0.37,
+              "dateTime": "2025-08-06T10:06:21Z"
+          },
+          {
+              "name": "Platinum Ounce",
+              "nameFa": "انس پلاتین",
+              "priceChange": 1.85,
+              "closingPrice": 1332.15,
+              "code": "XPTUSD",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Pt.png",
+              "priceChangePercent": 0.14,
+              "dateTime": "2025-08-06T10:06:22Z"
+          },
+          {
+              "name": "Palladium Ounce",
+              "nameFa": "انس پالادیوم",
+              "priceChange": -16,
+              "closingPrice": 1177.75,
+              "code": "XPDUSD",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Pd.png",
+              "priceChangePercent": -1.34,
+              "dateTime": "2025-08-06T10:06:22Z"
+          }
+      ],
+      "baseMetals": [
+          {
+              "name": "Copper",
+              "nameFa": "مس",
+              "priceChange": 43.05,
+              "closingPrice": 9681.05,
+              "code": "Cu",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/CU.png",
+              "priceChangePercent": 0.45,
+              "dateTime": "2025-08-06T09:10:01Z"
+          },
+          {
+              "name": "Zinc",
+              "nameFa": "روی",
+              "priceChange": 11.35,
+              "closingPrice": 2777.85,
+              "code": "Zn",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Zn.png",
+              "priceChangePercent": 0.41,
+              "dateTime": "2025-08-06T09:10:02Z"
+          },
+          {
+              "name": "Aluminium",
+              "nameFa": "آلومینیوم",
+              "priceChange": 5.05,
+              "closingPrice": 2577.5,
+              "code": "Al",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/AL.png",
+              "priceChangePercent": 0.2,
+              "dateTime": "2025-08-06T09:10:02Z"
+          },
+          {
+              "name": "Nickel",
+              "nameFa": "نیکل",
+              "priceChange": 107.75,
+              "closingPrice": 15084.38,
+              "code": "Ni",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Ni.png",
+              "priceChangePercent": 0.72,
+              "dateTime": "2025-08-06T09:10:03Z"
+          },
+          {
+              "name": "Lead",
+              "nameFa": "سرب",
+              "priceChange": 32.35,
+              "closingPrice": 1993.93,
+              "code": "Pb",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/PB.png",
+              "priceChangePercent": 1.65,
+              "dateTime": "2025-08-06T09:09:54Z"
+          },
+          {
+              "name": "Tin",
+              "nameFa": "قلع",
+              "priceChange": 32,
+              "closingPrice": 33214,
+              "code": "Sn",
+              "icon": "https://nextstatics.agah.com/statics/currencies/metals/Sn.png",
+              "priceChangePercent": 0.1,
+              "dateTime": "2025-08-06T05:32:08Z"
+          }
+      ],
+      "coins": [
+          {
+              "name": "Gold 18",
+              "nameFa": "طلای 18 عیار",
+              "priceChange": -594000,
+              "closingPrice": 75816000,
+              "code": "Gold18",
+              "icon": "https://nextstatics.agah.com/currencies/coins/Gold.png",
+              "priceChangePercent": -0.78,
+              "dateTime": "2025-08-06T09:29:58Z"
+          },
+          {
+              "name": "Imami Coin",
+              "nameFa": "سکه امامی",
+              "priceChange": -2800000,
+              "closingPrice": 845100000,
+              "code": "IMCOIN",
+              "icon": "https://nextstatics.agah.com/statics/currencies/coins/Coin-1.png",
+              "priceChangePercent": -0.33,
+              "dateTime": "2025-08-06T10:14:26Z"
+          },
+          {
+              "name": "Bahar Coin",
+              "nameFa": "سکه بهار آزادی",
+              "priceChange": 1300000,
+              "closingPrice": 768200000,
+              "code": "BACOIN",
+              "icon": "https://nextstatics.agah.com/statics/currencies/coins/Coin-2.png",
+              "priceChangePercent": 0.17,
+              "dateTime": "2025-08-06T10:13:28Z"
+          },
+          {
+              "name": "Half Coin",
+              "nameFa": "نیم سکه",
+              "priceChange": -2000000,
+              "closingPrice": 449000000,
+              "code": "HACOIN",
+              "icon": "https://nextstatics.agah.com/statics/currencies/coins/Coin-0.5.png",
+              "priceChangePercent": -0.44,
+              "dateTime": "2025-08-06T08:39:48Z"
+          },
+          {
+              "name": "Quarter Coin",
+              "nameFa": "ربع سکه",
+              "priceChange": -1000000,
+              "closingPrice": 263000000,
+              "code": "QUCOIN",
+              "icon": "https://nextstatics.agah.com/statics/currencies/coins/Coin-0.25.png",
+              "priceChangePercent": -0.38,
+              "dateTime": "2025-08-06T09:20:09Z"
+          },
+          {
+              "name": "Gram Coin",
+              "nameFa": "سکه گرمی",
+              "priceChange": 0,
+              "closingPrice": 148000000,
+              "code": "GRCOIN",
+              "icon": "https://nextstatics.agah.com/statics/currencies/coins/Coin-parsian.png",
+              "priceChangePercent": 0,
+              "dateTime": "2025-08-06T07:46:11Z"
+          }
+      ],
+      "currencies": [
+          {
+              "name": "US Dollar Free Market",
+              "nameFa": "دلار بازار آزاد",
+              "priceChange": -7650,
+              "closingPrice": 929700,
+              "code": "USDIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/usa.png",
+              "priceChangePercent": -0.82,
+              "dateTime": "2025-08-06T10:21:52Z"
+          },
+          {
+              "name": "EURO",
+              "nameFa": "يورو",
+              "priceChange": -4800,
+              "closingPrice": 1079300,
+              "code": "EURIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/european union.png",
+              "priceChangePercent": -0.44,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "United Kingdom Pound",
+              "nameFa": "پوند انگلیس",
+              "priceChange": -8700,
+              "closingPrice": 1237700,
+              "code": "GBPIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/england.png",
+              "priceChangePercent": -0.7,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Turkish Lira",
+              "nameFa": "لیر ترکیه",
+              "priceChange": -400,
+              "closingPrice": 22900,
+              "code": "TRYIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/turkey.png",
+              "priceChangePercent": -1.72,
+              "dateTime": "2025-08-06T08:04:38Z"
+          },
+          {
+              "name": "Yuan Renminbi",
+              "nameFa": "یوان چین",
+              "priceChange": -1100,
+              "closingPrice": 129400,
+              "code": "CNYIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/china.png",
+              "priceChangePercent": -0.84,
+              "dateTime": "2025-08-06T10:09:03Z"
+          },
+          {
+              "name": "Emirati Dirham",
+              "nameFa": "درهم امارات",
+              "priceChange": -2070,
+              "closingPrice": 254230,
+              "code": "AEDIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/unitedarabemirates.png",
+              "priceChangePercent": -0.81,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Canadian Dollar",
+              "nameFa": "دلار کانادا",
+              "priceChange": -4700,
+              "closingPrice": 675900,
+              "code": "CADIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/canada.png",
+              "priceChangePercent": -0.69,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Yen",
+              "nameFa": "ین ژاپن",
+              "priceChange": -7030,
+              "closingPrice": 631920,
+              "code": "JPYIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/japan.png",
+              "priceChangePercent": -1.1,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Russian Ruble",
+              "nameFa": "روبل روسیه",
+              "priceChange": -200,
+              "closingPrice": 11600,
+              "code": "RUBIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/russia.png",
+              "priceChangePercent": -1.69,
+              "dateTime": "2025-08-06T09:57:33Z"
+          },
+          {
+              "name": "Australian Dollar",
+              "nameFa": "دلار استرالیا",
+              "priceChange": -2100,
+              "closingPrice": 604200,
+              "code": "AUDIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/australia.png",
+              "priceChangePercent": -0.35,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Iraqi Dinar",
+              "nameFa": "دینار عراق",
+              "priceChange": -19,
+              "closingPrice": 711,
+              "code": "IQDIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/iraq.png",
+              "priceChangePercent": -2.6,
+              "dateTime": "2025-08-06T10:21:45Z"
+          },
+          {
+              "name": "Swiss Franc",
+              "nameFa": "فرانک سوئیس",
+              "priceChange": -7000,
+              "closingPrice": 1152500,
+              "code": "CHFIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/switzerland.png",
+              "priceChangePercent": -0.6,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Indian Rupee",
+              "nameFa": "روپیه هند",
+              "priceChange": -70,
+              "closingPrice": 10610,
+              "code": "INRIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/india.png",
+              "priceChangePercent": -0.66,
+              "dateTime": "2025-08-06T10:21:56Z"
+          },
+          {
+              "name": "Norwegian Krone",
+              "nameFa": "کرون نروژ",
+              "priceChange": -200,
+              "closingPrice": 91100,
+              "code": "NOKIRR",
+              "icon": "https://nextstatics.agah.com/statics/currencies/currencycountryflags/norway.png",
+              "priceChangePercent": -0.22,
+              "dateTime": "2025-08-06T10:16:32Z"
+          }
+      ],
+      "energies": [
+          {
+              "name": "Crude Oil WTI",
+              "nameFa": "نفت سبک",
+              "priceChange": 0.54,
+              "closingPrice": 66.11,
+              "code": "WTI",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/LightCrudeOil.png",
+              "priceChangePercent": 0.82,
+              "dateTime": "2025-08-06T06:28:23Z"
+          },
+          {
+              "name": "Brent Oil",
+              "nameFa": "نفت برنت",
+              "priceChange": 0.58,
+              "closingPrice": 68.58,
+              "code": "BRENT",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/BrentCrude.png",
+              "priceChangePercent": 0.85,
+              "dateTime": "2025-08-06T06:28:23Z"
+          },
+          {
+              "name": "Brent opec",
+              "nameFa": "نفت اپک",
+              "priceChange": 0,
+              "closingPrice": 64.96,
+              "code": "OPEC",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/OPECCrude.png",
+              "priceChangePercent": 0,
+              "dateTime": "2025-08-06T06:18:35Z"
+          },
+          {
+              "name": "Gasoline RBOB",
+              "nameFa": "بنزین",
+              "priceChange": 0.02,
+              "closingPrice": 2.12,
+              "code": "RBOB",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/Petrol.png",
+              "priceChangePercent": 0.95,
+              "dateTime": "2025-08-06T06:28:23Z"
+          },
+          {
+              "name": "Natural Gas",
+              "nameFa": "گاز طبیعی",
+              "priceChange": -0.05,
+              "closingPrice": 2.95,
+              "code": "GAS",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/Gas.png",
+              "priceChangePercent": -1.67,
+              "dateTime": "2025-08-06T06:28:24Z"
+          },
+          {
+              "name": "London Gas Oil",
+              "nameFa": "گازوییل",
+              "priceChange": 10.75,
+              "closingPrice": 680.38,
+              "code": "GASOIL",
+              "icon": "https://nextstatics.agah.com/statics/currencies/energy/Gasoline.png",
+              "priceChangePercent": 1.61,
+              "dateTime": "2025-08-06T06:28:24Z"
+          }
+      ],
+      "cryptos": [
+          {
+              "symbol": "btc",
+              "name": "Bitcoin",
+              "nameFa": "بیت کوین",
+              "priceChange": -0.384,
+              "closingPrice": 114018,
+              "code": "cryptocurrency_info:bitcoin",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/bitcoin-btc-logo.png",
+              "priceChangePercent": -0.384,
+              "dateTime": "2025-08-06T06:23:25.505Z"
+          },
+          {
+              "symbol": "usdt",
+              "name": "Tether",
+              "nameFa": "تتر",
+              "priceChange": -0.004,
+              "closingPrice": 1,
+              "code": "cryptocurrency_info:tether",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/tether-usdt-logo.png",
+              "priceChangePercent": -0.004,
+              "dateTime": "2025-08-06T06:23:25.901Z"
+          },
+          {
+              "symbol": "eth",
+              "name": "Ethereum",
+              "nameFa": "اتریوم",
+              "priceChange": -1.358,
+              "closingPrice": 3622.64,
+              "code": "cryptocurrency_info:ethereum",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/ethereum-eth-logo.png",
+              "priceChangePercent": -1.358,
+              "dateTime": "2025-08-06T06:23:25.632Z"
+          },
+          {
+              "symbol": "doge",
+              "name": "Dogecoin",
+              "nameFa": "داج کوین",
+              "priceChange": -3.669,
+              "closingPrice": 0.199,
+              "code": "cryptocurrency_info:dogecoin",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/dogecoin-doge-logo.png",
+              "priceChangePercent": -3.669,
+              "dateTime": "2025-08-06T06:23:36.134Z"
+          },
+          {
+              "symbol": "xrp",
+              "name": "XRP",
+              "nameFa": "ریپل",
+              "priceChange": -3.599,
+              "closingPrice": 2.94,
+              "code": "cryptocurrency_info:ripple",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/xrp-xrp-logo.png",
+              "priceChangePercent": -3.599,
+              "dateTime": "2025-08-06T06:23:25.415Z"
+          },
+          {
+              "symbol": "ada",
+              "name": "Cardano",
+              "nameFa": "کاردانو",
+              "priceChange": -3.843,
+              "closingPrice": 0.722,
+              "code": "cryptocurrency_info:cardano",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/cardano-ada-logo.png",
+              "priceChangePercent": -3.843,
+              "dateTime": "2025-08-06T06:23:36.145Z"
+          },
+          {
+              "symbol": "bnb",
+              "name": "BNB",
+              "nameFa": "بی ان بی",
+              "priceChange": -0.996,
+              "closingPrice": 758.44,
+              "code": "cryptocurrency_info:binancecoin",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/binance-usd-busd-logo.png",
+              "priceChangePercent": -0.996,
+              "dateTime": "2025-08-06T06:23:36.26Z"
+          },
+          {
+              "symbol": "sol",
+              "name": "Solana",
+              "nameFa": "سولانا",
+              "priceChange": -3.001,
+              "closingPrice": 164,
+              "code": "cryptocurrency_info:solana",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/solana.png",
+              "priceChangePercent": -3.001,
+              "dateTime": "2025-08-06T06:23:36.171Z"
+          },
+          {
+              "symbol": "trx",
+              "name": "TRON",
+              "nameFa": "ترون",
+              "priceChange": -0.465,
+              "closingPrice": 0.332,
+              "code": "cryptocurrency_info:tron",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/tron.png",
+              "priceChangePercent": -0.465,
+              "dateTime": "2025-08-06T06:23:36.1Z"
+          },
+          {
+              "symbol": "ltc",
+              "name": "Litecoin",
+              "nameFa": "لایت کوین",
+              "priceChange": -5.27,
+              "closingPrice": 117.67,
+              "code": "cryptocurrency_info:litecoin",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/litecoin.png",
+              "priceChangePercent": -5.27,
+              "dateTime": "2025-08-06T06:23:36.217Z"
+          },
+          {
+              "symbol": "xmr",
+              "name": "Monero",
+              "nameFa": "مونرو",
+              "priceChange": -2.334,
+              "closingPrice": 291.64,
+              "code": "cryptocurrency_info:monero",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/monero.png",
+              "priceChangePercent": -2.334,
+              "dateTime": "2025-08-06T06:23:36.197Z"
+          },
+          {
+              "symbol": "bch",
+              "name": "Bitcoin Cash",
+              "nameFa": "بیت کوین کش",
+              "priceChange": -1.023,
+              "closingPrice": 559.72,
+              "code": "cryptocurrency_info:bitcoin-cash",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/bitcoin-cash-bch.png",
+              "priceChangePercent": -1.023,
+              "dateTime": "2025-08-06T06:23:36.136Z"
+          },
+          {
+              "symbol": "eos",
+              "name": "EOS",
+              "nameFa": "اییاس",
+              "priceChange": -1.363,
+              "closingPrice": 0.502,
+              "code": "cryptocurrency_info:eos",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/eos-eos.png",
+              "priceChangePercent": -1.363,
+              "dateTime": "2025-08-06T06:23:34.547Z"
+          },
+          {
+              "symbol": "tusd",
+              "name": "TrueUSD",
+              "nameFa": "ترو یو اس دی",
+              "priceChange": 0.004,
+              "closingPrice": 0.998,
+              "code": "cryptocurrency_info:true-usd",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/trueusd-tusd.png",
+              "priceChangePercent": 0.004,
+              "dateTime": "2025-08-06T06:23:26.389Z"
+          },
+          {
+              "symbol": "zec",
+              "name": "Zcash",
+              "nameFa": "زی کش",
+              "priceChange": -3.938,
+              "closingPrice": 35.4,
+              "code": "cryptocurrency_info:zcash",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/zcash-zec.png",
+              "priceChangePercent": -3.938,
+              "dateTime": "2025-08-06T06:23:26.149Z"
+          },
+          {
+              "symbol": "paxg",
+              "name": "PAX Gold",
+              "nameFa": "پکس گلد",
+              "priceChange": 0.172,
+              "closingPrice": 3377.34,
+              "code": "cryptocurrency_info:pax-gold",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/pax-gold-paxg.png",
+              "priceChangePercent": 0.172,
+              "dateTime": "2025-08-06T06:23:26.375Z"
+          },
+          {
+              "symbol": "dash",
+              "name": "Dash",
+              "nameFa": "دش",
+              "priceChange": -1.892,
+              "closingPrice": 20.9,
+              "code": "cryptocurrency_info:dash",
+              "icon": "https://nextstatics.agah.com/statics/currencies/cryptocurrency/dash-dash.png",
+              "priceChangePercent": -1.892,
+              "dateTime": "2025-08-06T06:23:26.541Z"
+          }
+      ]
+  }
+}

@@ -1,0 +1,24 @@
+@use '../shared/variables';
+
+.wrapper {
+  display: inherit;
+  
+  &.mobileOnly {
+    display: none;
+    
+    @media (max-width: variables.$lg) {
+      display: inherit;
+    }
+  }
+  
+  &.desktopOnly {
+    display: none;
+    
+    @media (min-width: variables.$lg) {
+      display: inherit;
+    }
+  }
+    &.fullWidth {
+      width: 100;
+    }
+}

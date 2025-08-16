@@ -1,0 +1,46 @@
+@use "../../shared/variables";
+
+#stock-screener {
+    :global {
+        .filter-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        #btn-toggle-filters {
+            border: solid 1px var(--border);
+            color: var(--text);
+            width: 10rem;
+        }
+
+        .screener {
+            border-radius: 6px;
+            border: solid 1px var(--border);
+
+            .records {
+                height: calc(100dvh - 225px);
+                min-height: auto;
+                flex: none;
+            }
+        }
+
+        @media(max-width:variables.$lg) {
+            width: 100%;
+            justify-content: space-between;
+
+            .modal-controls {
+                display: flex;
+                align-items: center;
+
+                #btn-toggle-filters {
+                    .badge {
+                        display: none;
+                    }
+                }
+            }
+        }
+
+        @import "./top-filter";
+        //@import "../../shared/per-page";
+    }
+}

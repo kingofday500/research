@@ -1,0 +1,57 @@
+{
+  "pageProps": {
+    "pageTitle": "aaaaaaaaaaaaa",
+    "pageDescription": "descccccccccccccccccc",
+    "pageCanonicalUrl": "https://example.com/options/ABC123",
+    "pageNotification": "nottttttttttttt",
+    "heading": ""
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "instrumentIsin": "IR1234567890",
+    "optionName": "ضسپا۴۰۰۳",
+    "topInfo": {
+      "lastPrice": 15250,
+      "lastPriceChangePercent": 2.35,
+      "optionName": "ضسپا۴۰۰۳",
+      "closingPriceToday": 14900,
+      "closingPriceTodayChangePercent": 1.89,
+      "instrumentTradeCapital": 5000000000,
+      "optionTradeCapital": 1250000000,
+      "optionSumOfOpenPositions": 350000,
+      "symbol": "ABC123C25",
+      "instrumentIsin": "IR1234567890",
+      "status": {
+        "shortStatusTitle": "Active",
+        "isOkToTrade": true,
+        "key": "active",
+        "title": "مجاز",
+        "color": "#00cc66"
+      },
+      "marketName": "Tehran Stock Exchange",
+      "timeTable": {
+        "preOpening": "2025-05-24T08:30:00.000Z",
+        "continuousTrading": "2025-05-24T09:00:00.000Z",
+        "endOfConsultation": "2025-05-24T12:30:00.000Z"
+      },
+      "companyName": "گروه سرمایه گذاری میراث فرهنگی ",
+      "marketPositionColor": "#ffcc00",
+      "icon": "",
+      "isSuspiciousValue": false,
+      "now": "2025-05-24T09:45:00.000Z"
+    },
+    "trends": {
+      "endDate": "2025-05-24",
+      "beginDate": "2025-04-01"
+    },
+    "bshBaseData": {
+      "rateOfReturn": 15.0,
+      "strikePrice": 15000,
+      "dayDiff": 30,
+      "volatility": 25.0,
+      "lastPrice": 14500
+    }
+  }
+}

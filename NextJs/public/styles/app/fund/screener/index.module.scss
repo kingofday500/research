@@ -1,0 +1,30 @@
+@use "../../shared/variables";
+
+//@import "../../shared/screener/filters";
+//@import "./strategy-types";
+//@import "../shared/compare-types";
+#fund-screeer {
+    padding-bottom: 0;
+    margin-bottom: 120px;
+    height: calc(100dvh - 60px);
+
+    .top-filters {
+        display: flex;
+        gap: 2rem;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+    }
+
+    :global {
+        .screener {
+            border-radius: 6px;
+            border: solid 1px var(--border);
+
+            .records {
+                height: calc(100dvh - 225px);
+                min-height: auto;
+                flex: none;
+            }
+        }
+    }
+}

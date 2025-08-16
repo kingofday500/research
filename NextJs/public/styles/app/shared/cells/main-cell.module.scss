@@ -1,0 +1,95 @@
+.mainCell {
+  display: flex;
+  align-items: center;
+  line-height: normal;
+  height: 100%;
+  gap: 0.625rem;
+  .compareChbWrapper {
+    width: 26px;
+    padding: 0 0.5rem;
+
+    :global(.checkbox-control) {
+      padding-right: 14px;
+    }
+  }
+  .star {
+    cursor: pointer;
+    vertical-align: middle;
+    &.isStarred {
+      fill: rgba(var(--yellowRgb), 0.25);
+      color: var(--yellow);
+    }
+  }
+  .info {
+    padding-right: 0.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: normal;
+    padding: 0.25rem 0;
+    max-width: calc(100% - 80px);
+    :global(.tooltip-wrapper) {
+      max-width: 100%;
+      span {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+    .name {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      text-decoration: none;
+      max-height: 22px;
+      span {
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.625rem;
+        color: var(--text);
+        max-width: 100%;
+        display: inline-block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        cursor: pointer;
+
+        &:hover {
+          color: var(--blueHover);
+        }
+      }
+      :global(.tooltip-wrapper){
+        height: 20px;
+      }
+      .lock {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 1rem;
+        height: 1rem;
+        background: rgba(247, 82, 95, 0.15);
+        border-radius: 0.16669rem;
+        svg {
+          color: var(--red);
+        }
+      }
+    }
+    .secondTitle {
+      font-weight: 400;
+      opacity: 0.5;
+      line-height: 17px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    mark {
+      background-color: --orange;
+      padding: 0;
+    }
+  }
+  &.withoutSelect {
+    .info {
+      max-width: calc(100% - 50px);
+    }
+  }
+}

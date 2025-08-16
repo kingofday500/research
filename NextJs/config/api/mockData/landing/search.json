@@ -1,0 +1,211 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    [
+      {
+        "nationalCode": "14010078924",
+        "name": "زمرد آگاه",
+        "icon": "/public/funds/14010078924.png",
+        "isEtf": false,
+        "isComingSoon": true
+      },
+      {
+        "nationalCode": "10320796951",
+        "name": "مشترک آگاه",
+        "icon": "/public/funds/10320796951.png",
+        "isEtf": false
+      },
+      {
+        "nationalCode": "14004856587",
+        "name": "هستی بخش آگاه",
+        "icon": "/public/funds/14004856587.jpg",
+        "isEtf": true,
+        "isComingSoon": true
+      },
+      {
+        "nationalCode": "14009565707",
+        "name": "همای آگاه",
+        "icon": "/public/funds/14009565707.jpg",
+        "isEtf": true
+      },
+      {
+        "nationalCode": "10320699261",
+        "name": "یکم نیکوکاری آگاه",
+        "icon": "/public/funds/10320699261.png",
+        "isEtf": false
+      },
+      {
+        "nationalCode": "14008995656",
+        "name": "یاقوت آگاه",
+        "icon": "/public/funds/14008995656.jpg",
+        "isEtf": true,
+        "isComingSoon": true
+      }
+    ],
+    [
+      {
+        "instrumentIsin": "IRO1TOKA0001",
+        "symbol": "وتوکا",
+        "icon": "/public/instruments/IRO1TOKA0001.jpg",
+        "publisherName": "سرمایه گذاری توکافولاد(هلدینگ",
+        "affect": -41.19,
+        "companyName": "سرمایه گذاری توکا فولاد"
+      },
+      {
+        "instrumentIsin": "IRO1FAJR0001",
+        "symbol": "فجر",
+        "icon": "/public/instruments/IRO1FAJR0001.jpg",
+        "publisherName": "فولاد امیرکبیرکاشان",
+        "affect": -38.04,
+        "companyName": "فولاد امیرکبیر کاشان"
+      },
+      {
+        "instrumentIsin": "IRO3SJSZ0001",
+        "symbol": "فجهان",
+        "icon": "/public/instruments/IRO3SJSZ0001.png",
+        "publisherName": "مجتمع جهان فولاد سیرجان",
+        "affect": -33.33,
+        "companyName": "مجتمع جهان فولاد سیرجان"
+      },
+      {
+        "instrumentIsin": "IRO1KVIR0001",
+        "symbol": "کویر",
+        "icon": "/public/instruments/IRO1KVIR0001.png",
+        "publisherName": "تولیدی فولاد سپید فراب کویر",
+        "affect": -27.23,
+        "companyName": "تولیدی فولاد سپید فراب کویر"
+      },
+      {
+        "instrumentIsin": "IRO1FAIR0001",
+        "symbol": "فولاژ",
+        "icon": "/public/instruments/IRO1FAIR0001.jpg",
+        "publisherName": "فولاد آلیاژی ایران",
+        "affect": -26.99,
+        "companyName": "فولاد آلیاژی ایران"
+      },
+      {
+        "instrumentIsin": "IRO1FKAS0001",
+        "symbol": "فخاس",
+        "icon": "/public/instruments/IRO1FKAS0001.jpg",
+        "publisherName": "فولاد خراسان",
+        "affect": -25.86,
+        "companyName": "مجتمع فولاد خراسان"
+      },
+      {
+        "instrumentIsin": "IRO3FOHZ0001",
+        "symbol": "هرمز",
+        "icon": "/public/instruments/IRO3FOHZ0001.jpg",
+        "publisherName": "فولاد هرمزگان جنوب",
+        "affect": -2.68,
+        "companyName": "فولاد هرمزگان جنوب"
+      },
+      {
+        "instrumentIsin": "IRO3TPSZ0001",
+        "symbol": "شتوکا",
+        "icon": "/public/instruments/IRO3TPSZ0001.png",
+        "publisherName": "توکا رنگ فولاد سپاهان",
+        "affect": -1.09,
+        "companyName": "توکا رنگ فولاد سپاهان"
+      },
+      {
+        "instrumentIsin": "IRO3GIRZ0001",
+        "symbol": "فغدیر",
+        "icon": "/public/instruments/IRO3GIRZ0001.png",
+        "publisherName": "آهن و فولاد غدیر ایرانیان",
+        "affect": -0.64,
+        "companyName": "آهن و فولاد غدیر ایرانیان"
+      },
+      {
+        "instrumentIsin": "IRO3FAYZ0001",
+        "symbol": "فولای",
+        "icon": "/public/instruments/IRO3FAYZ0001.png",
+        "publisherName": "صنایع فولاد آلیاژی یزد",
+        "affect": -0.57,
+        "companyName": "صنایع فولاد آلیاژی یزد"
+      },
+      {
+        "instrumentIsin": "IRO3SSTZ0001",
+        "symbol": "فرود",
+        "icon": "/public/instruments/IRO3SSTZ0001.png",
+        "publisherName": "فولاد شاهرود",
+        "affect": -0.47,
+        "companyName": "فولاد شاهرود"
+      },
+      {
+        "instrumentIsin": "IRO1FKHZ0001",
+        "symbol": "فخوز",
+        "icon": "/public/instruments/IRO1FKHZ0001.jpg",
+        "publisherName": "فولاد خوزستان",
+        "affect": null,
+        "companyName": "فولاد خوزستان"
+      },
+      {
+        "instrumentIsin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "icon": "/public/instruments/IRO1FOLD0001.jpg",
+        "publisherName": "فولاد مبارکه اصفهان",
+        "affect": null,
+        "companyName": "فولاد مبارکه اصفهان"
+      },
+      {
+        "instrumentIsin": "IRO1FSBZ0001",
+        "symbol": "فسبزوار",
+        "icon": "/public/instruments/IRO1FSBZ0001.png",
+        "publisherName": "پارس فولاد سبزوار",
+        "affect": null,
+        "companyName": "پارس فولاد سبزوار"
+      },
+      {
+        "instrumentIsin": "IRO1KVEH0001",
+        "symbol": "کاوه",
+        "icon": "/public/instruments/IRO1KVEH0001.jpg",
+        "publisherName": "فولاد کاوه جنوب کیش",
+        "affect": null,
+        "companyName": "فولاد کاوه جنوب کیش"
+      },
+      {
+        "instrumentIsin": "IRO1NGFO0001",
+        "symbol": "فنورد",
+        "icon": "/public/instruments/IRO1NGFO0001.jpg",
+        "publisherName": "نوردوقطعات فولادی",
+        "affect": null,
+        "companyName": "نورد و تولید قطعات فولادی"
+      },
+      {
+        "instrumentIsin": "IRO3ARFZ0001",
+        "symbol": "ارفع",
+        "icon": "/public/instruments/IRO3ARFZ0001.png",
+        "publisherName": "شرکت آهن و فولاد ارفع",
+        "affect": null,
+        "companyName": "آهن و فولاد ارفع"
+      },
+      {
+        "instrumentIsin": "IRO7FAFP0001",
+        "symbol": "فافزا",
+        "icon": "/public/instruments/IRO7FAFP0001.png",
+        "publisherName": "فولاد افزا سپاهان",
+        "affect": null,
+        "companyName": "فولاد افزا سپاهان"
+      },
+      {
+        "instrumentIsin": "IRO7FVAP0001",
+        "symbol": "فوکا",
+        "icon": "/public/instruments/IRO7FVAP0001.png",
+        "publisherName": "فولاد کاویان",
+        "affect": null,
+        "companyName": "فولاد کاویان"
+      },
+      {
+        "instrumentIsin": "IRO7KHEP0001",
+        "symbol": "خفولا",
+        "icon": "/public/instruments/IRO7KHEP0001.png",
+        "publisherName": "خدمات فنی فولاد یزد",
+        "affect": null,
+        "companyName": "خدمات فنی فولاد یزد"
+      }
+    ],
+    []
+  ]
+}

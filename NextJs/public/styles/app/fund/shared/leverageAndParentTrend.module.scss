@@ -1,0 +1,116 @@
+@use '../../shared/variables';
+
+.wrapper {
+  min-height: 220px;
+  justify-content: center;
+  .introduction_leverage_details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    .introduction_leverage_title {
+      display: flex;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      .updateDate,
+      .divider {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: var(--text);
+      }
+      .divider {
+        margin: 0 10px;
+      }
+    }
+    .introduction_leverage_description {
+      line-height: 1.2956rem;
+      font-weight: 700;
+    }
+    .introduction_leverage_further {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.875rem;
+      .wrapper_field {
+        display: flex;
+        flex-direction: column;
+        .introduction_leverage_value {
+          width: inherit;
+          font-size: 1.125rem;
+        }
+        .top-title {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.3125rem;
+          margin-bottom: 0.3125rem;
+          color: var(--text);
+          opacity: 0.75;
+          line-height: 21px;
+        }
+      }
+    }
+  }
+  .toggleType_leverage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 10px;
+    min-height: 142px;
+    .toggleType_leverage_item {
+      width: 100%;
+      display: flex;
+      gap: 4px;
+      flex: 1;
+    }
+    align-self: flex-end;
+    background-color: var(--hover);
+    border-radius: 6px;
+    font-weight: 700;
+  
+    // .ToggleType_leverage_title {
+    //   grid-area: 0.25rem;
+    // }
+    .etf_leverage,
+    .mutual_leverage {
+      display: flex;
+      justify-content: center;
+
+      align-items: center;
+      color: var(--bg);
+      min-height: 5.6875rem;
+      flex: 1;
+      text-align: center;
+  // cursor: pointer;
+  
+}
+.cursorPointer {
+  cursor: pointer;
+}
+    .etf_leverage {
+      border-radius: 0px 6px 6px 0px;
+      background-color: var(--turquise);
+    }
+    .mutual_leverage {
+      border-radius: 6px 0px 0px 6px;
+      background-color: #ff4081;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    .introduction_leverage_details {
+      .introduction_leverage_title {
+        font-size: 1rem;
+      }
+      .introduction_leverage_further {
+        flex-direction: column;
+        gap: 0.5rem;
+        .wrapper_field {
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+    }
+  }
+  
+}

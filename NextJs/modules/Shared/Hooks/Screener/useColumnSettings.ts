@@ -1,0 +1,65 @@
+import SharedContext from 'modules/Shared/Context';
+import { ScreenerContext } from 'modules/Shared/Context/Screener';
+import { TColumn, TGroup } from 'modules/Shared/Models/Screener';
+import { ChangeEvent, useContext, useMemo, useState } from 'react';
+import useUpdateColumnGroup from './useUpdateColumnGroup';
+const useColumnSettings = () => {
+  const { title, activeGroup, columns, handleUpdateGroupColumns } =
+    useContext(ScreenerContext);
+  const [currentGroup, updateCurrentGroup] = useState(activeGroup?.current);
+  const { auth, setAuthModalInfo } = useContext(SharedContext);
+  const [searchText, setSearchText] = useState('');
+  const { loading, handeUpdate } = useUpdateColumnGroup();
+  const onSearch = (e: any) => {
+    const { value } = e.target;
+    setSearchText(value);
+  };
+  const firstLoadSelectedColumns: TColumn[] = useMemo(
+    () =>
+      currentGroup?.columns.reduce<TColumn[]>(
+        (acc: TColumn[], id): TColumn[] => {
+          let col = columns.find((x) => x.id === id);
+          if (col) return [...acc, col];
+          else return acc;
+        },
+        []
+      ) ?? [],
+    [currentGroup]
+  );
+  const selectedColumns = columns
+    .filter((c) => currentGroup?.columns.includes(c.id as number))
+    .map((c) => c.id);
+  const handleCheckBox = (e: ChangeEvent<HTMLInputElement>, id: number) => {
+    const chk = e.target.checked;
+    const cols = currentGroup?.columns ?? [];
+    let updatedGroup = {
+      ...activeGroup?.current,
+      title: currentGroup?.title,
+      defaultColumnGroupId:
+        currentGroup?.type === 'user' ? undefined : currentGroup?.id,
+      columns: chk
+        ? [
+            ...cols.filter((_, idx) => idx !== cols.length - 1),
+            id,
+            cols[cols.length - 1],
+          ]
+        : currentGroup?.columns.filter((x) => x !== id),
+    } as TGroup;
+    if (activeGroup?.current) activeGroup.current = updatedGroup;
+    updateCurrentGroup(updatedGroup);
+    handleUpdateGroupColumns(updatedGroup);
+    handeUpdate(updatedGroup);
+  };
+
+  return {
+    title,
+    searchText,
+    firstLoadSelectedColumns,
+    auth,
+    selectedColumns,
+    setAuthModalInfo,
+    onSearch,
+    handleCheckBox,
+  };
+};
+export default useColumnSettings;

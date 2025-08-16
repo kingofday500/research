@@ -1,0 +1,91 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "instrument": {
+      "updateDatetime": "2024-09-25T19:55:33.5994854+03:30",
+      "returnOfBeginningDay": 63563.754,
+      "returnOf1DaysAgo": 0,
+      "returnOf7DaysAgo": 4.194,
+      "returnOf30DaysAgo": -1.824,
+      "returnOf90DaysAgo": -5.084,
+      "returnOf180DaysAgo": -2.211,
+      "returnOf365DaysAgo": 22.655,
+      "returnOf3YearsAgo": 146.4,
+      "returnOf5YearsAgo": 1442.334,
+      "returnOf10YearsAgo": 9701.756,
+      "lastClosingPrice": null
+    },
+    "industry": {
+      "updateDatetime": "2024-09-26T01:30:31.9476838+03:30",
+      "returnOfBeginningDay": 40706.343,
+      "returnOf1DaysAgo": 0.058,
+      "returnOf7DaysAgo": 3.243,
+      "returnOf30DaysAgo": -0.883,
+      "returnOf90DaysAgo": -4.526,
+      "returnOf180DaysAgo": -7.648,
+      "returnOf365DaysAgo": 7.22,
+      "returnOf3YearsAgo": 52.131,
+      "returnOf5YearsAgo": 769.157,
+      "returnOf10YearsAgo": 4858.694,
+      "lastClosingPrice": null
+    },
+    "bourse": {
+      "updateDatetime": "2024-09-26T01:30:31.8221433+03:30",
+      "returnOfBeginningDay": 23200.322,
+      "returnOf1DaysAgo": 0.109,
+      "returnOf7DaysAgo": 2.767,
+      "returnOf30DaysAgo": 4.447,
+      "returnOf90DaysAgo": 3.352,
+      "returnOf180DaysAgo": -4.703,
+      "returnOf365DaysAgo": 2.57,
+      "returnOf3YearsAgo": 51.536,
+      "returnOf5YearsAgo": 585.42,
+      "returnOf10YearsAgo": 2901.923,
+      "lastClosingPrice": null
+    },
+    "faraBourse": {
+      "updateDatetime": "2024-09-26T01:30:30.8216665+03:30",
+      "returnOfBeginningDay": 22208.46,
+      "returnOf1DaysAgo": 0.049,
+      "returnOf7DaysAgo": 2.109,
+      "returnOf30DaysAgo": 6.703,
+      "returnOf90DaysAgo": 0.02,
+      "returnOf180DaysAgo": -14.222,
+      "returnOf365DaysAgo": -14.221,
+      "returnOf3YearsAgo": 6.957,
+      "returnOf5YearsAgo": 435.232,
+      "returnOf10YearsAgo": 2613.264,
+      "lastClosingPrice": null
+    },
+    "currency": {
+      "updateDatetime": "2024-09-26T02:04:40.4574663+03:30",
+      "returnOfBeginningDay": null,
+      "returnOf1DaysAgo": -1.158,
+      "returnOf7DaysAgo": 0.674,
+      "returnOf30DaysAgo": 0.42,
+      "returnOf90DaysAgo": -1.403,
+      "returnOf180DaysAgo": -3.113,
+      "returnOf365DaysAgo": 21.197,
+      "returnOf3YearsAgo": 115.704,
+      "returnOf5YearsAgo": 417.764,
+      "returnOf10YearsAgo": 1732.26,
+      "lastClosingPrice": null
+    },
+    "coin": {
+      "updateDatetime": "2024-09-26T02:04:40.4574663+03:30",
+      "returnOfBeginningDay": null,
+      "returnOf1DaysAgo": -1.658,
+      "returnOf7DaysAgo": 1.674,
+      "returnOf30DaysAgo": 3.42,
+      "returnOf90DaysAgo": -0.403,
+      "returnOf180DaysAgo": -34.113,
+      "returnOf365DaysAgo": 15.197,
+      "returnOf3YearsAgo": 225.704,
+      "returnOf5YearsAgo": 117.764,
+      "returnOf10YearsAgo": 12.26,
+      "lastClosingPrice": null
+    }
+  }
+}

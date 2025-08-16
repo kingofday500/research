@@ -1,0 +1,44 @@
+@use "../../shared/variables";
+.wrapper {
+  .btn-mode {
+    padding: 0.25rem;
+  }
+  @media(min-width:variables.$xl){
+    display: none;
+  }
+}
+#market-map-mode-switcher-modal {
+  .mode-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    :global {
+      button {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 1rem;
+        height: 48px;
+
+        .text {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
+
+        .custom-icon {
+          color: var(--blue);
+        }
+      }
+    }
+  }
+  :global {
+    .modal-body {
+      display: flex;
+      width: 100%;
+      max-width: 100%;
+      border-top-right-radius: 25px;
+      border-top-left-radius: 25px;
+    }
+  }
+}

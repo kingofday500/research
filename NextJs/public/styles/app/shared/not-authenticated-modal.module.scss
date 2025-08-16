@@ -1,0 +1,18 @@
+@use '../shared/variables';
+.authModal {
+  @media (max-width: variables.$xl) {
+    :global(.footer) {
+      height: 100px;
+      :global(.btn) {
+        height: 60px;
+        font-size: 1rem;
+        &:nth-child(1) {
+          width: 120px;
+        }
+        &:nth-child(2) {
+          flex: 1;
+        }
+      }
+    }
+  }
+}

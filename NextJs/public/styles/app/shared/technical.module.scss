@@ -1,0 +1,91 @@
+@use '../../../styles/app/shared/variables';
+
+.technical {
+  .title {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+    white-space: nowrap;
+  }
+  :global {
+    .indicators-container {
+      .indicators {
+        width: 100%;
+        margin-top: 0.625rem;
+        border-collapse: collapse;
+
+        th {
+          border-top: solid 1px var(--border);
+          border-bottom: solid 1px var(--border);
+          padding: 0 0.5rem;
+
+          span {
+            display: inline-block;
+            opacity: 0.75;
+            line-height: 21px;
+          }
+        }
+
+        tbody {
+          tr {
+            td {
+              border-bottom: solid 1px var(--border);
+              padding: 0 0.5rem;
+
+              span {
+                display: inline-block;
+                line-height: 30px;
+              }
+
+              .buy {
+                color: var(--green);
+              }
+
+              .sell {
+                color: var(--red);
+              }
+
+              .neutral {
+                color: var(--gray);
+              }
+
+              &:last-child {
+                text-align: left;
+              }
+            }
+
+            .btn-nav {
+              visibility: hidden;
+              background-color: var(--bg);
+              padding: 0.25rem;
+            }
+
+            &:hover {
+              background-color: var(--hover);
+
+              .btn-nav {
+                visibility: visible;
+              }
+            }
+          }
+        }
+      }
+    }
+    #pivots {
+      .tab-buttons {
+        margin-bottom: 1.25rem;
+      }
+    }
+  }
+  @media (max-width: variables.$xl) {
+    .adaptive{
+
+      display: flex;
+      justify-content: center;
+    
+    }
+ }
+}

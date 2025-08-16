@@ -1,0 +1,84 @@
+@use "../../shared/variables";
+.bubble {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+  // :global {
+  //   [class^="market-map_chart-container"] {
+  //     height: calc(100dvh - 180px);
+  //       canvas {
+  //         width: 100%;
+  //       }
+  //   }
+  // }
+
+  .y-navigator {
+    position: absolute;
+    top: 40px;
+    height: calc(100% - 120px);
+    width: 38px;
+  }
+
+  .swap {
+    position: absolute;
+    top: 60px;
+    right: 60px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--bg);
+    padding: 5px 15px;
+    box-shadow: 0px 2px 10px rgb(0 0 0 / 20%);
+    border-radius: 6px;
+    width: 92px;
+    cursor: pointer;
+    user-select: none;
+
+    &:hover {
+      color: var(--blueHover);
+
+      path {
+        stroke: var(--blueHover);
+      }
+    }
+  }
+
+  .chart-tooltip {
+    bottom: 8rem;
+
+    &.right {
+      right: 50px;
+    }
+
+    &.left {
+      left: 50px;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+  .y-navigator {
+    display: none;
+  }
+    :global {
+      #chart-container {
+        // height: calc(100dvh - 180px);
+      }
+      #toolbar {
+        // display: none;
+        // #legends {
+          // display: none;
+          // max-width: none;
+          // overflow-x: auto;
+          // flex-wrap: nowrap;
+
+        //   button {
+        //     flex-shrink: 0;
+        //   }
+        // }
+      }
+    }
+  }
+  @import "./toolbar";
+}

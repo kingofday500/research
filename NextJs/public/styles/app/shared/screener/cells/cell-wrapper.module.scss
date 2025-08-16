@@ -1,0 +1,22 @@
+.cellWrapper {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  white-space: normal;
+  line-height: normal;
+
+  &:global(.center) {
+    justify-content: center;
+  }
+
+  &:global(.left) {
+    justify-content: flex-end;
+  }
+
+  &:global(.right) {
+    justify-content: flex-start;
+  }
+  &:global(.inline-gap) {
+    gap: 0.25rem !important;
+  }
+}

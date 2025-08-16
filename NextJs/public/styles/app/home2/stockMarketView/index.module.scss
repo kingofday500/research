@@ -1,0 +1,151 @@
+@use '../../shared/variables';
+
+.stockMarketView {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 610px;
+  margin-top: 2rem;
+
+  .boxesWrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+
+    &.hovered {
+      overflow: hidden;
+    }
+
+    .hoverImage {
+      position: relative;
+      transition: all 0.3s ease;
+      transform: scale(0);
+      visibility: hidden;
+
+      &.hovered {
+        visibility: visible;
+        transform: scale(1);
+        z-index: 100;
+        border-radius: 20px;
+        background-color: var(--bg);
+        animation: ripple 1500ms infinite;
+
+        @keyframes ripple {
+          0% {
+            box-shadow:
+              0 0 0 0px transparent,
+              0 0 0 0px #fff,
+              0 0 0 0px transparent,
+              0 0 0 0px #fff,
+              0 0 0 0px transparent,
+              0 0 0 0px #fff,
+              0 0 0 0px transparent,
+              0 0 0 0px #fff;
+          }
+
+          100% {
+            box-shadow:
+              0 0 0 15px transparent,
+              0 0 0 17px rgba(255, 255, 255, 0),
+              0 0 0 40px transparent,
+              0 0 0 42px rgba(255, 255, 255, 0),
+              0 0 0 70px transparent,
+              0 0 0 72px rgba(255, 255, 255, 0),
+              0 0 0 105px transparent,
+              0 0 0 107px rgba(255, 255, 255, 0);
+          }
+        }
+
+        img {
+          box-shadow: 3px -3px 30px rgba(0, 0, 0, 0.25);
+          border-radius: 20px;
+        }
+      }
+    }
+
+    .bgGradientWrapper {
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      left: 0;
+
+      svg {
+        filter: blur(300px);
+      }
+    }
+  }
+
+  .labelContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    width: 422px;
+    position: relative;
+
+    .title {
+      font-size: 2.25rem;
+      font-weight: 950;
+      white-space: pre-line;
+    }
+
+    button {
+      font-size: 1rem;
+      font-weight: 700;
+      min-width: 146px;
+    }
+
+    a {
+      max-width: max-content;
+    }
+  }
+
+  .labelShadow {
+    position: absolute;
+    width: 451px;
+    height: 529px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  @media (min-width:1201px) and (max-width: 1366px) {
+    .labelContainer {
+      width: 293px;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    height: 151px;
+    width: calc(50% - 20px);
+    margin-left: 12px;
+    padding: 0;
+    margin-top: 0;
+    margin-right: 0;
+
+    .boxesWrapper {
+      width: 100%;
+
+      .labelContainer {
+        display: none;
+      }
+
+      .hoverImage {
+        display: none;
+      }
+
+      &.hovered {
+        .box {
+          animation: none;
+        }
+      }
+    }
+
+    .labelShadow {
+      display: none;
+    }
+  }
+}

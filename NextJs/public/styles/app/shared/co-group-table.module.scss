@@ -1,0 +1,13 @@
+@use './variables';
+
+.coGroupTable {
+    height: 500px;
+
+
+
+    @media (max-width: variables.$xl) {
+        height: 210px;
+
+        // margin-bottom: 20px;
+      }
+}

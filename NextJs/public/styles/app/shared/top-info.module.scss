@@ -1,0 +1,623 @@
+@use '../shared/variables';
+
+.top-info {
+  .btn-collapse {
+    display: none;
+  }
+
+  .title_status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .vertical-scroll-bar {
+    &::-webkit-scrollbar {
+      height: 4px;
+    }
+  }
+
+  .horizontal-scroll-bar {
+    overflow-y: hidden;
+  }
+  :global {
+    .tooltip-wrapper {
+      svg {
+        vertical-align: sub;
+      }
+    }
+  }
+
+  .logo {
+    display: inline-flex;
+    // @media (max-width: variables.$sm) {
+    //   display: flex;
+    // }
+  }
+  .name {
+    .info {
+      display: flex;
+      align-items: center;
+      // justify-content: center;
+      gap: 0.625rem;
+      .divider {
+        font-size: 0.75rem;
+        opacity: 0.5;
+      }
+
+      .hx {
+        // width: 100%;
+        h1 {
+          font-size: 1.5rem;
+          font-weight: 700;
+        }
+        display: flex;
+        align-items: flex-start;
+        gap: 0.625rem;
+        // @media (max-width: $sm) {
+        //     font-size: 1.125rem;
+        // }
+        @media only screen and (max-width: variables.$xl) {
+          h1 {
+            font-size: 1rem;
+          }
+        }
+      }
+      :global {
+        .wrapper_note {
+          display: flex;
+          padding: 5px;
+          border-radius: 0.375rem;
+          transition: background-color 0.3s ease-in-out;
+          margin-right: 0.3125rem;
+          cursor: pointer;
+
+          &:hover {
+            background-color: var(--hover);
+            padding: 0.3125rem;
+
+            svg path {
+              stroke: var(--blue);
+            }
+          }
+        }
+      }
+      @media (max-width: variables.$xl) {
+        // justify-content: center;
+      }
+      @media (max-width: variables.$md) {
+        flex-wrap: wrap;
+      }
+    }
+
+    .bottom-name-info {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      margin-top: 0.3125rem;
+      color: var(--text);
+      opacity: 0.75;
+      .textWrapper{
+        white-space: nowrap;
+      }
+      @media (max-width: variables.$xl) {
+        .updateDate {
+          display: none;
+        }
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+      @media (max-width: variables.$sm) {
+        // justify-content: center;
+      }
+
+      :global(.tag) {
+        margin-right: 0.625rem;
+      }
+    }
+    .companyName{
+      padding-right: 43px;
+    }
+  }
+
+  .top-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3125rem;
+    margin-bottom: 0.3125rem;
+    color: var(--text);
+    opacity: 0.75;
+    line-height: 21px;
+    text-align: start;
+  }
+  .cursor{
+    cursor: pointer;
+  }
+  .right-prices {
+    display: flex;
+    gap: 1.875rem;
+
+    // @media (max-width: $sm) {
+    //     white-space: nowrap;
+    // }
+
+    // @media (max-width: $xl) {
+    //     justify-content: space-around;
+    // }
+
+    .price {
+      // @media (max-width: $sm) {
+      //     text-align: center;
+      // }
+
+      .price-number {
+        font-size: 1.5rem;
+        line-height: 25px;
+        font-weight: 700;
+
+        .manage-number-separation_currency {
+          font-size: 0.8125rem;
+          font-weight: 400;
+        }
+
+        :global {
+          .tooltip-wrapper {
+            direction: ltr;
+
+            .prefix {
+              font-size: 0.8125rem;
+            }
+          }
+        }
+      }
+
+      .base-currency {
+        color: var(--green);
+        margin-right: 0.625rem;
+      }
+
+      &.bubble {
+        align-self: flex-start;
+
+        .price-percent {
+          font-size: 1.5rem;
+          margin-right: 0;
+          font-weight: bold;
+        }
+      }
+
+      .price-percent {
+        font-size: 0.875rem;
+        display: inline-block;
+        direction: ltr;
+        margin-right: 0.3125rem;
+      }
+    }
+  }
+
+  .left-prices {
+    margin-bottom: 0;
+
+    // @media (max-width: $sm) {
+    //     white-space: nowrap;
+    // }
+
+    ul {
+      // @media (max-width: $xl) {
+      //     display: flex;
+      //     align-items: center;
+      //     justify-content: space-around !important;
+      // }
+    }
+
+    li {
+      display: flex;
+      direction: ltr;
+      flex-flow: column;
+      align-items: flex-end;
+      justify-content: space-between;
+
+      &.mutual-price {
+        margin-left: auto;
+
+        .price-number {
+          font-size: 1.5rem;
+          font-weight: 700;
+        }
+      }
+    }
+
+    div {
+      // font-size: .625rem;
+      display: flex;
+      // flex-flow: row-reverse;
+      align-items: baseline;
+
+      .date-container {
+        direction: rtl !important;
+      }
+
+      .bignum {
+        font-size: 1.125rem;
+        color: var(--text);
+        margin-left: 0.625rem;
+        direction: ltr;
+
+        &.profit-share {
+          // direction: rtl;
+        }
+
+        .prefix {
+          font-size: 0.8125rem;
+        }
+      }
+
+      .midnum {
+        font-size: 0.875rem;
+      }
+    }
+
+    .info {
+      display: flex;
+      justify-content: flex-end;
+      gap: 25px;
+      flex-wrap: wrap;
+      .more-btn-wrapper {
+        direction: rtl;
+        justify-content: flex-end;
+
+        @media only screen and (max-width: variables.$xl) {
+          // justify-content: center;
+          // margin-top: 20px;
+          justify-content: center;
+        }
+      }
+    }
+    .effectiveProfit_number {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      // direction: unset!important;
+      [class^='manage-number'],
+      [class*='manage-number'] {
+        white-space: nowrap;
+      }
+    }
+    .yearly_word {
+      font-size: 0.75rem;
+    }
+  }
+
+  .action {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.625rem;
+    align-items: center;
+
+    .link {
+      color: var(--text);
+    }
+    .menu {
+      .btn {
+        height: auto;
+      }
+      svg {
+        stroke: inherit;
+      }
+    }
+
+    .shop-btn {
+      button{
+        &:disabled {
+          svg {
+            color: var(--icon) !important;
+          }
+        }
+  
+        svg {
+          vertical-align: middle;
+        }
+  
+        &:hover {
+          svg {
+            color: var(--bg);
+          }
+        }
+      }
+    }
+    .trade-btn {
+      &:disabled {
+        svg {
+          color: var(--icon) !important;
+        }
+      }
+
+      svg {
+        vertical-align: middle;
+        color: var(--blue);
+      }
+
+      // @media(max-width: $md) {
+      //     width: 100%;
+      // }
+
+      &:hover {
+        svg {
+          color: var(--bg);
+        }
+      }
+
+      .btn-container {
+        .text {
+          font-size: 0.8125rem;
+          display: flex;
+          width: 100%;
+          justify-content: center;
+          align-items: center;
+          gap: 0.3125rem;
+          line-height: 20px;
+        }
+
+        .re-opening {
+          display: flex;
+          align-items: center;
+          gap: 3px;
+          font-size: 9px;
+          justify-content: center;
+          line-height: 20px;
+
+          .red-dot {
+            display: block;
+            border-radius: 100px;
+            width: 6px;
+            height: 6px;
+            background: var(--red);
+          }
+        }
+      }
+    }
+  }
+  &.optionsTopInfo {
+    .wrapperFirstSection {
+      display: flex;
+      justify-content: space-between;
+      gap: .5rem;
+    }
+  }
+    @media (max-width: variables.$xl) {
+    .trade-btn {
+    width: 100%;
+    // text-decoration: none;
+    button {
+      padding: 19.5px 27.5px;
+      width: 100%;
+    }
+  }
+  .hx {
+    font-size: 1rem;
+  }
+  }
+  @media (max-width: variables.$md) {
+    &.stock-top-info {
+      // height: 20.625rem
+
+      .text-left {
+        gap: 0.75rem !important;
+      }
+
+      //   .name-info {
+      //     :global {
+      //       .instrument-state {
+      //         right: auto;
+      //         align-self: center;
+      //       }
+      //     }
+      //   }
+    }
+
+    &.mutual-top-info {
+      // height: 15rem;
+
+      &.top-info-open {
+        // height: 28.375rem;
+
+        .text-left {
+          margin-top: unset !important;
+          overflow: hidden;
+
+          li {
+            &:not(.mutual-price) {
+              opacity: 1;
+            }
+          }
+
+          .more {
+            display: none;
+          }
+        }
+      }
+
+      .text-left {
+        gap: 1.0625rem !important;
+      }
+    }
+
+    &.etf-top-info {
+      // height: 20.625rem;
+
+      .info {
+        // flex-flow: column;
+        // align-items: flex-start;
+        // gap: 0.3125rem;
+
+        li {
+          flex-direction: row-reverse;
+          align-items: center;
+          @media only screen and (max-width: variables.$xl) {
+            width: 100%;
+          }
+        }
+
+        .hx {
+          display: flex;
+          align-items: flex-start;
+          gap: 0.625rem;
+          .divider {
+            font-size: 0.75rem;
+          }
+        }
+      }
+
+      .left-prices {
+        .info {
+          // gap: 0.625rem;
+
+          .bignum {
+            margin-left: 0;
+          }
+          .top-title {
+            margin-bottom: 0;
+          }
+        
+        }
+      
+      }
+    }
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    position: relative;
+
+    .btn-collapse {
+      display: flex;
+      justify-content: center;
+      position: absolute;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+      margin: 0 auto;
+      bottom: 8px;
+      right: 0;
+      left: 0;
+      z-index: 8;
+
+      &.btn-rotate {
+        transform: rotate(180deg);
+      }
+    }
+
+    .action .shop-btn {
+      height: unset;
+      flex: 1;
+    }
+
+    .price-number,
+    .bignum {
+      font-size: 16px !important;
+      font-weight: 600;
+    }
+
+    .right-prices {
+      flex-direction: column;
+      gap: 12px;
+
+      .price {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+
+        &.bubble {
+          .price-percent {
+            font-size: 1rem;
+          }
+        }
+
+        & > div {
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          gap: 2px;
+
+          .price-number {
+            flex: 1;
+          }
+        }
+      }
+    }
+
+    &.mutual-top-info {
+      .action {
+        .shop-btn {
+          height: 60px;
+        }
+      }
+
+      .text-left {
+        flex-direction: column;
+
+        li {
+          flex-flow: row-reverse;
+          align-items: center;
+
+          .bignum {
+            margin-left: 0;
+          }
+
+          &:not(.mutual-price) {
+            opacity: 0;
+          }
+
+          &.mutual-price {
+            margin: 0;
+          }
+        }
+      }
+    }
+
+    &.stock-top-info {
+      .text-left {
+        flex-direction: column;
+        // align-items: baseline;
+        // margin-top: 40px;
+        // opacity: 0;
+        // display: none;
+
+        li {
+          display: flex;
+          flex-direction: row-reverse;
+          justify-content: space-between;
+
+          .bignum {
+            margin-left: unset;
+          }
+        }
+
+        .more {
+          align-self: center !important;
+          margin-top: 12px;
+        }
+      }
+    }
+    @media (max-width: variables.$xl) {
+      .hide_filed_when_collapse {
+        display: none !important;
+      }
+    }
+    &.top-info-open {
+      padding-bottom: 3rem;
+      .hide_filed_when_collapse {
+        display: flex !important;
+        // width: 100%;
+        ul {
+          width: 100%;
+        }
+      }
+    }
+    &.optionsTopInfo {
+      .wrapperFirstSection {
+        flex-direction: column;
+      }
+    }
+  }
+  
+}

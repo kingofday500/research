@@ -1,0 +1,588 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "name": "شركت سرمايه گذاري .ا.فارس -سهامي عام --م ك م ف ع -",
+    "others": [
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      },
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      },
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      },
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      },
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      },
+      {
+        "percent": 1.26,
+        "isin": "IRO1FOLD0001",
+        "symbol": "فولاد",
+        "count": 13617300737,
+        "pageUrl": "/stock/IRO1FOLD0001"
+      },
+      {
+        "percent": 1.54,
+        "isin": "IRO1MSMI0001",
+        "symbol": "فملی",
+        "count": 12029599182,
+        "pageUrl": "/stock/IRO1MSMI0001"
+      },
+      {
+        "percent": 1.25,
+        "isin": "IRO1BFJR0001",
+        "symbol": "بفجر",
+        "count": 244307607,
+        "pageUrl": "/stock/IRO1BFJR0001"
+      }
+    ],
+    "history": [
+      {
+        "date": "2024-06-11",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-12",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-15",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-16",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-18",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-19",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-22",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-23",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-24",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-26",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-29",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-06-30",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-01",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-02",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-03",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-06",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-07",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-08",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-09",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-10",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-13",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-14",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-17",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-20",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-21",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-22",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-23",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-24",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-27",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-29",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-30",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-07-31",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-03",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-04",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-05",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-06",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-07",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-11",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-12",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-13",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-14",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-17",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-18",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-19",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-20",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-21",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-24",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-26",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-27",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-28",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-08-31",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-01",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-03",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-07",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-08",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-09",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-10",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-11",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-14",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-15",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-16",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-17",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-18",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-22",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-23",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-24",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-25",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-28",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-29",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-09-30",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-01",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-02",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-05",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-06",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-07",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-08",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-09",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-12",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-13",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-14",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-15",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-16",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-19",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-20",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-21",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-22",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-23",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-26",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-27",
+        "percent": 0,
+        "count": 12029599182
+      },
+      {
+        "date": "2024-10-28",
+        "percent": 0,
+        "count": 12029599182
+      }
+    ]
+  }
+}

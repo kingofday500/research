@@ -1,0 +1,40 @@
+.interest_payment_schedule {
+  .container {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    padding: 0 1.5rem;
+
+    .content {
+      display: flex;
+      flex-flow: column;
+      gap: 0.75rem;
+
+      .date-time {
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 2rem;
+        display: flex;
+        gap: 1.25rem;
+
+        span {
+          display: flex;
+          gap: 0.3125rem;
+          align-items: center;
+        }
+
+        > .divider {
+          font-size: 0.75rem;
+          opacity: 0.5;
+        }
+      }
+
+      .description {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--blue);
+      }
+    }
+  }
+}

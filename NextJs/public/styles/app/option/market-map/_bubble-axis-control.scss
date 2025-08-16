@@ -1,0 +1,51 @@
+@use "../../shared/variables";
+.wrapper_bubble_axis {
+    display: flex;
+    align-items: center;
+    height: 3.125rem;
+    padding: 0.75rem 1.5rem;
+    flex: 1;
+    .bubble-axis-controls {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+
+    }
+
+    @media(min-width:variables.$xl) {
+        @include boxStyle;
+    }
+
+    :global(.select-control) {
+        flex-direction: row;
+        flex: 1;
+
+        label {
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+        }
+    }
+
+    .btn-swap {
+        svg {
+            color: var(--blue);
+        }
+    }
+}
+
+@media(max-width:variables.$xl) {
+    .wrapper_bubble_axis {
+        gap:0.5rem;
+        padding: 0;
+        svg {
+            color: var(--text)!important;
+        }
+
+        >.btn-swap {
+            width: 100%;
+            font-weight: 400;
+        }
+    }
+}

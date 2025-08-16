@@ -1,0 +1,63 @@
+@use '../../shared/variables';
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+
+  .btn {
+    &:not(.arrow-btn) {
+      font-weight: bold;
+      font-size: 0.875rem;
+      padding: 0.375rem 1rem;
+      text-align: right;
+      .multiline-ellipsis {
+        color: var(--text) !important;
+      }
+      @media only screen and (max-width: variables.$md) {
+        max-width: 60%;
+      }
+
+      &.solid {
+        .multiline-ellipsis {
+          color: var(--textBtn) !important;
+        }
+      }
+      &:hover {
+        background-color: var(--disabledBorder);
+
+        svg {
+          color: var(--bg);
+        }
+      }
+    }
+  }
+
+  .arrow-btn {
+    padding: 0.375rem;
+    height: 2.25rem;
+
+    &:hover {
+      background-color: var(--disabledBorder);
+
+      svg {
+        color: var(--bg);
+      }
+    }
+  }
+
+  border-bottom: solid 1px var(--border);
+
+  .wrapper_arrow_fullScreen {
+    display: flex;
+    gap: 12px;
+    .min-full-screen,
+    .max-full-screen {
+      padding: 10px;
+      height: 2.25rem;
+    }
+  }
+
+  @media only screen and (max-width: variables.$md) {
+    padding: 0.75rem 1rem;
+  }
+}

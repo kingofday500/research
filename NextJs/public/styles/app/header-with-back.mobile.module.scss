@@ -1,0 +1,22 @@
+@use './shared/variables';
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: solid 1px var(--border);
+  height: 48px;
+  padding: 16px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 998;
+  background-color: var(--bg);
+}
+
+@media (min-width: variables.$xl) {
+  .header {
+    display: none;
+  }
+}

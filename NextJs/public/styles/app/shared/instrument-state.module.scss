@@ -1,0 +1,22 @@
+@use "./variables";
+
+.instrument-state {
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 0.8125rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @media (max-width: variables.$sm) {
+      // right: 50px;
+      // position: relative;
+      // align-self: flex-start;
+    }
+
+    .svg {
+      width: 8px;
+      height: 8px;
+      border-radius: 100%;
+    }
+  }

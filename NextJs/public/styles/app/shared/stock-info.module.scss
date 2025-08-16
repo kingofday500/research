@@ -1,0 +1,85 @@
+@use "../shared/variables";
+
+.stock_info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  //   margin-top: 1.25rem;
+
+  svg {
+    vertical-align: middle;
+  }
+
+  .info1 {
+    display: flex;
+    gap: 0.625rem;
+    align-items: center;
+
+    big {
+      font-size: 24px;
+      line-height: 24px;
+      font-weight: 700;
+    }
+
+    .amount_label {
+      display: none;
+    }
+
+    .changes {
+      display: flex;
+      flex-flow: column;
+      direction: ltr;
+      align-items: flex-end;
+      gap: 4px;
+
+      .percent,
+      .price {
+        .ticker-view {
+          align-items: flex-start;
+        }
+      }
+    }
+  }
+
+  .info2 {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+  }
+
+  @media (max-width: variables.$xl) {
+    flex-direction: column;
+    gap: .625rem;
+
+    .info1 {
+      width: 100%;
+      justify-content: center;
+
+      .amount_label {
+        display: block;
+      }
+
+      .changes {
+        gap: 4px;
+        
+      }
+    }
+
+    .info2 {
+      margin-top: 0.5rem;
+      width: 100%;
+      justify-content: center;
+
+      :global {
+        [class^="manage-number"],
+        [class*="manage-number"] {
+          font-weight: 700;
+          font-size: 1rem;
+        }
+      }
+    }
+
+    // width: 100%;
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "isin": "IROABSMZ4581",
+      "name": "ضبساما500",
+      "icon": "/public/instruments/IROABSMZ4581.jpg",
+      "pageUrl": "/option/IROABSMZ4581",
+      "company": "بیمه سامان"
+    },
+    {
+      "isin": "IROABSMZ4591",
+      "name": "ضبساما501",
+      "icon": "/public/instruments/IROABSMZ4591.jpg",
+      "pageUrl": "/option/IROABSMZ4591",
+      "company": "بیمه سامان"
+    },
+    {
+      "isin": "IROABSMZ4601",
+      "name": "ضبساما502",
+      "icon": "/public/instruments/IROABSMZ4601.jpg",
+      "pageUrl": "/option/IROABSMZ4601",
+      "company": "بیمه سامان"
+    },
+    {
+      "isin": "IROABSMZ4611",
+      "name": "ضبساما503",
+      "icon": "/public/instruments/IROABSMZ4611.jpg",
+      "pageUrl": "/option/IROABSMZ4611",
+      "company": "بیمه سامان"
+    }
+  ]
+}

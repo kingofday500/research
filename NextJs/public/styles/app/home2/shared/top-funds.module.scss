@@ -1,0 +1,84 @@
+@use '../../../app/shared/variables';
+
+.topFunds {
+  .main_cell {
+    max-width: 200px;
+    min-width: 200px;
+  }
+
+  .fund_manager {
+    max-width: 140px;
+    min-width: 140px;
+  }
+
+  h3 {
+    font-size: 1.125rem;
+  }
+
+  .tableContainer {
+    max-height: 265px;
+
+    table {
+      thead {
+        th {
+          font-size: 10px;
+          line-height: 15px!important;
+
+          div {
+            font-weight: 400;
+          }
+
+          &:last-child {
+            min-width: 109px;
+          }
+
+          &.manager-header {
+            text-align: right;
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          td {
+            padding: 0.4rem !important;
+            height: 40px !important;
+
+            .title {
+              text-overflow: ellipsis;
+              overflow: hidden;
+              margin-bottom: 0;
+              direction: rtl;
+            }
+
+            .manager-column {
+              text-align: right;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  :global(.tab-content-list) {
+    padding-top: 1rem;
+  }
+
+  .tag {
+    margin-right: 0.625rem;
+  }
+
+  @media (max-width: variables.$xl) {
+    .tableContainer {
+      table {
+        thead {
+          th {
+            &:last-child {
+              min-width: unset;
+            }
+          }
+        }
+      }
+    }
+  }
+}

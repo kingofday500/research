@@ -1,0 +1,31 @@
+@use '../../shared/variables';
+
+.content-group-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  //   .wrapper_tiny_post {
+  //     display: flex;
+  //     flex-wrap: wrap;
+  //     gap: 20px;
+  //   }
+  .wrapper_tiny_items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    &  > *  {
+        flex: 1;
+    }
+  }
+  
+  .title-with-link {
+    position: relative;
+  
+    [class^=more] {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+}

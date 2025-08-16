@@ -1,0 +1,90 @@
+@use "../../variables";
+.categories {
+    overflow-y: auto;
+    list-style: none;
+    margin-bottom: 0;
+    //border-left: solid 1px var(--border);
+    padding: 10px;
+
+    li {
+        display: flex;
+        padding: 0.75rem;
+        cursor: pointer;
+        position: relative;
+        text-align: left;
+        opacity: 0.3;
+
+        &:first-child {
+            padding-top: 0;
+        }
+
+        &.active {
+            color: var(--blue);
+            opacity: 1;
+
+            @media (max-width: variables.$xl) {
+                &:after {
+                    content: '';
+                    position: absolute;
+                    width: 24px;
+                    height: 3px;
+                    background: var(--blue);
+                    bottom: 0;
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+            }
+        }
+
+        &:hover:not(.active) {
+            color: var(--text);
+            opacity: 1;
+        }
+
+        @media (max-width: variables.$xl) {
+            text-align: center;
+            display: inline-block;
+            min-width: 60px;
+            margin-left: 25px;
+        }
+    }
+    
+    @media(max-width:variables.$xl) {
+        padding-right: 0;
+        padding-left: 0;
+        order: 1;
+        overflow: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        padding-top: 0;
+        padding-bottom: 0;
+        border-left: 0;
+        border-bottom: 1px solid var(--border);
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        li {
+            opacity: 1;
+            margin-left: 15px;
+            text-align: center;
+            display: inline-block;
+            min-width: 60px;
+            margin-left: 25px;
+
+            &.active:after {
+                content: '';
+                position: absolute;
+                width: calc(100% - 0.75rem);
+                height: 3px;
+                background: var(--blue);
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+        }
+
+    }
+}

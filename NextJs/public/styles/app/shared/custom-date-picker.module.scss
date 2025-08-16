@@ -1,0 +1,16 @@
+.anpicker {
+    label {
+        white-space: nowrap;
+    }
+    .inputWrapper {
+        max-width: 12.5rem;
+        :global {
+            .suffix {
+                opacity: 1 !important;
+                svg {
+                    color: var(--text);
+                }
+            }
+        }
+    }
+}

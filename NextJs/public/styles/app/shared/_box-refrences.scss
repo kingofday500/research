@@ -1,0 +1,41 @@
+// .boxRefrences {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 0.5rem;
+//   margin-top: 2.25rem;
+//   .boxRow {
+//     display: flex;
+//     gap: 0.5rem;
+//     > a,
+//     > button {
+//       flex: 0.5;
+//       width: 50%;
+//       padding: 0;
+//       color: var(--blue);
+//       background-color: var(--hover);
+//       display: inline-flex;
+//       justify-content: center;
+//       align-items: center;
+//       border-radius: 8px;
+//       text-decoration: none;
+//       height: 37px;
+//       gap: 8px;
+//       &:disabled {
+//         color: var(--disabledText) !important;
+//       }
+//       svg {
+//         color: var(--blue);
+//       }
+//       &:hover {
+//         color: var(--blueHover);
+//         svg {
+//           color: var(--blueHover);
+//         }
+//       }
+//     }
+//   }
+//   @media (max-width: 1200px) {
+//     margin-top: 0;
+//     margin-bottom: 20px;
+//   }
+// }

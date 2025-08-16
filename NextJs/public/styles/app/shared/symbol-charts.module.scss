@@ -1,0 +1,143 @@
+@use "../shared/variables";
+
+.symbol-charts {
+  .row-container {
+    margin: 0.3125rem 0;
+    gap: 0.75rem;
+  }
+
+  .asa-list {
+    li {
+      border-top: solid 1px var(--border);
+    }
+  }
+
+  .range-chart {
+    :global {
+      .tooltip-wrapper {
+        display: block;
+      }
+    }
+  }
+
+  .progress-chart-container {
+    .progress-container {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.3125rem;
+      position: relative;
+
+      .progress-container-item {
+        display: flex;
+        align-items: flex-end;
+        gap: 8px;
+        :global {
+          .tooltip-wrapper {
+            cursor: pointer;
+          }
+        }
+      }
+
+      .title {
+        color: var(--text);
+        opacity: 0.75;
+        font-size: inherit;
+        margin-bottom: inherit;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+
+    .progress-ltr {
+      .ant-progress {
+        direction: ltr;
+
+        .ant-progress-inner,
+        .ant-progress-bg {
+          border-radius: 0;
+        }
+      }
+    }
+
+    .progress-rtl {
+      .ant-progress {
+        direction: rtl;
+
+        .ant-progress-inner,
+        .ant-progress-bg {
+          border-radius: 0;
+        }
+      }
+    }
+
+    .range-chart {
+      .custom-chart {
+        cursor: pointer;
+      }
+    }
+
+    .custom-chart {
+      width: 100%;
+      display: flex;
+      direction: rtl;
+      justify-content: center;
+      background: var(--border);
+      border-radius: 3px;
+    }
+  }
+}
+.chart-side {
+  display: flex;
+  justify-content: center;
+
+  progress {
+    width: 100%;
+    background-color: var(--border);
+    outline: none;
+    border: none;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+
+    &::-webkit-progress-bar {
+      background-color: var(--border);
+      height: 6px;
+      border-radius: 3px;
+    }
+
+    &.in {
+      margin-left: 1.5px;
+      border-radius: 0px 3px 3px 0px;
+
+      &::-webkit-progress-value {
+        background-color: var(--green);
+        border-radius: 0px 3px 3px 0px;
+      }
+
+      &::-moz-progress-bar {
+        background-color: var(--green);
+        border-radius: 0px 3px 3px 0px;
+      }
+    }
+
+    &.out {
+      margin-right: 1.5px;
+      border-radius: 3px 0px 0px 3px;
+
+      &::-webkit-progress-value {
+        background-color: var(--red);
+        border-radius: 3px 0px 0px 3px;
+      }
+
+      &::-moz-progress-bar {
+        background-color: var(--red);
+        border-radius: 3px 0px 0px 3px;
+      }
+    }
+
+    &:first-child {
+      direction: ltr;
+    }
+  }
+}

@@ -1,0 +1,48 @@
+@use '../../shared/variables';
+#tradeHistoryModal {
+  :global {
+    .modal-body {
+      .modal-title {
+        border-bottom: none !important;
+        .container {
+          flex-direction: row;
+          align-items: center;
+          .title {
+            white-space: nowrap;
+            flex: 1;
+          }
+        }
+      }
+      .modal-content {
+        display: flex;
+        padding: 0 !important;
+        > .container {
+          flex: 1;
+          padding-top: 0;
+        }
+      }
+    }
+    .date-cell {
+      display: inline-flex;
+      gap: 0.25rem;
+      align-items: center;
+      cursor: pointer;
+    }
+    @media (max-width: variables.$xl) {
+      .ReactVirtualized__Table__headerRow {
+        padding-left: 0 !important;
+      }
+    }
+  }
+  .filters {
+    margin-bottom: 1.5rem;
+  }
+  .table {
+    height: calc(100% - 42px);
+  }
+  &.withoutTitle {
+    :global(.modal-content) {
+      margin-top: 4px;
+    }
+  }
+}

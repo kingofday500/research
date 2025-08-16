@@ -1,0 +1,158 @@
+@use '../../shared/variables';
+//@import "../../shared/sidebar-wrapper";
+//@import "../shared/compare-types";
+
+.fund_compare {
+  min-height: calc(100dvh - 1px);
+  height: auto;
+  &:global(:not(.type-0)) {
+    height: auto;
+  }
+  .fullScreen_scroll {
+    max-height: calc(100dvh - 80px);
+    // overflow: auto;
+  }
+
+  .wrapperCharts{
+    position: relative;
+  }
+  :global {
+    #return-chart,
+    #net-asset-value-chart {
+      flex: 1;
+    }
+    .wrapper_chart_filter {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      .space-item-tooltip{
+        margin-bottom: 0.3125rem;
+
+      }
+    }
+    .wrapper_bottom_details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    // @import './activity-start-date';
+    .empty-list {
+      height: 100%;
+    }
+    .btn-back-text {
+      color: var(--text);
+    }
+    // .wrapper_loading,
+    // .chart-loader {
+    //   display: flex;
+    //   align-items: center;
+    //   justify-content: center;
+    //   min-height: calc(100dvh - 500px);
+    // }
+
+    .tab-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      gap: 1rem;
+      flex: 1;
+
+      @media only screen and (max-height: 768px) {
+        gap: 0.9375rem;
+      }
+
+      @media only screen and (max-width: variables.$md) {
+        padding: 1rem;
+      }
+    }
+
+    [class*='custom-legends'],
+    [class^='custom-legends'] {
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+
+    .date-picker-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    #fullscreen_wrapper {
+      #min-full-screen {
+        display: none;
+      }
+      &.isFullscreen {
+        z-index: 989!important;
+      }
+      &[data-status='full-screen'] {
+        #max-full-screen {
+          display: none;
+        }
+        #min-full-screen {
+          display: flex;
+        }
+      }
+    }
+  }
+}
+.content_full_screen {
+  z-index: 988!important;
+}
+@media (max-width: variables.$xl) {
+  .fund_compare {
+    :global {
+      [class^='wrapper_nav'],
+      [class*='wrapper_nav'] {
+        display: none;
+      }
+      .nav {
+        .btn-back-text {
+          display: none;
+        }
+      }
+      .form-control {
+        width: 100% !important;
+      }
+      #fullscreen_wrapper {
+        #min-full-screen,
+        #max-full-screen {
+          display: none;
+        }
+      }
+      .ranges {
+        button {
+          flex: 1;
+        }
+      }
+    }
+  }
+}
+@media (max-width: variables.$md) {
+  .fund_compare {
+    [class^='range_date-range'],
+    [class*='range_date-range'] {
+      width: 100%;
+      flex-direction: column;
+    }
+    [class*='date-range_input-group'] {
+      width: 100%;
+    }
+    :global {
+      .anpicker {
+        flex: 100%;
+        .input-wrapper {
+          width: 100%;
+          max-width: unset;
+        }
+      }
+      .select-control {
+        width: 100%;
+      }
+    }
+  }
+  .navigate_screener {
+    display: none;
+  }
+}

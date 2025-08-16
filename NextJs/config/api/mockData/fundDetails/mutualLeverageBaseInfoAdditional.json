@@ -1,0 +1,102 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "محصولات شیمیایی",
+          "value": 17.16
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 11.97
+        },
+        {
+          "key": "سرمایه گذاریها",
+          "value": 7.72
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 7.54
+        },
+        {
+          "key": "حمل ونقل، انبارداری و ارتباطات",
+          "value": 6.43
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 91.24
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 7.75
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 1
+        }
+      ],
+      "individualCorporationAsKeyValue": []
+    },
+    "leverageInfo": {
+      "nav": 29395711863003,
+      "leverageRatioMultipliedByAssetStructureStockPercent": 0.931,
+      "assetDate": "2025-01-10",
+      "siblingPageUrl": "/fund/etf/leverage/14012255020_A01"
+    },
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShareVisible": false,
+      "purchaseNavPerShareVisible": true,
+      "statisticalNavPerShareVisible": false,
+      "sellStatisticalNavDifferencePercentVisible": false,
+      "assetDate": "2025-01-10",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 3000000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 64.49,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacity": 16186365,
+      "remainingInvestmentCapacityVisible": true,
+      "investmentManagers": "مونا حامی احمدی,علی سماعی,حمیدرضا ملکوتی خواه",
+      "auditor": "موسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود",
+      "marketing": "",
+      "marketingVisible": false,
+      "webSite": "https://shetabfund.ir/",
+      "trustee": "موسسه حسابرسی و بهبود سیستم های مدیریت حسابرسین",
+      "leverageRatio": 1.02,
+      "leverageRatioVisible": true,
+      "minimumProfitPeriod": 1,
+      "minimumProfitPeriodVisible": true,
+      "minimumProfitPercent": 31,
+      "maximumProfitPercent": 35,
+      "leverageRatioMultipliedByAssetStructureStockPercent": 0.931,
+      "leverageRatioMultipliedByAssetStructureStockPercentVisible": true,
+      "sellNavPerShare": 15194,
+      "purchaseNavPerShare": 15194
+    }
+  }
+}

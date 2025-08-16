@@ -1,0 +1,18 @@
+@use '../shared/variables';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.25rem;
+
+  // height: 332px;
+  .wrapper_table_progress_noData {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+}

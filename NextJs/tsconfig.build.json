@@ -1,0 +1,19 @@
+// tsconfig.dev.json
+{
+  "extends": "./tsconfig.base.json",
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "__tests__/setup.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "cypress",
+    "**/*.spec.ts",
+    "**/*.spec.tsx",
+    "**/*.cy.ts",
+    "**/*.cy.tsx",
+    "cypress.config.ts"
+  ]
+}

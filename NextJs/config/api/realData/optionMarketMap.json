@@ -1,0 +1,292 @@
+{
+  "heatMap": {
+    "quickSettings": [
+      {
+        "title": "ارزش معاملات",
+        "sizeKey": "transactionValue",
+        "showCaseKey": "lastPriceChangePercent"
+      },
+      {
+        "title": "وضعیت",
+        "sizeKey": "transactionValue",
+        "showCaseKey": "optionStatusText"
+      },
+      {
+        "title": "اهرم",
+        "sizeKey": "transactionValue",
+        "showCaseKey": "leverageValue"
+      },
+      {
+        "title": "تحرکات حقوقی",
+        "sizeKey": null,
+        "showCaseKey": "corporationMovement"
+      }
+    ],
+    "defaultSizeKey": "transactionValue",
+    "defaultShowCaseKey": "lastPriceChangePercent"
+  },
+  "sizeOptions": [
+    {
+      "key": "transactionValue",
+      "value": "ارزش معاملات",
+      "pushEventName": "stockClosePrice",
+      "pushEventProp": "totalTradeValue"
+    },
+    {
+      "key": "openPosition",
+      "value": "تعداد موقعیت‌های باز"
+    },
+    {
+      "key": null,
+      "value": "اندازه یکسان"
+    }
+  ],
+  "showCaseOptions": [
+    {
+      "key": "lastPriceChangePercent",
+      "value": "درصد آخرین قیمت",
+      "mode": "both",
+      "legends": [
+        {
+          "title": "بالاتر از 30+",
+          "color": "#30CC5A",
+          "from": 30
+        },
+        {
+          "title": "10+ تا 30+",
+          "color": "#35764E",
+          "from": 10,
+          "to": 30
+        },
+        {
+          "title": "10+ تا 10-",
+          "color": "#787B86",
+          "from": -10,
+          "to": 10
+        },
+        {
+          "title": "30- تا 10-",
+          "color": "#8B444E",
+          "from": -30,
+          "to": -10
+        },
+        {
+          "title": "کمتر از 30-",
+          "color": "#F63538",
+          "to": -30
+        }
+      ]
+    },
+    {
+      "key": "differencePercentage",
+      "value": "درصد تغییر موقعیت‌های باز",
+      "mode": "both",
+      "legends": [
+        {
+          "title": "بالاتر از 60+",
+          "color": "#30CC5A",
+          "from": 60
+        },
+        {
+          "title": "20+ تا 60+",
+          "color": "#35764E",
+          "from": 20,
+          "to": 60
+        },
+        {
+          "title": "20+ تا 20-",
+          "color": "#787B86",
+          "from": -20,
+          "to": 20
+        },
+        {
+          "title": "20- تا 60-",
+          "color": "#8B444E",
+          "from": -60,
+          "to": -20
+        },
+        {
+          "title": "کمتر از 30-",
+          "color": "#F63538",
+          "to": -60
+        }
+      ]
+    },
+    {
+      "key": "leverageValue",
+      "value": "اهرم",
+      "mode": "both",
+      "legends": [
+        {
+          "title": "بیشتر از 6",
+          "color": "#26C6DA",
+          "from": 6
+        },
+        {
+          "title": "3 تا ۶",
+          "color": "#007EE5",
+          "from": 3,
+          "to": 6
+        },
+        {
+          "title": "1 تا ۳",
+          "color": "#00549A",
+          "to": -60
+        }
+      ]
+    },
+    {
+      "key": "optionStatusText",
+      "value": "وضعیت",
+      "mode": "both",
+      "legends": [
+        {
+          "title": "ITM",
+          "color": "#089981",
+          "exactValue": "ITM"
+        },
+        {
+          "title": "ATM",
+          "color": "#787B86",
+          "exactValue": "ATM"
+        },
+        {
+          "title": "OTM",
+          "color": "#F63538",
+          "exactValue": "OTM"
+        }
+      ]
+    },
+    {
+      "key": "corporationMovement",
+      "value": "تحرکات حقوقی",
+      "mode": "both",
+      "legends": [
+        {
+          "title": "100+ تا 50+",
+          "color": "#30CC5A",
+          "from": 50,
+          "to": 100
+        },
+        {
+          "title": "40+ تا 10+",
+          "color": "#35764E",
+          "from": 10,
+          "to": 50
+        },
+        {
+          "title": "10+ تا 10-",
+          "color": "#787B86",
+          "from": -10,
+          "to": 10
+        },
+        {
+          "title": "10- تا 50-",
+          "color": "#8B444E",
+          "from": -50,
+          "to": -10
+        },
+        {
+          "title": "50- تا 100-",
+          "color": "#F63538",
+          "from": -100,
+          "to": -50
+        }
+      ]
+    }
+  ],
+  "filtersInfo": [
+    {
+      "id": 1,
+      "title": "بازار",
+      "column": "marketName",
+      "data": ["بورس", "فرابورس", "پایه"],
+      "type": 4,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "title": "نوع",
+      "column": "type",
+      "data": ["سهام", "صندوق"],
+      "type": 4,
+      "categoryId": 1
+    },
+    {
+      "id": 3,
+      "title": "نوع قرارداد",
+      "column": "optionTypeText",
+      "data": ["اختیار خرید", "اختیار فروش"],
+      "type": 4,
+      "categoryId": 1
+    },
+    {
+      "id": 4,
+      "title": "مقیاس",
+      "subTitle": "ویژه سهام",
+      "column": "scaleTitle",
+      "data": ["کوچک", "متوسط", "بزرگ"],
+      "type": 4,
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "title": "وضعیت",
+      "column": "optionStatusText",
+      "data": [
+        {
+          "Key": "ITM",
+          "Value": "در سود (ITM)",
+          "Color": "var(--green)"
+        },
+        {
+          "Key": "OTM",
+          "Value": "در ضرر (OTM)",
+          "Color": "var(--red)"
+        },
+        {
+          "Key": "ATM",
+          "Value": "بی‌تفاوت (ATM)",
+          "Color": "var(--text)"
+        }
+      ],
+      "type": 15,
+      "categoryId": 1
+    },
+    {
+      "id": 6,
+      "title": "ارزش معاملات",
+      "column": "transactionValue",
+      "type": 2,
+      "categoryId": 1
+    },
+    {
+      "id": 7,
+      "title": "درصد آخرین قیمت",
+      "column": "lastPriceChangePercent",
+      "type": 2,
+      "categoryId": 1
+    },
+    {
+      "id": 8,
+      "title": "درصد تغییر موقعیت‌های باز",
+      "column": "differencePercentage",
+      "type": 2,
+      "categoryId": 1
+    },
+    {
+      "id": 9,
+      "title": "اهرم",
+      "column": "leverageValue",
+      "type": 2,
+      "categoryId": 1
+    },
+    {
+      "id": 10,
+      "title": "تحرکات حقوقی",
+      "column": "corporationMovement",
+      "type": 2,
+      "categoryId": 1
+    }
+  ]
+}

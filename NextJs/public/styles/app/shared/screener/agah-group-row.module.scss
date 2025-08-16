@@ -1,0 +1,21 @@
+@use '../variables';
+.agahGroupRow {
+  background-color: var(--hover);
+  border: solid 1px var(--border);
+  border-radius: 6px;
+  width: 100%;
+  padding: 0 0.5rem;
+  color: var(--gray);
+  cursor: pointer;
+  &.disabled {
+    cursor: auto;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  @media (max-width: variables.$xl) {
+    border: none;
+  }
+}

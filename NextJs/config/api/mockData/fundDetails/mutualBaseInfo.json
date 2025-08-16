@@ -1,0 +1,144 @@
+{
+  "pageProps": {
+    "pageTitle": "صندوق سرمایه گذاری مشترک آگاه | ریسرچ آگاه",
+    "pageDescription": "سرمایه گذاری بر روی صندوق مشترک آگاه و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+    "pageCanonicalUrl": "/fund/mutual/10320796951",
+    "pageNotification": "",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "topInfo": {
+      "icon": "/public/funds/10320796951.png",
+      "name": "مشترک آگاه",
+      "nav": 7370297025663,
+      "nickName": "مشترک آگاه",
+      "fundType": "در سهام",
+      "dividendIntervalPeriod": 0,
+      "purchaseNavPerShare": 677038521,
+      "sellStatisticalNavDifferencePercent": 0.106,
+      "assetDate": "2023-12-23"
+    },
+    "isComingSoon": false,
+    "icon": "/public/funds/10320796951.png",
+    "operation": {
+      "fundDate": "2023-12-24",
+      "activityStartDate": "2008-08-07"
+    },
+    "trends": {
+      "activityStartDate": "2008-08-07",
+      "isProfitSharingAtAll": false,
+      "isSahami": true,
+      "lastTrendDate": "2023-12-24",
+      "isDaramadSabet": false
+    },
+    "summary": {
+      "manager": "سبدگردان آگاه",
+      "dividendIntervalPeriod": 0,
+      "activityStartDate": "2008-08-07",
+      "nav": 7370297025663
+    },
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "فلزات اساسی",
+          "value": 12.141
+        },
+        {
+          "key": "مواد و محصولات دارویی",
+          "value": 11.758
+        },
+        {
+          "key": "محصولات شیمیایی",
+          "value": 9.415
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 8.851
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "value": 7.829
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 93.13
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 4.28
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 2.58
+        }
+      ],
+      "premiumOwnersAsKeyValue": [
+        {
+          "key": "شرکت کارگزاری آگاه (سهامی خاص)",
+          "value": 90
+        },
+        {
+          "key": "شرکت سبدگردان آگاه (سهامی خاص)",
+          "value": 10
+        }
+      ],
+      "individualCorporationAsKeyValue": [
+        {
+          "key": "سرمایه گذار حقیقی",
+          "value": 83
+        },
+        {
+          "key": "سرمایه گذار حقوقی",
+          "value": 17
+        }
+      ]
+    },
+    "name": "مشترک آگاه",
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShare": 672656477,
+      "purchaseNavPerShare": 677038521,
+      "statisticalNavPerShare": 673371096,
+      "sellStatisticalNavDifferencePercent": 0.106,
+      "assetDate": "2023-12-23",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 100000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 10.957,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacity": 60285541,
+      "remainingInvestmentCapacityVisible": true,
+      "investmentManagers": "مهرزاد منتظری,علیرضا حجت نیا,مصطفی قیافه داودی",
+      "auditor": "حسابرسی و بهبود سیستمهای مدیریت و حسابرسین",
+      "marketing": "",
+      "marketingVisible": false,
+      "fundGuarantorVisible": true,
+      "webSite": "http://www.agah-fund.ir",
+      "trustee": "موسسه حسابرسی و خدمات مالی و مدیریت ایران مشهود"
+    }
+  }
+}

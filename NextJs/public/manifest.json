@@ -1,0 +1,26 @@
+{
+  "name": "آگاه ریسرچ",
+  "short_name": "ریسرچ",
+  "description": "تصمیم یار سیستمی سرمایه گذاری",
+  "orientation": "any",
+  "id": "/?source=pwa",
+  "background_color": "#00549A",
+  "display": "standalone",
+  "theme_color": "#00549A",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/img/manifest/logo-512-512.png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/img/manifest/logo-192-192.png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/img/manifest/logo-144-144.png",
+      "sizes": "144x144"
+    }
+  ]
+}

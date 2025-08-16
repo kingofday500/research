@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="31.969" tests="3" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:43:02" tests="0" file="cypress\integration\Fund\MutualScreener\groupsSidebarSwitch.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="groupsSidebar - switch includes etf or agah grouping " timestamp="2025-03-15T13:43:02" tests="3" time="31.964" failures="0">
+    <testcase name="groupsSidebar - switch includes etf or agah grouping  Existence of ETFs When the switch case is checked (ETFs)" time="9.739" classname="Existence of ETFs When the switch case is checked (ETFs)">
+    </testcase>
+    <testcase name="groupsSidebar - switch includes etf or agah grouping  Non-existence of ETFs When the Switch Case is Unchecked (No ETFs)" time="10.162" classname="Non-existence of ETFs When the Switch Case is Unchecked (No ETFs)">
+    </testcase>
+    <testcase name="groupsSidebar - switch includes etf or agah grouping  Existence of Agah fund When the switch case is checked" time="10.167" classname="Existence of Agah fund When the switch case is checked">
+    </testcase>
+  </testsuite>
+</testsuites>

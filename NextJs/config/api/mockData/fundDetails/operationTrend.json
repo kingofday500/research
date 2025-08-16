@@ -1,0 +1,45 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "fund": {
+      "fundDate": "2023-10-15",
+      "day": 0.641,
+      "week": 0.703,
+      "month": -5.28,
+      "threeMonth": 1.311,
+      "sixMonth": -11.165,
+      "year": 53.867,
+      "threeYear": 65.097,
+      "fiveYear": 1405.783,
+      "allTime": 4561.905
+    },
+    "index": {
+      "fundDate": "0001-01-01",
+      "day": 0.812,
+      "week": 0.628,
+      "month": -5.104,
+      "threeMonth": 0.924,
+      "sixMonth": -13.164,
+      "year": 13.909,
+      "threeYear": 29.254,
+      "fiveYear": 1003.839,
+      "tenYear": 2673.52,
+      "allTime": 21720.903
+    },
+    "stock": {
+      "fundDate": "0001-01-01",
+      "day": 0.812,
+      "week": 0.628,
+      "month": -5.104,
+      "threeMonth": 0.924,
+      "sixMonth": -13.164,
+      "year": 13.909,
+      "threeYear": 29.254,
+      "fiveYear": 1003.839,
+      "tenYear": 2673.52,
+      "allTime": 21720.903
+    }
+  }
+}

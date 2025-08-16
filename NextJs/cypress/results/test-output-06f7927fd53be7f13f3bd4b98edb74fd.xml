@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="23.058" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:41:22" tests="0" file="cypress\integration\Fund\MutualScreener\addToCompare.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Added to compare List" timestamp="2025-03-15T13:41:22" tests="1" time="23.052" failures="1">
+    <testcase name="Added to compare List Checking selected funds in comparison" time="0.000" classname="Checking selected funds in comparison">
+      <failure message="Timed out retrying after 4600ms: `cy.check()` failed because the page updated while this command was executing. Cypress tried to locate elements based on this query:
+
+&gt; [ &lt;input&gt;, 11 more... ]
+
+We initially found matching element(s), but while waiting for them to become actionable, they disappeared from the page. Common situations why this happens:
+  - Your JS framework re-rendered asynchronously
+  - Your app code reacted to an event firing and removed the element
+
+You can typically solve this by breaking up a chain. For example, rewrite:
+
+&gt; `cy.get(&apos;button&apos;).click().click()`
+
+to
+
+&gt; `cy.get(&apos;button&apos;).as(&apos;btn&apos;).click()`
+&gt; `cy.get(&apos;@btn&apos;).click()`
+
+https://on.cypress.io/element-has-detached-from-dom" type="CypressError"><![CDATA[CypressError: Timed out retrying after 4600ms: `cy.check()` failed because the page updated while this command was executing. Cypress tried to locate elements based on this query:
+
+> [ <input>, 11 more... ]
+
+We initially found matching element(s), but while waiting for them to become actionable, they disappeared from the page. Common situations why this happens:
+  - Your JS framework re-rendered asynchronously
+  - Your app code reacted to an event firing and removed the element
+
+You can typically solve this by breaking up a chain. For example, rewrite:
+
+> `cy.get('button').click().click()`
+
+to
+
+> `cy.get('button').as('btn').click()`
+> `cy.get('@btn').click()`
+
+https://on.cypress.io/element-has-detached-from-dom
+    at retryActionability (http://localhost:3000/__cypress/runner/cypress_runner.js:112458:74)
+    at tryCatcher (http://localhost:3000/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise.attempt.Promise.try (http://localhost:3000/__cypress/runner/cypress_runner.js:4285:29)
+    at whenStable (http://localhost:3000/__cypress/runner/cypress_runner.js:144517:68)
+    at <unknown> (http://localhost:3000/__cypress/runner/cypress_runner.js:144458:14)
+    at tryCatcher (http://localhost:3000/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise._settlePromiseFromHandler (http://localhost:3000/__cypress/runner/cypress_runner.js:1489:31)
+    at Promise._settlePromise (http://localhost:3000/__cypress/runner/cypress_runner.js:1546:18)
+    at Promise._settlePromise0 (http://localhost:3000/__cypress/runner/cypress_runner.js:1591:10)
+    at Promise._settlePromises (http://localhost:3000/__cypress/runner/cypress_runner.js:1671:18)
+    at Promise._fulfill (http://localhost:3000/__cypress/runner/cypress_runner.js:1615:18)
+    at <unknown> (http://localhost:3000/__cypress/runner/cypress_runner.js:5420:46)
+From Your Spec Code:
+    at Object.proxyGetter [as get] (http://localhost:3000/__cypress/runner/cypress_runner.js:77938:22)
+    at exists (http://localhost:3000/__cypress/runner/cypress_runner.js:143717:26)
+    at elExists (http://localhost:3000/__cypress/runner/cypress_runner.js:143732:10)
+    at ensureExistence (http://localhost:3000/__cypress/runner/cypress_runner.js:143913:22)
+    at onFailFn (http://localhost:3000/__cypress/runner/cypress_runner.js:143942:53)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

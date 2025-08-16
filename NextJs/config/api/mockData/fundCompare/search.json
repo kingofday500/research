@@ -1,0 +1,39 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "nationalCode": "14009565707",
+      "name": "همای آگاه",
+      "icon": "/public/funds/14009565707.jpg",
+      "symbol": "همای",
+      "isEtf": true,
+      "fundType": "با درآمد ثابت"
+    },
+    {
+      "nationalCode": "14010078924",
+      "name": "زمرد آگاه",
+      "icon": "/public/funds/14010078924.png",
+      "symbol": "زمرد",
+      "isEtf": false,
+      "fundType": "سهامی"
+    },
+    {
+      "nationalCode": "10320796951",
+      "name": "مشترک آگاه",
+      "icon": "/public/funds/10320796951.png",
+      "symbol": "مشترک",
+      "isEtf": false,
+      "fundType": "سهامی"
+    },
+    {
+      "nationalCode": "10320624310",
+      "name": "آتیه ملت",
+      "icon": "/public/funds/10320624310.png",
+      "symbol": null,
+      "isEtf": false,
+      "fundType": "با درآمد ثابت"
+    }
+  ]
+}

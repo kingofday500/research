@@ -1,0 +1,73 @@
+@use '../shared/variables';
+
+.myNotes {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: var(--hover);
+  min-height: 100dvh;
+
+  .header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+    }
+  }
+
+  .empty-notes {
+    gap: 1.625rem;
+  }
+
+  .wrapper_list {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 1.875rem;
+    column-gap: 1.25rem;
+  }
+
+  .notes_virtualized {
+    margin: 20px 8px 0 8px;
+    //padding: 12px;
+    background-color: var(--bg);
+    border-radius: 10px;
+    height: calc(100dvh - 65px);
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70dvh;
+  }
+
+  @media (max-width: variables.$xl) {
+    padding: 0;
+
+    .wrapper_list {
+      justify-content: center;
+
+      .wrapper_card_note {
+        max-width: 100%;
+        flex: 1;
+      }
+    }
+
+    .header {
+      justify-content: center;
+      text-align: center;
+    }
+  }
+}
+
+//@import "../shared/per-page";
+// @import "../../app/shared/notes-dataEntry";

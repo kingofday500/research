@@ -1,0 +1,53 @@
+@use '../shared/variables';
+
+.inOutCashflowHistoryModal :global(.modal-content) {
+  display: flex;
+  gap: 80px;
+  flex-direction: column;
+  height: 100%;
+
+  .title {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  :global {
+    #aggregate-or-daily-column-chart-wrapper {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      max-width: 1720px;
+      margin: 0 auto;
+      width: 100%;
+      height: 100%;
+      gap: 1.875rem;
+    }
+
+    .chart-filter {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      max-width: 1720px;
+      margin: 0 auto;
+
+    }
+  }
+
+
+  @media (max-width: variables.$xl) {
+    height: 70dvh;
+    position: sticky;
+    bottom: 0;
+    gap: 20px;
+
+    .title {
+      font-size: 0.875rem;
+    }
+
+  }
+
+}

@@ -1,0 +1,48 @@
+.sliderContainer {
+  .bullet-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 8px;
+  }
+  .bullet {
+    width: 6px;
+    height: 6px;
+    background-color: var(--border);
+    border-radius: 15px;
+    transition: all .3s ease-in;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .bullet.active {
+    width: 24px;
+  }
+  .progressBar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--blue);
+    transform: scaleX(0);
+    border-radius: 100px;
+    transform-origin: right;
+    transition: none;
+  }
+  .progressActive {
+    animation: fill-progress var(--delay) linear forwards;
+  }
+  @keyframes fill-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}

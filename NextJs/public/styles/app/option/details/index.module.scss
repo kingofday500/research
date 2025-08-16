@@ -1,0 +1,45 @@
+@use '../../shared/variables';
+
+.additionalData {
+
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+
+  .symbol-list-bottom {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 110px;
+  }
+
+  .selfAlign {
+    align-self: flex-end;
+  }
+
+  .lastPrice {
+    gap: 5px;
+    display: flex;
+    font-weight: 700;
+  }
+
+  .furtherInfoChart {
+    margin-top: 20px;
+
+    @media (max-width: variables.$xl) {
+      margin-top: 0px;
+    }
+  }
+}
+
+.wrapper {
+  @media (max-width: variables.$xl) {
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+
+    .withoutShadowInMobile {
+      box-shadow: unset !important;
+      border: unset !important;
+    }
+  }
+}

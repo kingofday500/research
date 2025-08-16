@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="41.763" tests="4" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:45:05" tests="0" file="cypress\integration\Fund\MutualScreener\setting.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Setting : search in setting and add column to Ag grid " timestamp="2025-03-15T13:45:05" tests="4" time="41.759" failures="0">
+    <testcase name="Setting : search in setting and add column to Ag grid  Checking the input setting for the availability of the desired item in the first tab list" time="9.288" classname="Checking the input setting for the availability of the desired item in the first tab list">
+    </testcase>
+    <testcase name="Setting : search in setting and add column to Ag grid  Checking the input setting for the availability of the desired item in the category  list" time="8.836" classname="Checking the input setting for the availability of the desired item in the category  list">
+    </testcase>
+    <testcase name="Setting : search in setting and add column to Ag grid  Checking column visibility in screener after unchecked all items in settings" time="11.277" classname="Checking column visibility in screener after unchecked all items in settings">
+    </testcase>
+    <testcase name="Setting : search in setting and add column to Ag grid  Checks if selected category item appears in column headers" time="10.261" classname="Checks if selected category item appears in column headers">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,83 @@
+@use '../../shared/variables';
+
+.multiselectRangeFilter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  :global {
+    .multiselect-control {
+      width: auto;
+
+      label {
+        width: 190px;
+      }
+    }
+
+    .sort-icons {
+      display: flex;
+      gap: 0.25rem;
+
+      .lbl {
+        opacity: 0.75;
+      }
+    }
+
+    .input-control {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .slider-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+
+      label {
+        width: 190px;
+      }
+
+      .slider-control {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+
+        .from,
+        .to {
+          min-width: 25px;
+        }
+      }
+    }
+
+    .tags {
+      .tag {
+        .children {
+          display: flex;
+          align-items: center;
+          gap: 0.25rem;
+        }
+      }
+    }
+    @media (max-width: variables.$xl) {
+        .input-control {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+  
+        .slider-wrapper {
+          flex-direction: column;
+          align-items: flex-start;
+  
+          .slider-control {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.625rem;
+          }
+        }
+  
+        .range-group {
+          min-width: 10rem;
+        }
+    }
+  }
+}

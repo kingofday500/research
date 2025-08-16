@@ -1,0 +1,3992 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "sources": [
+      {
+        "key": "web_publisher:mehrnews.com",
+        "value": "خبر گزاری مهر"
+      },
+      {
+        "key": "web_publisher:asre-eghtesad.com",
+        "value": "عصر اقتصاد"
+      },
+      {
+        "key": "web_publisher:imna.ir",
+        "value": "ایمنا"
+      },
+      {
+        "key": "web_publisher:nabzebourse.com",
+        "value": "نبض بورس"
+      },
+      {
+        "key": "web_publisher:asriran.com",
+        "value": "عصر ایران"
+      },
+      {
+        "key": "web_publisher:nabzebaazaar.com",
+        "value": "نبض بازار"
+      },
+      {
+        "key": "web_publisher:gostaresh.news",
+        "value": "گسترش"
+      },
+      {
+        "key": "web_publisher:alef.ir",
+        "value": "alef.ir"
+      },
+      {
+        "key": "web_publisher:donyayemadan.com",
+        "value": "دنیای معدن"
+      },
+      {
+        "key": "web_publisher:iribnews.ir",
+        "value": "خبرگزاری صدا و سیما"
+      },
+      {
+        "key": "web_publisher:eghtesaad24.ir",
+        "value": "اقتصاد 24"
+      },
+      {
+        "key": "web_publisher:irna.ir",
+        "value": "خبر گزاری جمهوری اسلامی"
+      },
+      {
+        "key": "web_publisher:yjc.ir",
+        "value": "باشگاه خبرنگاران جوان"
+      },
+      {
+        "key": "web_publisher:boursenews.ir",
+        "value": "بورس نیوز"
+      },
+      {
+        "key": "web_publisher:ramzarz.news",
+        "value": "رمزارز نیوز"
+      },
+      {
+        "key": "web_publisher:shana.ir",
+        "value": "شانا"
+      },
+      {
+        "key": "web_publisher:tasnimnews.com/",
+        "value": "تسنیم نیوز"
+      },
+      {
+        "key": "web_publisher:jamejamonline.ir",
+        "value": "جام جم آنلاین"
+      },
+      {
+        "key": "web_publisher:iranjib.ir",
+        "value": "iranjib. ir"
+      },
+      {
+        "key": "web_publisher:akhbarbank.com",
+        "value": "اخبار بانک"
+      },
+      {
+        "key": "web_publisher:fararu.com",
+        "value": "fararu. com"
+      },
+      {
+        "key": "web_publisher:naghdineh.com",
+        "value": "نقدینه"
+      },
+      {
+        "key": "web_publisher:eghtesaderooz.com",
+        "value": "اقتصاد روز"
+      },
+      {
+        "key": "web_publisher:jahaneghtesad.com",
+        "value": "جهان اقتصاد"
+      },
+      {
+        "key": "web_publisher:donyayekhodro.com",
+        "value": "اخبار خودرو"
+      },
+      {
+        "key": "web_publisher:bazarnews.ir",
+        "value": "بازار نیوز"
+      },
+      {
+        "key": "web_publisher:rokna.net",
+        "value": "rokna. net"
+      },
+      {
+        "key": "web_publisher:digiato.com",
+        "value": "دیجیاتو"
+      },
+      {
+        "key": "web_publisher:chilanonline.com",
+        "value": "چیلان آنلاین"
+      },
+      {
+        "key": "web_publisher:isignal.ir",
+        "value": "isignal"
+      },
+      {
+        "key": "web_publisher:tejaratonline.ir",
+        "value": "تجارت آنلاین"
+      },
+      {
+        "key": "web_publisher:arzdigital.com",
+        "value": "ارز دیجیتال"
+      },
+      {
+        "key": "web_publisher:boursfoori.com",
+        "value": "بورس فوری"
+      },
+      {
+        "key": "web_publisher:3danews.ir",
+        "value": "نباخبر"
+      },
+      {
+        "key": "web_publisher:fekreeghtesadi.ir",
+        "value": "فکر اقتصادی"
+      },
+      {
+        "key": "web_publisher:eghtesadonline.com",
+        "value": "اقتصاد آنلاین"
+      },
+      {
+        "key": "web_publisher:sugarcane.ir",
+        "value": "شرکت توسعه نیشکر و صنایع جانبی"
+      },
+      {
+        "key": "web_publisher:ifb.ir",
+        "value": "ifb"
+      },
+      {
+        "key": "web_publisher:tpco.ir",
+        "value": "شرکت پتروشیمی تبریز"
+      },
+      {
+        "key": "web_publisher:bankosanat.ir",
+        "value": "بانک و صنعت"
+      },
+      {
+        "key": "web_publisher:donyayebourse.com",
+        "value": "دنیا بورس"
+      },
+      {
+        "key": "web_publisher:khabar-fouri.com",
+        "value": "خبر فوری"
+      },
+      {
+        "key": "web_publisher:imereport.ir",
+        "value": "کالاخبر"
+      },
+      {
+        "key": "web_publisher:fardayeeghtesad.com",
+        "value": "فردای اقتصاد"
+      },
+      {
+        "key": "web_publisher:tahlilbazaar.com",
+        "value": "تحلیل بازار"
+      },
+      {
+        "key": "web_publisher:ava.agah.com",
+        "value": "آوای آگاه"
+      },
+      {
+        "key": "web_publisher:aryanews.com",
+        "value": "خبر گزاری آریا"
+      },
+      {
+        "key": "web_publisher:car.ir",
+        "value": "خودرو"
+      },
+      {
+        "key": "web_publisher:bourseon.com",
+        "value": "بورس آن"
+      },
+      {
+        "key": "web_publisher:sanatkaar.ir",
+        "value": "صنعت کار"
+      },
+      {
+        "key": "web_publisher:donya-e-eqtesad.com",
+        "value": "دنیای اقتصاد"
+      },
+      {
+        "key": "web_publisher:bourse24.ir",
+        "value": "بورس 24"
+      },
+      {
+        "key": "web_publisher:entekhab.ir",
+        "value": "انتخاب"
+      },
+      {
+        "key": "web_publisher:iraneconomist.com",
+        "value": "ایران اکونومیستکام"
+      },
+      {
+        "key": "web_publisher:ecoiran.com",
+        "value": "اکو ایران"
+      },
+      {
+        "key": "web_publisher:ibena.ir",
+        "value": "ایبنا"
+      },
+      {
+        "key": "web_publisher:tejaratnews.com",
+        "value": "تجارت نیوز"
+      },
+      {
+        "key": "web_publisher:bsi.ir",
+        "value": "بانک صادرات"
+      },
+      {
+        "key": "web_publisher:petrotahlil.com",
+        "value": "پتروتحلیل"
+      },
+      {
+        "key": "web_publisher:eghtesadnews.com",
+        "value": "اقتصاد نیوز"
+      },
+      {
+        "key": "web_publisher:sena.ir",
+        "value": "سنا"
+      },
+      {
+        "key": "web_publisher:boursemrooz.com",
+        "value": "boursemrooz | بورس امروز"
+      },
+      {
+        "key": "web_publisher:jpcomplex.ir",
+        "value": "پتروشیمی جم"
+      },
+      {
+        "key": "web_publisher:akhbaremadan.ir",
+        "value": "اخبار معدن"
+      },
+      {
+        "key": "web_publisher:boursepress.ir",
+        "value": "بورس پرس"
+      },
+      {
+        "key": "web_publisher:poollnews.ir",
+        "value": "پول نیوز"
+      },
+      {
+        "key": "web_publisher:vigiato.net",
+        "value": "ویجیاتو"
+      },
+      {
+        "key": "web_publisher:factcoins.com",
+        "value": "فکت کوینز"
+      },
+      {
+        "key": "web_publisher:pasargadtahlil.com",
+        "value": "پاسارگارد تحلیل"
+      },
+      {
+        "key": "web_publisher:postbank.ir",
+        "value": "پست بانک"
+      },
+      {
+        "key": "web_publisher:artanpetro.com",
+        "value": "آرتان پترو کیهان"
+      },
+      {
+        "key": "web_publisher:http://khodrocar.com/",
+        "value": "خودرو کار"
+      },
+      {
+        "key": "web_publisher:hamrah-mechanic.com",
+        "value": "همراه مکانیک"
+      },
+      {
+        "key": "web_publisher:bank-day.ir",
+        "value": "بانک دی"
+      },
+      {
+        "key": "web_publisher:arpc.ir",
+        "value": "شرکت پتروشیمی شازند"
+      },
+      {
+        "key": "web_publisher:ilampetro.com/ ",
+        "value": "پتروشیمی ایلام"
+      },
+      {
+        "key": "web_publisher:madannews.com",
+        "value": "معدن نیوز"
+      },
+      {
+        "key": "web_publisher:tjpc.ir",
+        "value": "پتروشیمی تخت جمشید"
+      },
+      {
+        "key": "web_publisher:bama.ir",
+        "value": "باما"
+      },
+      {
+        "key": "web_publisher:tgju.org",
+        "value": "اتحادیه طلا و جواهر"
+      },
+      {
+        "key": "web_publisher:razip.com",
+        "value": "شرکت پتروشیمی رازی"
+      },
+      {
+        "key": "web_publisher:sorenacenter.ir",
+        "value": "سورنا سنتر"
+      },
+      {
+        "key": "web_publisher:iranhim.ir",
+        "value": "iranhim"
+      },
+      {
+        "key": "web_publisher:eghtesadbazargani.ir",
+        "value": "اقتصاد بازرگانی"
+      },
+      {
+        "key": "web_publisher:middleeastbank.ir",
+        "value": "بانک خاورمیانه"
+      },
+      {
+        "key": "web_publisher:madan24.com",
+        "value": "معدن 24"
+      },
+      {
+        "key": "web_publisher:press.agah.com",
+        "value": "اگاه پرس"
+      },
+      {
+        "key": "web_publisher:darhashiyeh.com",
+        "value": "در حاشیه"
+      },
+      {
+        "key": "web_publisher:pedalnews.ir",
+        "value": "پدال نیوز"
+      },
+      {
+        "key": "web_publisher:sanayepress.com",
+        "value": "صنایع پرس"
+      },
+      {
+        "key": "web_publisher:polimali.com",
+        "value": "پولی مالی"
+      },
+      {
+        "key": "web_publisher:way2pay.ir",
+        "value": "راه پرداخت"
+      },
+      {
+        "key": "web_publisher:ipo.ir",
+        "value": "سازمان خصوصی سازی"
+      },
+      {
+        "key": "web_publisher:tejaratbank.ir",
+        "value": "بانک تجارت"
+      },
+      {
+        "key": "web_publisher:khargpetrochemical.ir",
+        "value": "شرکت پتروشیمی خارک"
+      },
+      {
+        "key": "web_publisher:bim.ir",
+        "value": "bim"
+      },
+      {
+        "key": "web_publisher:bankmellat.ir",
+        "value": "بانک ملت"
+      },
+      {
+        "key": "web_publisher:ircryptocurrency.com",
+        "value": "مجله اکسچینو"
+      },
+      {
+        "key": "web_publisher:bpi.ir",
+        "value": "بانک پاسارگاد"
+      },
+      {
+        "key": "web_publisher:en-bank.com",
+        "value": "بانک اقتصاد نوین"
+      },
+      {
+        "key": "web_publisher:radiosaham.ir",
+        "value": "رادیو سهام"
+      },
+      {
+        "key": "web_publisher:bourseiness.com",
+        "value": "بورسینس"
+      },
+      {
+        "key": "web_publisher:akpc.ir",
+        "value": "شرکت پتروشیمی امیرکبیر"
+      },
+      {
+        "key": "web_publisher:partianvc.com",
+        "value": "صندوق سرمایه گذاری جسورانه پارتیان"
+      },
+      {
+        "key": "web_publisher:irthink.com",
+        "value": "irthink"
+      },
+      {
+        "key": "web_publisher:sarmayedigital.academy",
+        "value": "سرمایه دیجیتال"
+      },
+      {
+        "key": "web_publisher:chartiran.com",
+        "value": "Chartiran"
+      },
+      {
+        "key": "web_publisher:fimachart.com",
+        "value": "فیماچارت"
+      },
+      {
+        "key": "web_publisher:isna.ir",
+        "value": "isna.ir"
+      },
+      {
+        "key": "web_publisher:ba24.ir",
+        "value": "بانک آینده"
+      },
+      {
+        "key": "web_publisher:smtnews.ir",
+        "value": "smtnews"
+      },
+      {
+        "key": "web_publisher:omidib.com",
+        "value": "omidib"
+      },
+      {
+        "key": "web_publisher:seo.ir",
+        "value": "seo"
+      },
+      {
+        "key": "web_publisher:izbank.ir",
+        "value": "بانک ایران زمین"
+      },
+      {
+        "key": "web_publisher:aryabazar.com",
+        "value": "بازار آریا"
+      },
+      {
+        "key": "web_publisher:ecobourse.ir",
+        "value": "اکو بورس"
+      },
+      {
+        "key": "web_publisher:baeghtesad.com",
+        "value": "با اقتصاد"
+      },
+      {
+        "key": "web_publisher:stpc.ir",
+        "value": "شرکت صنایع پتروشیمی خلیج فارس |‌ شرکت پتروشیمی شهید تندگویان"
+      },
+      {
+        "key": "web_publisher:bourseeye.com",
+        "value": "بورسیه"
+      },
+      {
+        "key": "web_publisher:epciran.com",
+        "value": "شرکت پتروشیمی اصفهان"
+      },
+      {
+        "key": "web_publisher:halakoei.academy",
+        "value": "آکادمی هلاکویی"
+      },
+      {
+        "key": "web_publisher:pmo.ir",
+        "value": "pmo"
+      },
+      {
+        "key": "web_publisher:fasleqtesad.com",
+        "value": "فصل اقتصاد"
+      },
+      {
+        "key": "web_publisher:imidro.gov.ir",
+        "value": "imidro"
+      },
+      {
+        "key": "web_publisher:shatanews.ir",
+        "value": "شاتا نیوز"
+      },
+      {
+        "key": "web_publisher:asremali.ir",
+        "value": "عصر مالی"
+      },
+      {
+        "key": "web_publisher:tabnak.ir",
+        "value": "تابناک"
+      },
+      {
+        "key": "web_publisher:bspc.ir/",
+        "value": "شرکت پتروشیمی بوعلی سینا"
+      },
+      {
+        "key": "web_publisher:sedayiran.com",
+        "value": "صدای ایران"
+      },
+      {
+        "key": "web_publisher:eslahatnews.com",
+        "value": "اصلاحات نیوز"
+      },
+      {
+        "key": "web_publisher:eghtesadebazar.ir",
+        "value": "اقتصاد بازار"
+      },
+      {
+        "key": "web_publisher:sedayebourse.ir",
+        "value": "صدای بورس"
+      },
+      {
+        "key": "web_publisher:ime.co.ir",
+        "value": "بورس کالای ایران"
+      },
+      {
+        "key": "web_publisher:safireeghtesad.ir",
+        "value": "سفیر اقتصاد"
+      },
+      {
+        "key": "web_publisher:parsian-bank.ir",
+        "value": "بانک پارسیان"
+      },
+      {
+        "key": "web_publisher:mashreghnews.ir",
+        "value": "مشرق نیوز"
+      },
+      {
+        "key": "web_publisher:shahrekhabar.com",
+        "value": "شهر خبر"
+      },
+      {
+        "key": "web_publisher:hamshahrionline.ir",
+        "value": "همشهری آنلاین"
+      },
+      {
+        "key": "web_publisher:khabaronline.ir",
+        "value": "خبر آنلاین"
+      },
+      {
+        "key": "web_publisher:bipc.ir/fa/",
+        "value": "شرکت پتروشیمی بندر امام"
+      },
+      {
+        "key": "web_publisher:parsine.com",
+        "value": "پارسینه"
+      },
+      {
+        "key": "web_publisher:farsnews.ir",
+        "value": "فارس نیوز"
+      }
+    ],
+    "instruments": [
+      {
+        "key": "IRO1ABAD0001",
+        "value": "آباد"
+      },
+      {
+        "key": "IRO1ABDI0001",
+        "value": "دعبید"
+      },
+      {
+        "key": "IRO1ABIK0001",
+        "value": "سآبیک"
+      },
+      {
+        "key": "IRO1ALBZ0001",
+        "value": "والبر"
+      },
+      {
+        "key": "IRO1ALIR0001",
+        "value": "فایرا"
+      },
+      {
+        "key": "IRO1ALMR0001",
+        "value": "فمراد"
+      },
+      {
+        "key": "IRO1ALVN0001",
+        "value": "کلوند"
+      },
+      {
+        "key": "IRO1AMIN0001",
+        "value": "دامین"
+      },
+      {
+        "key": "IRO1AMLH0001",
+        "value": "شاملا"
+      },
+      {
+        "key": "IRO1APPE0001",
+        "value": "آپ"
+      },
+      {
+        "key": "IRO1ARDK0001",
+        "value": "کسرا"
+      },
+      {
+        "key": "IRO1ARDS0001",
+        "value": "اردستان"
+      },
+      {
+        "key": "IRO1ASAL0001",
+        "value": "لابسا"
+      },
+      {
+        "key": "IRO1ASIA0001",
+        "value": "آسیا"
+      },
+      {
+        "key": "IRO1ASTC0001",
+        "value": "اسیاتک"
+      },
+      {
+        "key": "IRO1ATDM0001",
+        "value": "واتی"
+      },
+      {
+        "key": "IRO1ATIR0001",
+        "value": "خاهن"
+      },
+      {
+        "key": "IRO1AYEG0001",
+        "value": "پردیس"
+      },
+      {
+        "key": "IRO1AZAB0001",
+        "value": "فاذر"
+      },
+      {
+        "key": "IRO1AZIN0001",
+        "value": "خاذین"
+      },
+      {
+        "key": "IRO1BAFG0001",
+        "value": "کبافق"
+      },
+      {
+        "key": "IRO1BAHN0001",
+        "value": "فباهنر"
+      },
+      {
+        "key": "IRO1BALB0001",
+        "value": "البرز"
+      },
+      {
+        "key": "IRO1BALI0001",
+        "value": "وبوعلی"
+      },
+      {
+        "key": "IRO1BAMA0001",
+        "value": "کاما"
+      },
+      {
+        "key": "IRO1BANK0001",
+        "value": "وبانک"
+      },
+      {
+        "key": "IRO1BARZ0001",
+        "value": "پکرمان"
+      },
+      {
+        "key": "IRO1BDAN0001",
+        "value": "دانا"
+      },
+      {
+        "key": "IRO1BEKA0001",
+        "value": "ثبهساز"
+      },
+      {
+        "key": "IRO1BENC0001",
+        "value": "انرژی"
+      },
+      {
+        "key": "IRO1BENN0001",
+        "value": "غبهنوش"
+      },
+      {
+        "key": "IRO1BFJR0001",
+        "value": "بفجر"
+      },
+      {
+        "key": "IRO1BHMN0001",
+        "value": "خبهمن"
+      },
+      {
+        "key": "IRO1BIME0001",
+        "value": "وبیمه"
+      },
+      {
+        "key": "IRO1BKHZ0001",
+        "value": "وخاور"
+      },
+      {
+        "key": "IRO1BMEL0001",
+        "value": "ملت"
+      },
+      {
+        "key": "IRO1BMLT0001",
+        "value": "وبملت"
+      },
+      {
+        "key": "IRO1BMPS0001",
+        "value": "شپارس"
+      },
+      {
+        "key": "IRO1BONA0001",
+        "value": "بوعلی"
+      },
+      {
+        "key": "IRO1BORS0001",
+        "value": "بورس"
+      },
+      {
+        "key": "IRO1BOTA0001",
+        "value": "لبوتان"
+      },
+      {
+        "key": "IRO1BPAR0001",
+        "value": "وپارس"
+      },
+      {
+        "key": "IRO1BPAS0001",
+        "value": "وپاسار"
+      },
+      {
+        "key": "IRO1BPST0001",
+        "value": "وپست"
+      },
+      {
+        "key": "IRO1BRKT0001",
+        "value": "برکت"
+      },
+      {
+        "key": "IRO1BSDR0001",
+        "value": "وبصادر"
+      },
+      {
+        "key": "IRO1BSTE0001",
+        "value": "ثاخت"
+      },
+      {
+        "key": "IRO1BTEJ0001",
+        "value": "وتجارت"
+      },
+      {
+        "key": "IRO1BVMA0001",
+        "value": "ما"
+      },
+      {
+        "key": "IRO1CHAR0001",
+        "value": "خچرخش"
+      },
+      {
+        "key": "IRO1CHCH0001",
+        "value": "غچین"
+      },
+      {
+        "key": "IRO1CHDN0001",
+        "value": "چدن"
+      },
+      {
+        "key": "IRO1CHML0001",
+        "value": "کچاد"
+      },
+      {
+        "key": "IRO1CIDC0001",
+        "value": "سیدکو"
+      },
+      {
+        "key": "IRO1COMB0001",
+        "value": "تکمبا"
+      },
+      {
+        "key": "IRO1CRBN0001",
+        "value": "شکربن"
+      },
+      {
+        "key": "IRO1DABO0001",
+        "value": "دابور"
+      },
+      {
+        "key": "IRO1DADE0001",
+        "value": "مداران"
+      },
+      {
+        "key": "IRO1DALZ0001",
+        "value": "دالبر"
+      },
+      {
+        "key": "IRO1DAML0001",
+        "value": "ددام"
+      },
+      {
+        "key": "IRO1DARO0001",
+        "value": "وپخش"
+      },
+      {
+        "key": "IRO1DDPK0001",
+        "value": "دشیمی"
+      },
+      {
+        "key": "IRO1DFRB0001",
+        "value": "دفارا"
+      },
+      {
+        "key": "IRO1DJBR0001",
+        "value": "دجابر"
+      },
+      {
+        "key": "IRO1DKSR0001",
+        "value": "دکوثر"
+      },
+      {
+        "key": "IRO1DLGM0001",
+        "value": "دلقما"
+      },
+      {
+        "key": "IRO1DMOR0001",
+        "value": "غدشت"
+      },
+      {
+        "key": "IRO1DMVN0001",
+        "value": "کدما"
+      },
+      {
+        "key": "IRO1DODE0001",
+        "value": "شدوص"
+      },
+      {
+        "key": "IRO1DOSE0001",
+        "value": "داسوه"
+      },
+      {
+        "key": "IRO1DPAK0001",
+        "value": "دارو"
+      },
+      {
+        "key": "IRO1DRKH0001",
+        "value": "پدرخش"
+      },
+      {
+        "key": "IRO1DRZK0001",
+        "value": "درازک"
+      },
+      {
+        "key": "IRO1DSBH0001",
+        "value": "دسبحان"
+      },
+      {
+        "key": "IRO1DSIN0001",
+        "value": "دسینا"
+      },
+      {
+        "key": "IRO1DSOB0001",
+        "value": "دسبحا"
+      },
+      {
+        "key": "IRO1DTAM0001",
+        "value": "داتام"
+      },
+      {
+        "key": "IRO1DTIP0001",
+        "value": "تیپیکو"
+      },
+      {
+        "key": "IRO1DZAH0001",
+        "value": "دزهراوی"
+      },
+      {
+        "key": "IRO1EPRS0001",
+        "value": "رتاپ"
+      },
+      {
+        "key": "IRO1ETKA0001",
+        "value": "اتکام"
+      },
+      {
+        "key": "IRO1EXIR0001",
+        "value": "دلر"
+      },
+      {
+        "key": "IRO1FAIR0001",
+        "value": "فولاژ"
+      },
+      {
+        "key": "IRO1FAJR0001",
+        "value": "فجر"
+      },
+      {
+        "key": "IRO1FIBR0001",
+        "value": "چفیبر"
+      },
+      {
+        "key": "IRO1FKAS0001",
+        "value": "فخاس"
+      },
+      {
+        "key": "IRO1FKHZ0001",
+        "value": "فخوز"
+      },
+      {
+        "key": "IRO1FNAR0001",
+        "value": "خزر"
+      },
+      {
+        "key": "IRO1FOLD0001",
+        "value": "فولاد"
+      },
+      {
+        "key": "IRO1FRIS0001",
+        "value": "فروس"
+      },
+      {
+        "key": "IRO1FRVR0001",
+        "value": "فرآور"
+      },
+      {
+        "key": "IRO1FSAZ0001",
+        "value": "فسازان"
+      },
+      {
+        "key": "IRO1FSBZ0001",
+        "value": "فسبزوار"
+      },
+      {
+        "key": "IRO1FTIR0001",
+        "value": "دفرا"
+      },
+      {
+        "key": "IRO1GARN0001",
+        "value": "قرن"
+      },
+      {
+        "key": "IRO1GBEH0001",
+        "value": "وصنا"
+      },
+      {
+        "key": "IRO1GCOZ0001",
+        "value": "غگل"
+      },
+      {
+        "key": "IRO1GDIR0001",
+        "value": "وغدیر"
+      },
+      {
+        "key": "IRO1GESF0001",
+        "value": "قصفها"
+      },
+      {
+        "key": "IRO1GGAZ0001",
+        "value": "قزوین"
+      },
+      {
+        "key": "IRO1GHAT0001",
+        "value": "ختوقا"
+      },
+      {
+        "key": "IRO1GHEG0001",
+        "value": "قهکمت"
+      },
+      {
+        "key": "IRO1GHND0001",
+        "value": "قشهد"
+      },
+      {
+        "key": "IRO1GLOR0001",
+        "value": "قلرست"
+      },
+      {
+        "key": "IRO1GMEL0001",
+        "value": "وملی"
+      },
+      {
+        "key": "IRO1GMRO0001",
+        "value": "قمرو"
+      },
+      {
+        "key": "IRO1GMSH0001",
+        "value": "شهر"
+      },
+      {
+        "key": "IRO1GNBO0001",
+        "value": "قنیشا"
+      },
+      {
+        "key": "IRO1GOLG0001",
+        "value": "کگل"
+      },
+      {
+        "key": "IRO1GORJ0001",
+        "value": "غگرجی"
+      },
+      {
+        "key": "IRO1GOST0001",
+        "value": "خگستر"
+      },
+      {
+        "key": "IRO1GPSH0001",
+        "value": "قپیرا"
+      },
+      {
+        "key": "IRO1GSBE0001",
+        "value": "قثابت"
+      },
+      {
+        "key": "IRO1GSKE0001",
+        "value": "تکشا"
+      },
+      {
+        "key": "IRO1GTSH0001",
+        "value": "شگل"
+      },
+      {
+        "key": "IRO1HDYE0001",
+        "value": "محتشم"
+      },
+      {
+        "key": "IRO1HFRS0001",
+        "value": "حفارس"
+      },
+      {
+        "key": "IRO1HJPT0001",
+        "value": "حپترو"
+      },
+      {
+        "key": "IRO1HMRZ0001",
+        "value": "همراه"
+      },
+      {
+        "key": "IRO1HSHM0001",
+        "value": "حفاری"
+      },
+      {
+        "key": "IRO1HTOK0001",
+        "value": "حتوکا"
+      },
+      {
+        "key": "IRO1HWEB0001",
+        "value": "های وب"
+      },
+      {
+        "key": "IRO1IDOC0001",
+        "value": "واعتبار"
+      },
+      {
+        "key": "IRO1IKCO0001",
+        "value": "خودرو"
+      },
+      {
+        "key": "IRO1IKHR0001",
+        "value": "وخارزم"
+      },
+      {
+        "key": "IRO1INDM0001",
+        "value": "خکمک"
+      },
+      {
+        "key": "IRO1INFO0001",
+        "value": "رانفور"
+      },
+      {
+        "key": "IRO1IPAR0001",
+        "value": "پارسیان"
+      },
+      {
+        "key": "IRO1IPTR0001",
+        "value": "پترول"
+      },
+      {
+        "key": "IRO1IRDR0001",
+        "value": "دیران"
+      },
+      {
+        "key": "IRO1JAMD0001",
+        "value": "فجام"
+      },
+      {
+        "key": "IRO1JOSH0001",
+        "value": "بکاب"
+      },
+      {
+        "key": "IRO1JPPC0001",
+        "value": "جم پیلن"
+      },
+      {
+        "key": "IRO1KALA0001",
+        "value": "کالا"
+      },
+      {
+        "key": "IRO1KALZ0001",
+        "value": "بالبر"
+      },
+      {
+        "key": "IRO1KAPA0011",
+        "value": "چکاپا"
+      },
+      {
+        "key": "IRO1KARP0001",
+        "value": "وآفری"
+      },
+      {
+        "key": "IRO1KCHI0001",
+        "value": "کخاک"
+      },
+      {
+        "key": "IRO1KDPS0001",
+        "value": "غدام"
+      },
+      {
+        "key": "IRO1KFAN0001",
+        "value": "خفنر"
+      },
+      {
+        "key": "IRO1KGND0001",
+        "value": "بکام"
+      },
+      {
+        "key": "IRO1KHAZ0001",
+        "value": "لخزر"
+      },
+      {
+        "key": "IRO1KHFZ0001",
+        "value": "کحافظ"
+      },
+      {
+        "key": "IRO1KHOC0001",
+        "value": "سخوز"
+      },
+      {
+        "key": "IRO1KHSH0001",
+        "value": "خشرق"
+      },
+      {
+        "key": "IRO1KIMI0001",
+        "value": "دکیمی"
+      },
+      {
+        "key": "IRO1KLBR0001",
+        "value": "غالبر"
+      },
+      {
+        "key": "IRO1KNRZ0001",
+        "value": "کنور"
+      },
+      {
+        "key": "IRO1KOSR0001",
+        "value": "زکوثر"
+      },
+      {
+        "key": "IRO1KPRS0001",
+        "value": "کپارس"
+      },
+      {
+        "key": "IRO1KRAF0001",
+        "value": "وکار"
+      },
+      {
+        "key": "IRO1KRDN0001",
+        "value": "تکاردان"
+      },
+      {
+        "key": "IRO1KRIR0001",
+        "value": "خکار"
+      },
+      {
+        "key": "IRO1KRSH0001",
+        "value": "غکورش"
+      },
+      {
+        "key": "IRO1KRSN0001",
+        "value": "خراسان"
+      },
+      {
+        "key": "IRO1KRTI0001",
+        "value": "چکارن"
+      },
+      {
+        "key": "IRO1KSAD0001",
+        "value": "کسعدی"
+      },
+      {
+        "key": "IRO1KSHJ0001",
+        "value": "حکشتی"
+      },
+      {
+        "key": "IRO1KSIM0001",
+        "value": "فاسمین"
+      },
+      {
+        "key": "IRO1KSKA0001",
+        "value": "چکاوه"
+      },
+      {
+        "key": "IRO1KTEK0001",
+        "value": "کیمیاتک"
+      },
+      {
+        "key": "IRO1KVEH0001",
+        "value": "کاوه"
+      },
+      {
+        "key": "IRO1KVIR0001",
+        "value": "کویر"
+      },
+      {
+        "key": "IRO1KVRZ0001",
+        "value": "پکویر"
+      },
+      {
+        "key": "IRO1KZGZ0001",
+        "value": "کیمیا"
+      },
+      {
+        "key": "IRO1LAMI0001",
+        "value": "فلامی"
+      },
+      {
+        "key": "IRO1LAPS0001",
+        "value": "بشهاب"
+      },
+      {
+        "key": "IRO1LEAB0001",
+        "value": "شلعاب"
+      },
+      {
+        "key": "IRO1LENT0001",
+        "value": "خلنت"
+      },
+      {
+        "key": "IRO1LIRZ0001",
+        "value": "وایران"
+      },
+      {
+        "key": "IRO1LKAR0001",
+        "value": "ولکار"
+      },
+      {
+        "key": "IRO1LKGH0001",
+        "value": "ولغدر"
+      },
+      {
+        "key": "IRO1LMIR0001",
+        "value": "فلوله"
+      },
+      {
+        "key": "IRO1LPAK0001",
+        "value": "غپاک"
+      },
+      {
+        "key": "IRO1LPRS0001",
+        "value": "ولپارس"
+      },
+      {
+        "key": "IRO1LSMD0001",
+        "value": "ولصنم"
+      },
+      {
+        "key": "IRO1LTOS0001",
+        "value": "لوتوس"
+      },
+      {
+        "key": "IRO1MADN0001",
+        "value": "ومعادن"
+      },
+      {
+        "key": "IRO1MAGS0001",
+        "value": "زمگسا"
+      },
+      {
+        "key": "IRO1MAPN0001",
+        "value": "رمپنا"
+      },
+      {
+        "key": "IRO1MARK0001",
+        "value": "فاراک"
+      },
+      {
+        "key": "IRO1MDKO0001",
+        "value": "میدکو"
+      },
+      {
+        "key": "IRO1MEAZ0001",
+        "value": "ومهان"
+      },
+      {
+        "key": "IRO1MESI0001",
+        "value": "خوساز"
+      },
+      {
+        "key": "IRO1MHKM0001",
+        "value": "خمهر"
+      },
+      {
+        "key": "IRO1MINO0001",
+        "value": "غپینو"
+      },
+      {
+        "key": "IRO1MKBT0001",
+        "value": "اخابر"
+      },
+      {
+        "key": "IRO1MNGZ0001",
+        "value": "کمنگنز"
+      },
+      {
+        "key": "IRO1MNSR0001",
+        "value": "خنصیر"
+      },
+      {
+        "key": "IRO1MNZN0001",
+        "value": "غانیزان"
+      },
+      {
+        "key": "IRO1MOBN0001",
+        "value": "مبین"
+      },
+      {
+        "key": "IRO1MOTJ0001",
+        "value": "بموتو"
+      },
+      {
+        "key": "IRO1MRAM0001",
+        "value": "غمهرا"
+      },
+      {
+        "key": "IRO1MRIN0001",
+        "value": "نمرینو"
+      },
+      {
+        "key": "IRO1MSKN0001",
+        "value": "ثمسکن"
+      },
+      {
+        "key": "IRO1MSMI0001",
+        "value": "فملی"
+      },
+      {
+        "key": "IRO1MSTI0001",
+        "value": "خموتور"
+      },
+      {
+        "key": "IRO1NAFT0001",
+        "value": "ونفت"
+      },
+      {
+        "key": "IRO1NALM0001",
+        "value": "فنوال"
+      },
+      {
+        "key": "IRO1NASI0001",
+        "value": "کفرا"
+      },
+      {
+        "key": "IRO1NBAB0001",
+        "value": "آبادا"
+      },
+      {
+        "key": "IRO1NBEH0001",
+        "value": "شبهرن"
+      },
+      {
+        "key": "IRO1NGFO0001",
+        "value": "فنورد"
+      },
+      {
+        "key": "IRO1NIKI0001",
+        "value": "ونیکی"
+      },
+      {
+        "key": "IRO1NIRO0001",
+        "value": "بنیرو"
+      },
+      {
+        "key": "IRO1NKOL0001",
+        "value": "شکلر"
+      },
+      {
+        "key": "IRO1NMOH0001",
+        "value": "خمحرکه"
+      },
+      {
+        "key": "IRO1NORI0001",
+        "value": "نوری"
+      },
+      {
+        "key": "IRO1NOSH0001",
+        "value": "غنوش"
+      },
+      {
+        "key": "IRO1NOVN0001",
+        "value": "ونوین"
+      },
+      {
+        "key": "IRO1NPRS0001",
+        "value": "شنفت"
+      },
+      {
+        "key": "IRO1NSAZ0001",
+        "value": "کاذر"
+      },
+      {
+        "key": "IRO1NSPS0001",
+        "value": "کفپارس"
+      },
+      {
+        "key": "IRO1NSTH0001",
+        "value": "ثنوسا"
+      },
+      {
+        "key": "IRO1OFOG0001",
+        "value": "افق"
+      },
+      {
+        "key": "IRO1OFRS0001",
+        "value": "ثفارس"
+      },
+      {
+        "key": "IRO1OFST0001",
+        "value": "چافست"
+      },
+      {
+        "key": "IRO1OIMC0001",
+        "value": "وامید"
+      },
+      {
+        "key": "IRO1OMID0001",
+        "value": "امید"
+      },
+      {
+        "key": "IRO1OPAL0001",
+        "value": "اپال"
+      },
+      {
+        "key": "IRO1OS010001",
+        "value": "وساشرقی"
+      },
+      {
+        "key": "IRO1OS020001",
+        "value": "وساغربی"
+      },
+      {
+        "key": "IRO1OS030001",
+        "value": "وساربیل"
+      },
+      {
+        "key": "IRO1OS040001",
+        "value": "وسصفا"
+      },
+      {
+        "key": "IRO1OS050001",
+        "value": "وسیلام"
+      },
+      {
+        "key": "IRO1OS060001",
+        "value": "وسبوشهر"
+      },
+      {
+        "key": "IRO1OS090001",
+        "value": "وسخراج"
+      },
+      {
+        "key": "IRO1OS100001",
+        "value": "وسرضوی"
+      },
+      {
+        "key": "IRO1OS110001",
+        "value": "وسخراش"
+      },
+      {
+        "key": "IRO1OS120001",
+        "value": "وسخوز"
+      },
+      {
+        "key": "IRO1OS130001",
+        "value": "وسزنجان"
+      },
+      {
+        "key": "IRO1OS150001",
+        "value": "وسیستا"
+      },
+      {
+        "key": "IRO1OS160001",
+        "value": "وسفارس"
+      },
+      {
+        "key": "IRO1OS180001",
+        "value": "وسقم"
+      },
+      {
+        "key": "IRO1OS190001",
+        "value": "وسکرد"
+      },
+      {
+        "key": "IRO1OS200001",
+        "value": "وسکرمان"
+      },
+      {
+        "key": "IRO1OS210001",
+        "value": "وسکرشا"
+      },
+      {
+        "key": "IRO1OS220001",
+        "value": "وسکهبو"
+      },
+      {
+        "key": "IRO1OS230001",
+        "value": "وسگلستا"
+      },
+      {
+        "key": "IRO1OS240001",
+        "value": "وسگیلا"
+      },
+      {
+        "key": "IRO1OS250001",
+        "value": "وسلرستا"
+      },
+      {
+        "key": "IRO1OS260001",
+        "value": "وسمازن"
+      },
+      {
+        "key": "IRO1OS270001",
+        "value": "وسمرکز"
+      },
+      {
+        "key": "IRO1OS280001",
+        "value": "وسهرمز"
+      },
+      {
+        "key": "IRO1OS290001",
+        "value": "وسهمدا"
+      },
+      {
+        "key": "IRO1OS300001",
+        "value": "وسیزد"
+      },
+      {
+        "key": "IRO1PAKS0001",
+        "value": "شپاکسا"
+      },
+      {
+        "key": "IRO1PARK0001",
+        "value": "شاراک"
+      },
+      {
+        "key": "IRO1PARS0001",
+        "value": "پارس"
+      },
+      {
+        "key": "IRO1PASH0001",
+        "value": "پاکشو"
+      },
+      {
+        "key": "IRO1PASN0001",
+        "value": "پارسان"
+      },
+      {
+        "key": "IRO1PDRO0001",
+        "value": "دپارس"
+      },
+      {
+        "key": "IRO1PELC0001",
+        "value": "لپارس"
+      },
+      {
+        "key": "IRO1PETR0001",
+        "value": "وپترو"
+      },
+      {
+        "key": "IRO1PFAN0001",
+        "value": "شفن"
+      },
+      {
+        "key": "IRO1PGDR0001",
+        "value": "شغدیر"
+      },
+      {
+        "key": "IRO1PIAZ0001",
+        "value": "غاذر"
+      },
+      {
+        "key": "IRO1PIRN0001",
+        "value": "تپمپی"
+      },
+      {
+        "key": "IRO1PJMZ0001",
+        "value": "جم"
+      },
+      {
+        "key": "IRO1PKER0001",
+        "value": "کرماشا"
+      },
+      {
+        "key": "IRO1PKHA0001",
+        "value": "شخارک"
+      },
+      {
+        "key": "IRO1PKLJ0001",
+        "value": "فارس"
+      },
+      {
+        "key": "IRO1PLKK0001",
+        "value": "پلاسک"
+      },
+      {
+        "key": "IRO1PMSZ0001",
+        "value": "ثشرق"
+      },
+      {
+        "key": "IRO1PNBA0001",
+        "value": "شبندر"
+      },
+      {
+        "key": "IRO1PNES0001",
+        "value": "شپنا"
+      },
+      {
+        "key": "IRO1PNTB0001",
+        "value": "شبریز"
+      },
+      {
+        "key": "IRO1POYA0001",
+        "value": "بپویا"
+      },
+      {
+        "key": "IRO1PRDZ0001",
+        "value": "شپدیس"
+      },
+      {
+        "key": "IRO1PRKT0001",
+        "value": "پرداخت"
+      },
+      {
+        "key": "IRO1PRZZ0001",
+        "value": "شراز"
+      },
+      {
+        "key": "IRO1PSER0001",
+        "value": "کسرام"
+      },
+      {
+        "key": "IRO1PSHZ0001",
+        "value": "شیراز"
+      },
+      {
+        "key": "IRO1PSIR0001",
+        "value": "کپشیر"
+      },
+      {
+        "key": "IRO1PTAP0001",
+        "value": "تاپیکو"
+      },
+      {
+        "key": "IRO1PTEH0001",
+        "value": "شتران"
+      },
+      {
+        "key": "IRO1PYPD0001",
+        "value": "پی پاد"
+      },
+      {
+        "key": "IRO1RADI0001",
+        "value": "ختور"
+      },
+      {
+        "key": "IRO1RENA0001",
+        "value": "ورنا"
+      },
+      {
+        "key": "IRO1RIIR0001",
+        "value": "خریخت"
+      },
+      {
+        "key": "IRO1RINM0001",
+        "value": "خرینگ"
+      },
+      {
+        "key": "IRO1RKSH0001",
+        "value": "رکیش"
+      },
+      {
+        "key": "IRO1ROOI0001",
+        "value": "کروی"
+      },
+      {
+        "key": "IRO1ROZD0001",
+        "value": "دروز"
+      },
+      {
+        "key": "IRO1RSAP0001",
+        "value": "ولساپا"
+      },
+      {
+        "key": "IRO1RTIR0001",
+        "value": "ختراک"
+      },
+      {
+        "key": "IRO1SADB0001",
+        "value": "ساربیل"
+      },
+      {
+        "key": "IRO1SADR0001",
+        "value": "تاصیکو"
+      },
+      {
+        "key": "IRO1SAHD0001",
+        "value": "ثشاهد"
+      },
+      {
+        "key": "IRO1SAKH0001",
+        "value": "وساخت"
+      },
+      {
+        "key": "IRO1SAMA0001",
+        "value": "فاما"
+      },
+      {
+        "key": "IRO1SAND0001",
+        "value": "وصندوق"
+      },
+      {
+        "key": "IRO1SBAH0001",
+        "value": "وبهمن"
+      },
+      {
+        "key": "IRO1SBEH0001",
+        "value": "غبشهر"
+      },
+      {
+        "key": "IRO1SBHN0001",
+        "value": "سبهان"
+      },
+      {
+        "key": "IRO1SBOJ0001",
+        "value": "سبجنو"
+      },
+      {
+        "key": "IRO1SDAB0001",
+        "value": "ساراب"
+      },
+      {
+        "key": "IRO1SDOR0001",
+        "value": "سدور"
+      },
+      {
+        "key": "IRO1SDST0001",
+        "value": "سدشت"
+      },
+      {
+        "key": "IRO1SEFH0001",
+        "value": "سصفها"
+      },
+      {
+        "key": "IRO1SEIL0001",
+        "value": "سیلام"
+      },
+      {
+        "key": "IRO1SEPA0001",
+        "value": "فسپا"
+      },
+      {
+        "key": "IRO1SEPK0001",
+        "value": "سپ"
+      },
+      {
+        "key": "IRO1SEPP0001",
+        "value": "شسپا"
+      },
+      {
+        "key": "IRO1SFKZ0001",
+        "value": "سفارس"
+      },
+      {
+        "key": "IRO1SFNO0001",
+        "value": "سفانو"
+      },
+      {
+        "key": "IRO1SFRS0001",
+        "value": "سفار"
+      },
+      {
+        "key": "IRO1SGAZ0001",
+        "value": "کگاز"
+      },
+      {
+        "key": "IRO1SGEN0001",
+        "value": "سقاین"
+      },
+      {
+        "key": "IRO1SGOS0001",
+        "value": "ثامان"
+      },
+      {
+        "key": "IRO1SGRB0001",
+        "value": "سغرب"
+      },
+      {
+        "key": "IRO1SHAD0001",
+        "value": "غشهد"
+      },
+      {
+        "key": "IRO1SHFA0001",
+        "value": "شفا"
+      },
+      {
+        "key": "IRO1SHFS0001",
+        "value": "شفارس"
+      },
+      {
+        "key": "IRO1SHGN0001",
+        "value": "سهگمت"
+      },
+      {
+        "key": "IRO1SHGS0001",
+        "value": "شگستر"
+      },
+      {
+        "key": "IRO1SHKR0001",
+        "value": "قشکر"
+      },
+      {
+        "key": "IRO1SHMD0001",
+        "value": "کهمدا"
+      },
+      {
+        "key": "IRO1SHND0001",
+        "value": "پسهند"
+      },
+      {
+        "key": "IRO1SHOY0001",
+        "value": "شوینده"
+      },
+      {
+        "key": "IRO1SHPZ0001",
+        "value": "غشاذر"
+      },
+      {
+        "key": "IRO1SHSI0001",
+        "value": "شسینا"
+      },
+      {
+        "key": "IRO1SHZG0001",
+        "value": "سهرمز"
+      },
+      {
+        "key": "IRO1SIMS0001",
+        "value": "سشمال"
+      },
+      {
+        "key": "IRO1SINA0001",
+        "value": "کساوه"
+      },
+      {
+        "key": "IRO1SIPA0001",
+        "value": "خساپا"
+      },
+      {
+        "key": "IRO1SISH0001",
+        "value": "کساپا"
+      },
+      {
+        "key": "IRO1SITA0001",
+        "value": "سیتا"
+      },
+      {
+        "key": "IRO1SKAZ0001",
+        "value": "سخزر"
+      },
+      {
+        "key": "IRO1SKBV0001",
+        "value": "وسکاب"
+      },
+      {
+        "key": "IRO1SKER0001",
+        "value": "سکرما"
+      },
+      {
+        "key": "IRO1SKHS0001",
+        "value": "سخاش"
+      },
+      {
+        "key": "IRO1SKOR0001",
+        "value": "سکرد"
+      },
+      {
+        "key": "IRO1SLMN0001",
+        "value": "غسالم"
+      },
+      {
+        "key": "IRO1SMAZ0001",
+        "value": "سمازن"
+      },
+      {
+        "key": "IRO1SMRG0001",
+        "value": "سیمرغ"
+      },
+      {
+        "key": "IRO1SNMA0001",
+        "value": "وصنعت"
+      },
+      {
+        "key": "IRO1SNRO0001",
+        "value": "ونیرو"
+      },
+      {
+        "key": "IRO1SORB0001",
+        "value": "فسرب"
+      },
+      {
+        "key": "IRO1SPAH0001",
+        "value": "وسپه"
+      },
+      {
+        "key": "IRO1SPID0001",
+        "value": "سپید"
+      },
+      {
+        "key": "IRO1SPKH0001",
+        "value": "غشان"
+      },
+      {
+        "key": "IRO1SPPE0001",
+        "value": "غشصفا"
+      },
+      {
+        "key": "IRO1SPTA0001",
+        "value": "فپنتا"
+      },
+      {
+        "key": "IRO1SRMA0001",
+        "value": "لسرما"
+      },
+      {
+        "key": "IRO1SROD0001",
+        "value": "سرود"
+      },
+      {
+        "key": "IRO1SSAP0001",
+        "value": "وساپا"
+      },
+      {
+        "key": "IRO1SSEP0001",
+        "value": "سپاها"
+      },
+      {
+        "key": "IRO1SSHR0001",
+        "value": "سشرق"
+      },
+      {
+        "key": "IRO1SSIN0001",
+        "value": "شیران"
+      },
+      {
+        "key": "IRO1SSNR0001",
+        "value": "سنیر"
+      },
+      {
+        "key": "IRO1SSOF0001",
+        "value": "سصوفی"
+      },
+      {
+        "key": "IRO1STEH0001",
+        "value": "ستران"
+      },
+      {
+        "key": "IRO1STIZ0001",
+        "value": "صبا"
+      },
+      {
+        "key": "IRO1SURO0001",
+        "value": "ساروم"
+      },
+      {
+        "key": "IRO1SWIC0001",
+        "value": "بسویچ"
+      },
+      {
+        "key": "IRO1SYSM0001",
+        "value": "سیستم"
+      },
+      {
+        "key": "IRO1SZPO0001",
+        "value": "خپویش"
+      },
+      {
+        "key": "IRO1TAIR0001",
+        "value": "پتایر"
+      },
+      {
+        "key": "IRO1TAMI0001",
+        "value": "کماسه"
+      },
+      {
+        "key": "IRO1TAMN0001",
+        "value": "شستا"
+      },
+      {
+        "key": "IRO1TAYD0001",
+        "value": "حتاید"
+      },
+      {
+        "key": "IRO1TAZB0001",
+        "value": "وآذر"
+      },
+      {
+        "key": "IRO1TBAS0001",
+        "value": "کطبس"
+      },
+      {
+        "key": "IRO1TGOS0001",
+        "value": "وتوس"
+      },
+      {
+        "key": "IRO1TKNO0001",
+        "value": "تکنو"
+      },
+      {
+        "key": "IRO1TKSM0001",
+        "value": "کترام"
+      },
+      {
+        "key": "IRO1TMEL0001",
+        "value": "وتوسم"
+      },
+      {
+        "key": "IRO1TMGD0001",
+        "value": "وکغدیر"
+      },
+      {
+        "key": "IRO1TMKH0001",
+        "value": "خمحور"
+      },
+      {
+        "key": "IRO1TMLT0001",
+        "value": "تملت"
+      },
+      {
+        "key": "IRO1TMVD0001",
+        "value": "دتماد"
+      },
+      {
+        "key": "IRO1TNOV0001",
+        "value": "تنوین"
+      },
+      {
+        "key": "IRO1TOKA0001",
+        "value": "وتوکا"
+      },
+      {
+        "key": "IRO1TOOM0001",
+        "value": "ثامید"
+      },
+      {
+        "key": "IRO1TOSA0001",
+        "value": "وتوصا"
+      },
+      {
+        "key": "IRO1TRIR0001",
+        "value": "تایرا"
+      },
+      {
+        "key": "IRO1TRNS0001",
+        "value": "بترانس"
+      },
+      {
+        "key": "IRO1TSAN0001",
+        "value": "امین"
+      },
+      {
+        "key": "IRO1TSBE0001",
+        "value": "وبشهر"
+      },
+      {
+        "key": "IRO1TSHE0001",
+        "value": "وتوشه"
+      },
+      {
+        "key": "IRO1TSRZ0001",
+        "value": "کرازی"
+      },
+      {
+        "key": "IRO1VLMT0001",
+        "value": "ولملت"
+      },
+      {
+        "key": "IRO1VMDR0001",
+        "value": "ومدیر"
+      },
+      {
+        "key": "IRO1VSIN0001",
+        "value": "وسینا"
+      },
+      {
+        "key": "IRO1YASA0001",
+        "value": "پاسا"
+      },
+      {
+        "key": "IRO1ZARM0001",
+        "value": "غزر"
+      },
+      {
+        "key": "IRO1ZMYD0001",
+        "value": "خزامیا"
+      },
+      {
+        "key": "IRO1ZOBI0001",
+        "value": "ذوب"
+      },
+      {
+        "key": "IRO1ZPRS0001",
+        "value": "زپارس"
+      },
+      {
+        "key": "IRO3ABCZ0001",
+        "value": "بکابل"
+      },
+      {
+        "key": "IRO3AFRZ0001",
+        "value": "افرا"
+      },
+      {
+        "key": "IRO3AHIZ0001",
+        "value": "والماس"
+      },
+      {
+        "key": "IRO3AKHZ0001",
+        "value": "اخشان"
+      },
+      {
+        "key": "IRO3ALSZ0001",
+        "value": "عالیس"
+      },
+      {
+        "key": "IRO3ALTP0001",
+        "value": "فالوم"
+      },
+      {
+        "key": "IRO3ANIZ0001",
+        "value": "وآوا"
+      },
+      {
+        "key": "IRO3ANQZ0001",
+        "value": "نطرین"
+      },
+      {
+        "key": "IRO3APDZ0001",
+        "value": "اپرداز"
+      },
+      {
+        "key": "IRO3APOZ0001",
+        "value": "آریا"
+      },
+      {
+        "key": "IRO3ARDZ0001",
+        "value": "آردینه"
+      },
+      {
+        "key": "IRO3ARFZ0001",
+        "value": "ارفع"
+      },
+      {
+        "key": "IRO3ARTZ0001",
+        "value": "پارتا"
+      },
+      {
+        "key": "IRO3ASAZ0001",
+        "value": "حآسا"
+      },
+      {
+        "key": "IRO3ASKZ0001",
+        "value": "وملل"
+      },
+      {
+        "key": "IRO3ASPZ0001",
+        "value": "آ س پ"
+      },
+      {
+        "key": "IRO3ATAP0001",
+        "value": "وامین"
+      },
+      {
+        "key": "IRO3AVLZ0001",
+        "value": "داوه"
+      },
+      {
+        "key": "IRO3BAHZ0001",
+        "value": "زبینا"
+      },
+      {
+        "key": "IRO3BDMZ0001",
+        "value": "دماوند"
+      },
+      {
+        "key": "IRO3BGHZ0001",
+        "value": "ثباغ"
+      },
+      {
+        "key": "IRO3BHLZ0001",
+        "value": "ولبهمن"
+      },
+      {
+        "key": "IRO3BHPZ0001",
+        "value": "بهپاک"
+      },
+      {
+        "key": "IRO3BIPZ0001",
+        "value": "بپاس"
+      },
+      {
+        "key": "IRO3BKSZ0001",
+        "value": "کوثر"
+      },
+      {
+        "key": "IRO3BLKZ0001",
+        "value": "دبالک"
+      },
+      {
+        "key": "IRO3BLSZ0001",
+        "value": "بالاس"
+      },
+      {
+        "key": "IRO3BMAZ0001",
+        "value": "بمپنا"
+      },
+      {
+        "key": "IRO3BMDZ0001",
+        "value": "ودی"
+      },
+      {
+        "key": "IRO3BNOP0001",
+        "value": "نوین"
+      },
+      {
+        "key": "IRO3BRNZ0001",
+        "value": "خبرنا"
+      },
+      {
+        "key": "IRO3BSAP0001",
+        "value": "سامان"
+      },
+      {
+        "key": "IRO3BSMZ0001",
+        "value": "بساما"
+      },
+      {
+        "key": "IRO3BSRZ0001",
+        "value": "شبصیر"
+      },
+      {
+        "key": "IRO3CAWZ0001",
+        "value": "چخزر"
+      },
+      {
+        "key": "IRO3CBBP0001",
+        "value": "سباقر"
+      },
+      {
+        "key": "IRO3CGRZ0001",
+        "value": "ثغرب"
+      },
+      {
+        "key": "IRO3CHPZ0001",
+        "value": "کلر"
+      },
+      {
+        "key": "IRO3CHRZ0001",
+        "value": "قچار"
+      },
+      {
+        "key": "IRO3DBRZ0001",
+        "value": "سدبیر"
+      },
+      {
+        "key": "IRO3DCAZ0001",
+        "value": "گدنا"
+      },
+      {
+        "key": "IRO3DIBZ0001",
+        "value": "تماوند"
+      },
+      {
+        "key": "IRO3DKHZ0001",
+        "value": "زدشت"
+      },
+      {
+        "key": "IRO3DPDZ0001",
+        "value": "دتوزیع"
+      },
+      {
+        "key": "IRO3DPHZ0001",
+        "value": "ددانا"
+      },
+      {
+        "key": "IRO3DSNZ0001",
+        "value": "دسانکو"
+      },
+      {
+        "key": "IRO3DTDZ0001",
+        "value": "دتولید"
+      },
+      {
+        "key": "IRO3DZLZ0001",
+        "value": "خدیزل"
+      },
+      {
+        "key": "IRO3EELZ0001",
+        "value": "انتخاب"
+      },
+      {
+        "key": "IRO3ETKZ0001",
+        "value": "اتکای"
+      },
+      {
+        "key": "IRO3ETLZ0001",
+        "value": "اعتلا"
+      },
+      {
+        "key": "IRO3FAAZ0001",
+        "value": "زفکا"
+      },
+      {
+        "key": "IRO3FAHZ0001",
+        "value": "زفجر"
+      },
+      {
+        "key": "IRO3FAYZ0001",
+        "value": "فولای"
+      },
+      {
+        "key": "IRO3FERZ0001",
+        "value": "فروسیل"
+      },
+      {
+        "key": "IRO3FOHZ0001",
+        "value": "هرمز"
+      },
+      {
+        "key": "IRO3FRBZ0001",
+        "value": "فرابورس"
+      },
+      {
+        "key": "IRO3FTJZ0001",
+        "value": "بمولد"
+      },
+      {
+        "key": "IRO3GAHZ0001",
+        "value": "زقیام"
+      },
+      {
+        "key": "IRO3GASZ0001",
+        "value": "قاسم"
+      },
+      {
+        "key": "IRO3GDSZ0001",
+        "value": "زگلدشت"
+      },
+      {
+        "key": "IRO3GEDZ0001",
+        "value": "بگیلان"
+      },
+      {
+        "key": "IRO3GEMZ0001",
+        "value": "رنیک"
+      },
+      {
+        "key": "IRO3GFRZ0001",
+        "value": "غفارس"
+      },
+      {
+        "key": "IRO3GHIZ0001",
+        "value": "سغدیر"
+      },
+      {
+        "key": "IRO3GHPZ0001",
+        "value": "غپآذر"
+      },
+      {
+        "key": "IRO3GHSZ0001",
+        "value": "قشیر"
+      },
+      {
+        "key": "IRO3GIRZ0001",
+        "value": "فغدیر"
+      },
+      {
+        "key": "IRO3GOFZ0001",
+        "value": "شفام"
+      },
+      {
+        "key": "IRO3GOIZ0001",
+        "value": "گلدیرا"
+      },
+      {
+        "key": "IRO3GOMZ0001",
+        "value": "گوهران"
+      },
+      {
+        "key": "IRO3GPHP0001",
+        "value": "دقاضی"
+      },
+      {
+        "key": "IRO3GRDZ0001",
+        "value": "وگردش"
+      },
+      {
+        "key": "IRO3GSIP0001",
+        "value": "ولتجار"
+      },
+      {
+        "key": "IRO3GTTZ0001",
+        "value": "حگهر"
+      },
+      {
+        "key": "IRO3GZIZ0001",
+        "value": "کگهر"
+      },
+      {
+        "key": "IRO3HAIZ0001",
+        "value": "وهامون"
+      },
+      {
+        "key": "IRO3HEDZ0001",
+        "value": "هجرت"
+      },
+      {
+        "key": "IRO3HORZ0001",
+        "value": "وهور"
+      },
+      {
+        "key": "IRO3HPRZ0001",
+        "value": "حپارسا"
+      },
+      {
+        "key": "IRO3HRLZ0001",
+        "value": "حریل"
+      },
+      {
+        "key": "IRO3IAMZ0001",
+        "value": "بیوتیک"
+      },
+      {
+        "key": "IRO3IFIZ0001",
+        "value": "فروژ"
+      },
+      {
+        "key": "IRO3IGCZ0001",
+        "value": "دکپسول"
+      },
+      {
+        "key": "IRO3IKAZ0001",
+        "value": "زکشت"
+      },
+      {
+        "key": "IRO3IKDP0001",
+        "value": "خاور"
+      },
+      {
+        "key": "IRO3ILZZ0001",
+        "value": "فتوسا"
+      },
+      {
+        "key": "IRO3IMFZ0001",
+        "value": "سمگا"
+      },
+      {
+        "key": "IRO3IOMZ0001",
+        "value": "مادیرا"
+      },
+      {
+        "key": "IRO3IRNZ0001",
+        "value": "وگستر"
+      },
+      {
+        "key": "IRO3ISLZ0001",
+        "value": "ولشرق"
+      },
+      {
+        "key": "IRO3ISMZ0001",
+        "value": "مدیریت"
+      },
+      {
+        "key": "IRO3IZIZ0001",
+        "value": "فگستر"
+      },
+      {
+        "key": "IRO3IZSZ0001",
+        "value": "فروی"
+      },
+      {
+        "key": "IRO3JPPZ0001",
+        "value": "بجهرم"
+      },
+      {
+        "key": "IRO3KAHZ0001",
+        "value": "بکهنوج"
+      },
+      {
+        "key": "IRO3KARZ0001",
+        "value": "مفاخر"
+      },
+      {
+        "key": "IRO3KBCZ0001",
+        "value": "کی بی سی"
+      },
+      {
+        "key": "IRO3KBIZ0001",
+        "value": "وکبهمن"
+      },
+      {
+        "key": "IRO3KCOZ0001",
+        "value": "غدانه"
+      },
+      {
+        "key": "IRO3KHZZ0001",
+        "value": "حخزر"
+      },
+      {
+        "key": "IRO3KICZ0001",
+        "value": "شکام"
+      },
+      {
+        "key": "IRO3KKHP0001",
+        "value": "خکرمان"
+      },
+      {
+        "key": "IRO3KKTZ0001",
+        "value": "کربن"
+      },
+      {
+        "key": "IRO3KOMZ0001",
+        "value": "کتوسعه"
+      },
+      {
+        "key": "IRO3KPEZ0001",
+        "value": "تاپکیش"
+      },
+      {
+        "key": "IRO3KRMZ0001",
+        "value": "کرمان"
+      },
+      {
+        "key": "IRO3KSGZ0001",
+        "value": "کشرق"
+      },
+      {
+        "key": "IRO3KSNP0001",
+        "value": "کیسون"
+      },
+      {
+        "key": "IRO3KSPZ0001",
+        "value": "کاسپین"
+      },
+      {
+        "key": "IRO3KVNZ0001",
+        "value": "کرومیت"
+      },
+      {
+        "key": "IRO3KZIZ0001",
+        "value": "فزرین"
+      },
+      {
+        "key": "IRO3LPCZ0001",
+        "value": "لطیف"
+      },
+      {
+        "key": "IRO3MACZ0001",
+        "value": "زماهان"
+      },
+      {
+        "key": "IRO3MAHZ0001",
+        "value": "زملارد"
+      },
+      {
+        "key": "IRO3MECZ0001",
+        "value": "شملی"
+      },
+      {
+        "key": "IRO3MIHZ0001",
+        "value": "میهن"
+      },
+      {
+        "key": "IRO3MINZ0001",
+        "value": "غصینو"
+      },
+      {
+        "key": "IRO3MLIZ0001",
+        "value": "بخاور"
+      },
+      {
+        "key": "IRO3MNOZ0001",
+        "value": "غمینو"
+      },
+      {
+        "key": "IRO3MOBZ0001",
+        "value": "اوان"
+      },
+      {
+        "key": "IRO3MOIZ0001",
+        "value": "ومعلم"
+      },
+      {
+        "key": "IRO3MONZ0001",
+        "value": "معین"
+      },
+      {
+        "key": "IRO3MPGZ0001",
+        "value": "ومپنا"
+      },
+      {
+        "key": "IRO3MPRZ0001",
+        "value": "ثپردیس"
+      },
+      {
+        "key": "IRO3MRJZ0001",
+        "value": "کمرجان"
+      },
+      {
+        "key": "IRO3MSJZ0001",
+        "value": "ثجنوب"
+      },
+      {
+        "key": "IRO3NAKZ0001",
+        "value": "نخریس"
+      },
+      {
+        "key": "IRO3NAMZ0001",
+        "value": "ناما"
+      },
+      {
+        "key": "IRO3NIAZ0001",
+        "value": "نیان"
+      },
+      {
+        "key": "IRO3NIPZ0001",
+        "value": "خنور"
+      },
+      {
+        "key": "IRO3NOLZ0001",
+        "value": "شرانل"
+      },
+      {
+        "key": "IRO3NPMP0001",
+        "value": "غپونه"
+      },
+      {
+        "key": "IRO3NPSZ0001",
+        "value": "شپاس"
+      },
+      {
+        "key": "IRO3OSHZ0001",
+        "value": "ثعمرا"
+      },
+      {
+        "key": "IRO3PAIP0001",
+        "value": "آریان"
+      },
+      {
+        "key": "IRO3PBFZ0001",
+        "value": "حپرتو"
+      },
+      {
+        "key": "IRO3PEGZ0001",
+        "value": "غگیلا"
+      },
+      {
+        "key": "IRO3PEIZ0001",
+        "value": "فنفت"
+      },
+      {
+        "key": "IRO3PGLZ0001",
+        "value": "غگلستا"
+      },
+      {
+        "key": "IRO3PGPZ0001",
+        "value": "غگلپا"
+      },
+      {
+        "key": "IRO3PGRZ0001",
+        "value": "بپیوند"
+      },
+      {
+        "key": "IRO3PIVZ0001",
+        "value": "وپویا"
+      },
+      {
+        "key": "IRO3PKDZ0001",
+        "value": "غدیس"
+      },
+      {
+        "key": "IRO3PKHZ0001",
+        "value": "گکوثر"
+      },
+      {
+        "key": "IRO3PKSH0001",
+        "value": "پخش"
+      },
+      {
+        "key": "IRO3PMRZ0001",
+        "value": "مارون"
+      },
+      {
+        "key": "IRO3PMTZ0001",
+        "value": "ثتران"
+      },
+      {
+        "key": "IRO3PNLZ0001",
+        "value": "شاوان"
+      },
+      {
+        "key": "IRO3PSFZ0001",
+        "value": "فنر"
+      },
+      {
+        "key": "IRO3PSRZ0001",
+        "value": "درازی"
+      },
+      {
+        "key": "IRO3PZAZ0001",
+        "value": "فزر"
+      },
+      {
+        "key": "IRO3PZGZ0001",
+        "value": "زاگرس"
+      },
+      {
+        "key": "IRO3RAPZ0001",
+        "value": "درهآور"
+      },
+      {
+        "key": "IRO3RAVZ0001",
+        "value": "غمایه"
+      },
+      {
+        "key": "IRO3RPAZ0001",
+        "value": "حآفرین"
+      },
+      {
+        "key": "IRO3RPEZ0001",
+        "value": "ریشمک"
+      },
+      {
+        "key": "IRO3RSKZ0001",
+        "value": "حسیر"
+      },
+      {
+        "key": "IRO3RYHZ0001",
+        "value": "رافزا"
+      },
+      {
+        "key": "IRO3SAAZ0001",
+        "value": "زشریف"
+      },
+      {
+        "key": "IRO3SACZ0001",
+        "value": "ساوه"
+      },
+      {
+        "key": "IRO3SAIZ0001",
+        "value": "وسپهر"
+      },
+      {
+        "key": "IRO3SARZ0001",
+        "value": "سرچشمه"
+      },
+      {
+        "key": "IRO3SASP0001",
+        "value": "سجام"
+      },
+      {
+        "key": "IRO3SBLZ0001",
+        "value": "فصبا"
+      },
+      {
+        "key": "IRO3SBZZ0001",
+        "value": "سبزوا"
+      },
+      {
+        "key": "IRO3SDFZ0001",
+        "value": "شصدف"
+      },
+      {
+        "key": "IRO3SHEP0001",
+        "value": "شرنگی"
+      },
+      {
+        "key": "IRO3SHHZ0001",
+        "value": "غشهداب"
+      },
+      {
+        "key": "IRO3SJSZ0001",
+        "value": "فجهان"
+      },
+      {
+        "key": "IRO3SLIM0001",
+        "value": "سلیم"
+      },
+      {
+        "key": "IRO3SLVZ0001",
+        "value": "ثالوند"
+      },
+      {
+        "key": "IRO3SMBZ0001",
+        "value": "حسینا"
+      },
+      {
+        "key": "IRO3SMSZ0001",
+        "value": "شمس"
+      },
+      {
+        "key": "IRO3SOBZ0001",
+        "value": "وسبحان"
+      },
+      {
+        "key": "IRO3SOJZ0001",
+        "value": "فسوژ"
+      },
+      {
+        "key": "IRO3SRBZ0001",
+        "value": "ساروج"
+      },
+      {
+        "key": "IRO3SSTZ0001",
+        "value": "فرود"
+      },
+      {
+        "key": "IRO3SSYZ0001",
+        "value": "سپیدار"
+      },
+      {
+        "key": "IRO3SUGZ0001",
+        "value": "نیشکر"
+      },
+      {
+        "key": "IRO3SYNZ0001",
+        "value": "ساینا"
+      },
+      {
+        "key": "IRO3TASZ0001",
+        "value": "تپسی"
+      },
+      {
+        "key": "IRO3TAVZ0001",
+        "value": "وتعاون"
+      },
+      {
+        "key": "IRO3TBSZ0001",
+        "value": "کپرور"
+      },
+      {
+        "key": "IRO3TIGZ0001",
+        "value": "تبرک"
+      },
+      {
+        "key": "IRO3TJPZ0001",
+        "value": "شجم"
+      },
+      {
+        "key": "IRO3TLIZ0001",
+        "value": "تلیسه"
+      },
+      {
+        "key": "IRO3TMMZ0001",
+        "value": "تجلی"
+      },
+      {
+        "key": "IRO3TNIZ0001",
+        "value": "بنو"
+      },
+      {
+        "key": "IRO3TOIZ0001",
+        "value": "وطوبی"
+      },
+      {
+        "key": "IRO3TORZ0001",
+        "value": "توریل"
+      },
+      {
+        "key": "IRO3TOSZ0001",
+        "value": "توسن"
+      },
+      {
+        "key": "IRO3TOTZ0001",
+        "value": "فن افزار"
+      },
+      {
+        "key": "IRO3TPCZ0001",
+        "value": "کزغال"
+      },
+      {
+        "key": "IRO3TPEZ0001",
+        "value": "شگویا"
+      },
+      {
+        "key": "IRO3TPSZ0001",
+        "value": "شتوکا"
+      },
+      {
+        "key": "IRO3TUKZ0001",
+        "value": "کتوکا"
+      },
+      {
+        "key": "IRO3URPZ0001",
+        "value": "شاروم"
+      },
+      {
+        "key": "IRO3VITZ0001",
+        "value": "غویتا"
+      },
+      {
+        "key": "IRO3YAFZ0001",
+        "value": "کایزد"
+      },
+      {
+        "key": "IRO3YZTZ0001",
+        "value": "پیزد"
+      },
+      {
+        "key": "IRO3Z0820001",
+        "value": "رایا"
+      },
+      {
+        "key": "IRO3ZAGZ0001",
+        "value": "زنگان"
+      },
+      {
+        "key": "IRO3ZF120001",
+        "value": "ریخته گری تبریز"
+      },
+      {
+        "key": "IRO3ZF280001",
+        "value": "پترومروارید"
+      },
+      {
+        "key": "IRO3ZGDZ0001",
+        "value": "دزاگرس"
+      },
+      {
+        "key": "IRO3ZKPZ0001",
+        "value": "بزاگرس"
+      },
+      {
+        "key": "IRO3ZMMZ0001",
+        "value": "زشگزا"
+      },
+      {
+        "key": "IRO3ZNDZ0001",
+        "value": "ثرود"
+      },
+      {
+        "key": "IRO5AVKS0001",
+        "value": "آواک"
+      },
+      {
+        "key": "IRO5BAKS0001",
+        "value": "نبابک"
+      },
+      {
+        "key": "IRO5GSKS0001",
+        "value": "غگز"
+      },
+      {
+        "key": "IRO5KLSS0001",
+        "value": "کیا"
+      },
+      {
+        "key": "IRO5MSCS0001",
+        "value": "فماک"
+      },
+      {
+        "key": "IRO5NSKS0001",
+        "value": "غنیلی"
+      },
+      {
+        "key": "IRO5PSGS0001",
+        "value": "شگامرن"
+      },
+      {
+        "key": "IRO7ABGP0001",
+        "value": "کابگن"
+      },
+      {
+        "key": "IRO7ABYP0001",
+        "value": "آبین"
+      },
+      {
+        "key": "IRO7AFRP0001",
+        "value": "وآفر"
+      },
+      {
+        "key": "IRO7AIBP0001",
+        "value": "وآداک"
+      },
+      {
+        "key": "IRO7AIMP0001",
+        "value": "وامیر"
+      },
+      {
+        "key": "IRO7APTP0001",
+        "value": "شپترو"
+      },
+      {
+        "key": "IRO7ARAP0001",
+        "value": "حاریا"
+      },
+      {
+        "key": "IRO7ARMP0001",
+        "value": "آرمان"
+      },
+      {
+        "key": "IRO7ARNP0001",
+        "value": "وآرین"
+      },
+      {
+        "key": "IRO7ARSP0001",
+        "value": "وارس"
+      },
+      {
+        "key": "IRO7ATMP0001",
+        "value": "تاتمس"
+      },
+      {
+        "key": "IRO7ATSP0001",
+        "value": "وآتوس"
+      },
+      {
+        "key": "IRO7AVPP0001",
+        "value": "آواپارس"
+      },
+      {
+        "key": "IRO7AYNP0001",
+        "value": "وآیند"
+      },
+      {
+        "key": "IRO7AZMP0001",
+        "value": "لازما"
+      },
+      {
+        "key": "IRO7AZRP0001",
+        "value": "ساذری"
+      },
+      {
+        "key": "IRO7BDYZ0001",
+        "value": "دی"
+      },
+      {
+        "key": "IRO7BDZP0001",
+        "value": "خبنیان"
+      },
+      {
+        "key": "IRO7BEGP0001",
+        "value": "کهرام"
+      },
+      {
+        "key": "IRO7BHEP0001",
+        "value": "آینده"
+      },
+      {
+        "key": "IRO7BIRP0001",
+        "value": "فبیرا"
+      },
+      {
+        "key": "IRO7BLIP0001",
+        "value": "باران"
+      },
+      {
+        "key": "IRO7BNDP0001",
+        "value": "حبندر"
+      },
+      {
+        "key": "IRO7BPRP0001",
+        "value": "چبسپا"
+      },
+      {
+        "key": "IRO7BRTP0001",
+        "value": "نبروج"
+      },
+      {
+        "key": "IRO7BSHP0001",
+        "value": "وشهر"
+      },
+      {
+        "key": "IRO7BSOP0001",
+        "value": "قیستو"
+      },
+      {
+        "key": "IRO7BZGP0001",
+        "value": "بازرگام"
+      },
+      {
+        "key": "IRO7CBBP0001",
+        "value": "سباقر"
+      },
+      {
+        "key": "IRO7CEIP0001",
+        "value": "کارام"
+      },
+      {
+        "key": "IRO7CKHP0001",
+        "value": "وثخوز"
+      },
+      {
+        "key": "IRO7CMIZ0001",
+        "value": "کاریز"
+      },
+      {
+        "key": "IRO7CMKP0001",
+        "value": "سمتاز"
+      },
+      {
+        "key": "IRO7CNAP0001",
+        "value": "ثنام"
+      },
+      {
+        "key": "IRO7CTSP0001",
+        "value": "ثتوسا"
+      },
+      {
+        "key": "IRO7CZGP0001",
+        "value": "ثزاگرس"
+      },
+      {
+        "key": "IRO7DANP0001",
+        "value": "ودانا"
+      },
+      {
+        "key": "IRO7DHVP0001",
+        "value": "دحاوی"
+      },
+      {
+        "key": "IRO7DIOP0001",
+        "value": "بدکو"
+      },
+      {
+        "key": "IRO7DLIP0001",
+        "value": "حشکوه"
+      },
+      {
+        "key": "IRO7DSHP0001",
+        "value": "دشیری"
+      },
+      {
+        "key": "IRO7EFSP0001",
+        "value": "وفتخار"
+      },
+      {
+        "key": "IRO7ESHP0001",
+        "value": "تشتاد"
+      },
+      {
+        "key": "IRO7ESLP0001",
+        "value": "استقلال"
+      },
+      {
+        "key": "IRO7ETMP0001",
+        "value": "ثعتما"
+      },
+      {
+        "key": "IRO7FAFP0001",
+        "value": "فافزا"
+      },
+      {
+        "key": "IRO7FAHP0001",
+        "value": "فاهواز"
+      },
+      {
+        "key": "IRO7FANP0001",
+        "value": "فن آوا"
+      },
+      {
+        "key": "IRO7FAPP0001",
+        "value": "شفارا"
+      },
+      {
+        "key": "IRO7FBSP0001",
+        "value": "فبستم"
+      },
+      {
+        "key": "IRO7FLTP0001",
+        "value": "فلات"
+      },
+      {
+        "key": "IRO7FNRP0001",
+        "value": "فنرژی"
+      },
+      {
+        "key": "IRO7FROP0001",
+        "value": "تفیرو"
+      },
+      {
+        "key": "IRO7FVAP0001",
+        "value": "فوکا"
+      },
+      {
+        "key": "IRO7GAZP0001",
+        "value": "پلوله"
+      },
+      {
+        "key": "IRO7GHUP0001",
+        "value": "قاروم"
+      },
+      {
+        "key": "IRO7GKHP0001",
+        "value": "غبهار"
+      },
+      {
+        "key": "IRO7GTOP0001",
+        "value": "قجام"
+      },
+      {
+        "key": "IRO7HFIZ0001",
+        "value": "وفردا"
+      },
+      {
+        "key": "IRO7HFZP0001",
+        "value": "وحافظ"
+      },
+      {
+        "key": "IRO7HIRP0001",
+        "value": "بهیر"
+      },
+      {
+        "key": "IRO7HMEZ0001",
+        "value": "بهامرز"
+      },
+      {
+        "key": "IRO7HPKP0001",
+        "value": "تپکو"
+      },
+      {
+        "key": "IRO7HSIP0001",
+        "value": "وحکمت"
+      },
+      {
+        "key": "IRO7IADP0001",
+        "value": "وهنر"
+      },
+      {
+        "key": "IRO7IAGM0001",
+        "value": "مرقام"
+      },
+      {
+        "key": "IRO7IBKZ0001",
+        "value": "سمایه"
+      },
+      {
+        "key": "IRO7IEIP0001",
+        "value": "خبازرس"
+      },
+      {
+        "key": "IRO7IENP0001",
+        "value": "سنوین"
+      },
+      {
+        "key": "IRO7IFMP0001",
+        "value": "ومشان"
+      },
+      {
+        "key": "IRO7IRNP0001",
+        "value": "سایرا"
+      },
+      {
+        "key": "IRO7ISTP0001",
+        "value": "ویسا"
+      },
+      {
+        "key": "IRO7ITLP0001",
+        "value": "کایتا "
+      },
+      {
+        "key": "IRO7JAIP0001",
+        "value": "جوین"
+      },
+      {
+        "key": "IRO7JMIP0001",
+        "value": "وجامی"
+      },
+      {
+        "key": "IRO7JSHP0001",
+        "value": "فجوش"
+      },
+      {
+        "key": "IRO7KACP0001",
+        "value": "سکارون"
+      },
+      {
+        "key": "IRO7KAFP0001",
+        "value": "شکف"
+      },
+      {
+        "key": "IRO7KBDP0001",
+        "value": "کباده"
+      },
+      {
+        "key": "IRO7KBLP0001",
+        "value": "بایکا"
+      },
+      {
+        "key": "IRO7KFRP0001",
+        "value": "کفرآور"
+      },
+      {
+        "key": "IRO7KHDP0001",
+        "value": "خودکفا"
+      },
+      {
+        "key": "IRO7KHEP0001",
+        "value": "خفولا"
+      },
+      {
+        "key": "IRO7KIVP0001",
+        "value": "غیوان"
+      },
+      {
+        "key": "IRO7KMOP0001",
+        "value": "لکما"
+      },
+      {
+        "key": "IRO7KMSP0001",
+        "value": "چکارم"
+      },
+      {
+        "key": "IRO7KPMP0001",
+        "value": "فکمند"
+      },
+      {
+        "key": "IRO7KSDP0001",
+        "value": "کصدف"
+      },
+      {
+        "key": "IRO7KSNP0001",
+        "value": "کیسون"
+      },
+      {
+        "key": "IRO7KTAP0001",
+        "value": "بتک"
+      },
+      {
+        "key": "IRO7KYIZ0001",
+        "value": "تکیمیا"
+      },
+      {
+        "key": "IRO7LARP0001",
+        "value": "سلار"
+      },
+      {
+        "key": "IRO7LIAZ0001",
+        "value": "شلیا"
+      },
+      {
+        "key": "IRO7LIBP0001",
+        "value": "خلیبل"
+      },
+      {
+        "key": "IRO7LKPP0001",
+        "value": "لخانه"
+      },
+      {
+        "key": "IRO7LOIP0001",
+        "value": "ولقمان"
+      },
+      {
+        "key": "IRO7LSDP0001",
+        "value": "فسدید"
+      },
+      {
+        "key": "IRO7LZIN0001",
+        "value": "ولیز"
+      },
+      {
+        "key": "IRO7MFMP0001",
+        "value": "شمواد"
+      },
+      {
+        "key": "IRO7MIGP0001",
+        "value": "کمینا"
+      },
+      {
+        "key": "IRO7MILP0001",
+        "value": "بمیلا"
+      },
+      {
+        "key": "IRO7MIVP0001",
+        "value": "وملت"
+      },
+      {
+        "key": "IRO7MOZP0001",
+        "value": "تراک"
+      },
+      {
+        "key": "IRO7MRGN0001",
+        "value": "غمارگ"
+      },
+      {
+        "key": "IRO7NARP0001",
+        "value": "تکنار"
+      },
+      {
+        "key": "IRO7NEOP0001",
+        "value": "چنوپا"
+      },
+      {
+        "key": "IRO7NIRP0001",
+        "value": "نیرو"
+      },
+      {
+        "key": "IRO7NITP0001",
+        "value": "گنگین"
+      },
+      {
+        "key": "IRO7NJSP0001",
+        "value": "قنقش"
+      },
+      {
+        "key": "IRO7NMTP0001",
+        "value": "تمحرکه"
+      },
+      {
+        "key": "IRO7NORP0001",
+        "value": "ثنور"
+      },
+      {
+        "key": "IRO7NZMP0001",
+        "value": "ثنظام"
+      },
+      {
+        "key": "IRO7OECP0001",
+        "value": "شساخت"
+      },
+      {
+        "key": "IRO7OKCZ0001",
+        "value": "فافق"
+      },
+      {
+        "key": "IRO7PBRP0001",
+        "value": "گپارس"
+      },
+      {
+        "key": "IRO7PDHP0001",
+        "value": "دهدشت"
+      },
+      {
+        "key": "IRO7PDRP0001",
+        "value": "داراب"
+      },
+      {
+        "key": "IRO7PEIZ0001",
+        "value": "فنفت"
+      },
+      {
+        "key": "IRO7PESP0001",
+        "value": "شصفها"
+      },
+      {
+        "key": "IRO7PFSP0001",
+        "value": "فسا"
+      },
+      {
+        "key": "IRO7PGIP0001",
+        "value": "وپسا"
+      },
+      {
+        "key": "IRO7PGOP0001",
+        "value": "تفارس"
+      },
+      {
+        "key": "IRO7PJHP0001",
+        "value": "جهرم"
+      },
+      {
+        "key": "IRO7PKBP0001",
+        "value": "شکبیر"
+      },
+      {
+        "key": "IRO7PKOD0001",
+        "value": "خپارس"
+      },
+      {
+        "key": "IRO7PKZP0001",
+        "value": "کازرو"
+      },
+      {
+        "key": "IRO7PLSP0001",
+        "value": "پلاست"
+      },
+      {
+        "key": "IRO7PMMP0001",
+        "value": "ممسنی"
+      },
+      {
+        "key": "IRO7POIP0001",
+        "value": "شپلی"
+      },
+      {
+        "key": "IRO7PRMP0001",
+        "value": "سپرمی"
+      },
+      {
+        "key": "IRO7PSDP0001",
+        "value": "گشان"
+      },
+      {
+        "key": "IRO7PSMP0001",
+        "value": "معیار"
+      },
+      {
+        "key": "IRO7PSPP0001",
+        "value": "پرسپولیس"
+      },
+      {
+        "key": "IRO7PTOP0001",
+        "value": "نتوس"
+      },
+      {
+        "key": "IRO7PYAP0001",
+        "value": "لپیام"
+      },
+      {
+        "key": "IRO7QAZP0001",
+        "value": "ثقزوی"
+      },
+      {
+        "key": "IRO7RAHP0001",
+        "value": "حرهشا"
+      },
+      {
+        "key": "IRO7RAZP0001",
+        "value": "ولراز"
+      },
+      {
+        "key": "IRO7REFP0001",
+        "value": "رفاه"
+      },
+      {
+        "key": "IRO7RFNZ0001",
+        "value": "خفناور"
+      },
+      {
+        "key": "IRO7RGIP0001",
+        "value": "حگردش"
+      },
+      {
+        "key": "IRO7RNAP0001",
+        "value": "غناب"
+      },
+      {
+        "key": "IRO7RZIP0001",
+        "value": "ورازی"
+      },
+      {
+        "key": "IRO7SALP0001",
+        "value": "وسالت"
+      },
+      {
+        "key": "IRO7SDIP0001",
+        "value": "وسدید"
+      },
+      {
+        "key": "IRO7SDLP0001",
+        "value": "خکاوه"
+      },
+      {
+        "key": "IRO7SDRP0001",
+        "value": "خصدرا"
+      },
+      {
+        "key": "IRO7SEIP0001",
+        "value": "وبرق"
+      },
+      {
+        "key": "IRO7SEKP0001",
+        "value": "سخواف"
+      },
+      {
+        "key": "IRO7SESP0001",
+        "value": "ثاصفا"
+      },
+      {
+        "key": "IRO7SFAP0001",
+        "value": "سفارود"
+      },
+      {
+        "key": "IRO7SFSP0001",
+        "value": "سفاسی"
+      },
+      {
+        "key": "IRO7SHIP0001",
+        "value": "پشاهن"
+      },
+      {
+        "key": "IRO7SHLP0001",
+        "value": "شلرد"
+      },
+      {
+        "key": "IRO7SHOP0001",
+        "value": "وشمال"
+      },
+      {
+        "key": "IRO7SHQP0001",
+        "value": "کقزوی"
+      },
+      {
+        "key": "IRO7SJAP0001",
+        "value": "ثاژن"
+      },
+      {
+        "key": "IRO7SJVP0001",
+        "value": "ثجوان"
+      },
+      {
+        "key": "IRO7SNAP0001",
+        "value": "وسنا"
+      },
+      {
+        "key": "IRO7SNOP0001",
+        "value": "وثنو"
+      },
+      {
+        "key": "IRO7SOLP0001",
+        "value": "فسلیر"
+      },
+      {
+        "key": "IRO7SPRP0001",
+        "value": "غشوکو"
+      },
+      {
+        "key": "IRO7SREP0001",
+        "value": "اتکاسا"
+      },
+      {
+        "key": "IRO7SRMP0001",
+        "value": "وسرمد"
+      },
+      {
+        "key": "IRO7SSUP0001",
+        "value": "قشرین"
+      },
+      {
+        "key": "IRO7STNP0001",
+        "value": "شستان"
+      },
+      {
+        "key": "IRO7TABP0001",
+        "value": "تابا"
+      },
+      {
+        "key": "IRO7TDIP0001",
+        "value": "وتوسکا"
+      },
+      {
+        "key": "IRO7THDP0001",
+        "value": "دتهران "
+      },
+      {
+        "key": "IRO7THRP0001",
+        "value": "بتهران"
+      },
+      {
+        "key": "IRO7THSP0001",
+        "value": "شتهران"
+      },
+      {
+        "key": "IRO7TKDP0001",
+        "value": "وکادو"
+      },
+      {
+        "key": "IRO7TKIN0001",
+        "value": "رتکو"
+      },
+      {
+        "key": "IRO7TONP0001",
+        "value": "خعمرا"
+      },
+      {
+        "key": "IRO7TOPP0001",
+        "value": "شتولی"
+      },
+      {
+        "key": "IRO7TPOP0001",
+        "value": "تپولا"
+      },
+      {
+        "key": "IRO7TRKP0001",
+        "value": "گکیش"
+      },
+      {
+        "key": "IRO7TSAP0001",
+        "value": "شسم"
+      },
+      {
+        "key": "IRO7TSEP0001",
+        "value": "توسعه"
+      },
+      {
+        "key": "IRO7TSUP0001",
+        "value": "قتربت"
+      },
+      {
+        "key": "IRO7VARP0001",
+        "value": "کورز"
+      },
+      {
+        "key": "IRO7VHSP0001",
+        "value": "واحصا"
+      },
+      {
+        "key": "IRO7VHYP0001",
+        "value": "واحیا"
+      },
+      {
+        "key": "IRO7VIRP0001",
+        "value": "وایرا"
+      },
+      {
+        "key": "IRO7VLNP0001",
+        "value": "ولانا"
+      },
+      {
+        "key": "IRO7VOSP0001",
+        "value": "وثوق"
+      },
+      {
+        "key": "IRO7VSNP0001",
+        "value": "وسین"
+      },
+      {
+        "key": "IRO7ZMNP0001",
+        "value": "وزمین"
+      },
+      {
+        "key": "IRO7ZNGP0001",
+        "value": "شزنگ"
+      },
+      {
+        "key": "IRO7ZNJP0001",
+        "value": "زنجان"
+      }
+    ],
+    "industries": [
+      {
+        "key": "IRX6X28T0006",
+        "value": "ساخت محصولات فلزی"
+      },
+      {
+        "key": "IRX6X43T0006",
+        "value": "مواد و محصولات دارویی"
+      },
+      {
+        "key": "IRX6X70T0006",
+        "value": "انبوه سازی، املاک و مستغلات"
+      },
+      {
+        "key": "IRX6X72T0006",
+        "value": "رایانه و فعالیت های وابسته به ان"
+      },
+      {
+        "key": "IRX6X29T0006",
+        "value": "ماشین الات و تجهیزات"
+      },
+      {
+        "key": "IRX6X23T0006",
+        "value": "فراورده های نفتی، کک و سوخت هسته ای"
+      },
+      {
+        "key": "IRX6X13T0006",
+        "value": "استخراج کانه های فلزی"
+      },
+      {
+        "key": "IRX6X54T0006",
+        "value": "سایر محصولات کانی غیرفلزی"
+      },
+      {
+        "key": "IRX6X42T0006",
+        "value": "محصولات غذایی و اشامیدنی به جز قند و شکر"
+      },
+      {
+        "key": "IRX6X10T0006",
+        "value": "استخراج زغال سنگ"
+      },
+      {
+        "key": "IRX6X34T0006",
+        "value": "خودرو و ساخت قطعات"
+      },
+      {
+        "key": "IRX6X38T0006",
+        "value": "قند و شکر"
+      },
+      {
+        "key": "IRX6X60T0006",
+        "value": "حمل ونقل، انبارداری و ارتباطات"
+      },
+      {
+        "key": "IRX6X32T0006",
+        "value": "ساخت دستگاه ها و وسایل ارتباطی"
+      },
+      {
+        "key": "IRX6X58T0006",
+        "value": "سایر واسطه گریهای مالی"
+      },
+      {
+        "key": "IRX6X22T0006",
+        "value": "انتشار، چاپ و تکثیر"
+      },
+      {
+        "key": "IRX6X21T0006",
+        "value": "محصولات کاغذی"
+      },
+      {
+        "key": "IRX6X27T0006",
+        "value": "فلزات اساسی"
+      },
+      {
+        "key": "IRX6X44T0006",
+        "value": "محصولات شیمیایی"
+      },
+      {
+        "key": "IRX6X31T0006",
+        "value": "ماشین الات و دستگاه های برقی"
+      },
+      {
+        "key": "IRX6X56T0006",
+        "value": "سرمایه گذاریها"
+      },
+      {
+        "key": "IRX6X01T0006",
+        "value": "زراعت و خدمات وابسته"
+      },
+      {
+        "key": "IRX6X25T0006",
+        "value": "لاستیک و پلاستیک"
+      },
+      {
+        "key": "IRX6X39T0006",
+        "value": "شرکتهای چند رشته ای صنعتی"
+      },
+      {
+        "key": "IRX6X64T0006",
+        "value": "مخابرات"
+      },
+      {
+        "key": "IRX6X74T0006",
+        "value": "خدمات فنی و مهندسی"
+      },
+      {
+        "key": "IRX6X40T0006",
+        "value": "عرضه برق، گاز، بخارواب گرم"
+      },
+      {
+        "key": "IRX6X49T0006",
+        "value": "کاشی و سرامیک"
+      },
+      {
+        "key": "IRX6X20T0006",
+        "value": "محصولات چوبی"
+      },
+      {
+        "key": "IRX6X17T0006",
+        "value": "منسوجات"
+      },
+      {
+        "key": "IRX6X65T0006",
+        "value": "بیمه وصندوق بازنشستگی به جزتامین اجتماعی"
+      },
+      {
+        "key": "IRX6X33T0006",
+        "value": "ابزار پزشکی، اپتیگی و اندازه گیری"
+      },
+      {
+        "key": "IRX6X14T0006",
+        "value": "استخراج سایر معادن"
+      },
+      {
+        "key": "IRX6X11T0006",
+        "value": "استخراج نفت گاز و خدمات جنبی جز اکتشاف"
+      },
+      {
+        "key": "IRX6X19T0006",
+        "value": "دباغی، پرداخت چرم و ساخت انواع پاپوش"
+      },
+      {
+        "key": "IRX6X53T0006",
+        "value": "سیمان، اهک و گچ"
+      },
+      {
+        "key": "IRX6X57T0006",
+        "value": "بانکها و موسسات اعتباری"
+      },
+      {
+        "key": "IRX6X73T0006",
+        "value": "اطلاعات و ارتباطات"
+      }
+    ],
+    "categories": [
+      {
+        "subCategories": [
+          {
+            "name": "صنایع",
+            "id": 103,
+            "posts": []
+          },
+          {
+            "name": "بازار",
+            "id": 104,
+            "posts": []
+          },
+          {
+            "name": "بانک و اوراق بدهی",
+            "id": 108,
+            "posts": []
+          }
+        ],
+        "name": "اخبار بورس",
+        "id": 100,
+        "showStockFilters": true
+      },
+      {
+        "subCategories": [
+          {
+            "name": "مسکن",
+            "id": 112,
+            "posts": []
+          },
+          {
+            "name": "خودرو",
+            "id": 113,
+            "posts": []
+          },
+          {
+            "name": "ارز و طلا",
+            "id": 114,
+            "posts": []
+          },
+          {
+            "name": "رمز ارز",
+            "id": 115,
+            "posts": []
+          }
+        ],
+        "name": "اخبار سایر بازارها",
+        "id": 110,
+        "showStockFilters": false
+      },
+      {
+        "subCategories": [
+          {
+            "name": "اقتصاد ایران",
+            "id": 122,
+            "posts": []
+          }
+        ],
+        "name": "اخبار اقتصاد کلان",
+        "id": 120,
+        "showStockFilters": false
+      },
+      {
+        "subCategories": [
+          {
+            "name": "اخبار سیاسی",
+            "id": 133,
+            "posts": []
+          }
+        ],
+        "name": "اخبار سیاسی",
+        "id": 130,
+        "showStockFilters": false
+      }
+    ]
+  }
+}

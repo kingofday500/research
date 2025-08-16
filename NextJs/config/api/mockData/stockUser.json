@@ -1,0 +1,26 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "bookmarks": [],
+    "columnGroups": [
+      {
+        "userId": "f67af681-1e7a-48be-a224-2dd4c56f4fbd",
+        "title": "نبض بازار",
+        "columns": [1, 6, 4, 8, 9, 10, 66, 5, 7, 83, 82, 11, 12, 99],
+        "defaultColumnGroupId": 1,
+        "createdAt": "2023-08-21T14:35:31.8409104"
+      },
+      {
+        "userId": "f67af681-1e7a-48be-a224-2dd4c56f4fbd",
+        "title": "تب من 1",
+        "columns": [1, 4, 8, 6, 9, 10, 11, 12],
+        "id": "9d8006b3-329b-43ef-a200-c3e114527ba8",
+        "createdAt": "2023-08-21T14:35:26.1486665",
+        "entityIds": ["IRO1ABAD0001", "IRO1ALIR0001"]
+      }
+    ],
+    "strategies": []
+  }
+}

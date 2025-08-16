@@ -1,0 +1,11 @@
+.redGreenTextWithChevron {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  > strong {
+    line-height: normal;
+    font-size: 10px;
+  }
+}

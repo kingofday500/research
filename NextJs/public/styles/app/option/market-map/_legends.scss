@@ -1,0 +1,33 @@
+.legends {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  max-width: calc(100% - 90px);
+
+  button {
+    padding: 0.25rem 1rem;
+    height: auto;
+    line-height: normal;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+[class^='full-screen_full-screen'] {
+  .legends {
+    padding: 10px;
+  }
+}
+
+@media (max-width: variables.$xl) {
+  .legends {
+    max-width: 100%;
+    // flex-wrap: nowrap;
+    overflow-x: auto;
+    button {
+      white-space: nowrap;
+    }
+  }
+}

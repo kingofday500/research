@@ -1,0 +1,27 @@
+version: '3.4'
+services:
+  BuildMachine-ContainerName:
+    image: repo.asax.ir/ag-ubuntu-node18.16.1-docker20.10.9-dotnet2.1-3.1-5.0-6.0-7.0.8-8.0-sonar:latest
+    container_name: ContainerName
+    #restart: always
+    hostname: 'ContainerName'
+    privileged: true
+    command: --once
+    volumes:
+        - "NugetCach:/opt/NugetCach"
+        - "NpmCach:/opt/NpmCach"
+    environment:
+      - AZP_AGENT_DOWNGRADE_DISABLED=true
+      - AZP_AGENT_PACKAGE_LATEST_URL=repo.asax.ir/repository/FileRepo/AzureDevops/agent/3.225.0/vsts-agent-linux-x64-3.225.0.tar.gz
+      - AZP_URL=https://azure.asax.ir/tfs/
+      - AZP_AGENT_NAME=ContainerName
+      - AZP_POOL=docker-pool
+      - AZP_WORK=_w
+      - AZP_TOKEN=AZPTOKEN
+
+volumes:
+    NugetCach:
+      external: true
+    NpmCach:
+      external: true
+      

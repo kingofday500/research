@@ -1,0 +1,31 @@
+@use "./shared/variables";
+.error_page {
+    padding: 60px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    min-height: 60vh;
+    height: calc(100dvh - 60px);
+  
+    h2 {
+      font-size: 2.25rem;
+      color: var(--pics);
+    }
+  
+    p {
+      text-align: center;
+    }
+  
+    .prev-page-link {
+      color: var(--blue);
+  
+      &:hover {
+        cursor: pointer;
+      }
+    }
+    @media (max-width: variables.$xs) {
+      padding: 16px;
+    }
+  }

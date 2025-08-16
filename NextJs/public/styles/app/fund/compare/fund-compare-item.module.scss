@@ -1,0 +1,64 @@
+.fund_item {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 8px 12px;
+  height: 48px;
+  background: var(--disabledBg);
+  border-radius: 6px 0px 0px 6px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  position: relative;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  .color_indicator {
+    display: block;
+    position: absolute;
+    width: 4px;
+    right: 0;
+    height: 100%;
+    border-radius: 0px 6px 6px 0px;
+  }
+
+  .info {
+    width: 100%;
+
+    span {
+      display: block;
+      :global {
+        .tooltip-wrapper {
+          overflow: hidden;
+          text-overflow: ellipsis;
+          max-width: 100%;
+        }
+      }
+
+      &.name {
+        font-weight: bold;
+        max-width: 85%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        cursor: pointer;
+      }
+
+      &.types {
+        font-size: 0.625rem;
+        color: var(--text);
+        opacity: 0.75;
+      }
+    }
+  }
+
+  .remove-fund {
+    position: absolute;
+    left: 14px;
+    cursor: pointer;
+    &:hover path {
+      stroke: var(--red);
+    }
+  }
+}

@@ -1,0 +1,159 @@
+
+
+
+@use "./variables";
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+  text-align: right !important;
+  min-height: 100vh;
+  background-color: var(--bg);
+  padding: 0;
+  font-size: 0.8125rem;
+  margin: 0;
+}
+* {
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+.anpicker {
+  display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+ul {
+  list-style: none;
+}
+
+a {
+  &.disabled {
+    cursor: not-allowed;
+  }
+}
+
+button:disabled svg {
+  color: var(--disabledText);
+}
+//todo:remove
+// .menu svg {
+//   color: var(--icon);
+//   stroke: var(--icon);
+// }
+//todo:remove - module
+// .anpicker {
+//   label {
+//     white-space: nowrap;
+//   }
+
+//   .input-wrapper {
+//     max-width: 12.5rem;
+//   }
+
+//   .suffix {
+//     opacity: 1 !important;
+
+//     svg {
+//       color: var(--text);
+//     }
+//   }
+// }
+
+// .btn.link {
+//   &:hover {
+//     svg {
+//       color: var(--blueHover);
+//     }
+//   }
+
+//   &:active {
+//     svg {
+//       color: var(--blueActive);
+//     }
+//   }
+
+//   &:disabled {
+//     svg {
+//       color: var(--disabledText);
+//     }
+//   }
+// }
+
+
+// .custom-ag-grid {
+//   font-family: inherit !important;
+//   height: 100%;
+//   width: 100%;
+// }
+
+
+// .custom-input-number {
+//   input {
+//     direction: ltr;
+//     text-align: left;
+//   }
+// }
+
+
+// .custom-tooltip {
+//   svg {
+//     vertical-align: middle;
+//   }
+// }
+
+.highcharts-root {
+  .highcharts-title {
+    display: none;
+  }
+}
+.highcharts-axis-labels.highcharts-xaxis-labels {
+  direction: rtl;
+}
+.highcharts-xaxis-labels,
+.highcharts-yaxis-labels {
+  text {
+    fill: var(--text) !important;
+  }
+}
+//todo:remove
+// #global-prices-chart,
+// #price-history-chart {
+//   .highcharts-xaxis-labels,
+//   .highcharts-yaxis-labels {
+//     text {
+//       fill: white !important;
+//     }
+//   }
+// }
+
+// .box-widget-icon{
+//   z-index: 9999;
+// }
+
+.highcharts-tooltip-container {
+  z-index: 999999 !important;
+}
+.introjs-tooltipReferenceLayer{
+  font-family: inherit!important;
+}
+.introjs-helperLayer{
+  box-shadow: rgba(33, 33, 33, 0.5) 0px 0px 0px 5000px!important;
+  
+}
+@media (max-width: variables.$xl) {
+    body {
+      min-height: inherit;
+    }
+}

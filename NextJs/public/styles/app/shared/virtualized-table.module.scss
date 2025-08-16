@@ -1,0 +1,124 @@
+@use "../shared/variables" as v;
+@use './variables';
+
+.wrapper {
+  height: 300px;
+  :global {
+    @import '../../../../node_modules/react-virtualized/styles';
+    .ReactVirtualized__Table__Grid {
+      direction: rtl !important;
+    }
+    .ReactVirtualized__Table__headerRow {
+      // background-color: var(--hover);
+      padding-right: 0 !important;
+      padding-left: 17px;
+      border-top: solid 1px var(--border);
+      border-bottom: solid 1px var(--border);
+      font-weight: 400;
+      // border-radius: 6px;
+    }
+    .ReactVirtualized__Table__row {
+      border-bottom: solid 1px var(--border);
+    }
+    .ReactVirtualized__Table__headerColumn{
+      height: inherit;
+    }
+    .have-icon {
+      display: flex;
+      gap: 0.625rem;
+      // justify-content: flex-end;
+      align-items: center;
+
+      .have-icon-wrapper,
+      a {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 0.625rem;
+        justify-content: flex-end;
+        align-items: center;
+        font-weight: 700;
+      }
+
+      img,
+      svg {
+        vertical-align: middle;
+        max-width: 24px;
+        border-radius: 100px;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+    }
+    .table-row{
+      overflow: unset!important;
+      &:hover {
+        background-color: var(--hover)
+      }
+    }
+
+
+    .header-cell {
+      display: flex;
+      align-items: center;
+      position: relative;
+      user-select: none;
+      padding: 0 0.625rem;
+      font-weight: 700;
+      height: inherit;
+      white-space: noWrap;
+      // text-align: center;
+      color: var(--text);
+      opacity: 0.75;
+      
+      
+      &.sortable {
+        cursor: pointer;
+        
+      }
+      
+      &.asc, &.desc {
+        border-bottom: solid 0.125rem var(--blue);
+        justify-content: center;
+      }
+  
+      &.asc::after, &.desc::after {
+        position: absolute;
+        content: '';
+        display: block;
+        width: 10px;
+        height: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 9;
+        bottom: -6px;
+        background: var(--bg);
+        background-repeat: no-repeat;
+        background-size: contain;
+      }
+  
+      &.asc::after {
+        background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHZpZXdCb3g9IjAgMCAxMCAxMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPG1hc2sgaWQ9InBhdGgtMS1pbnNpZGUtMV81MjlfNjQiIGZpbGw9IndoaXRlIj4KPHBhdGggZD0iTTAgNC45NDk3MUw0Ljk0OTc1IDkuODk5NDVMOS44OTk1IDQuOTQ5NzFMNC45NDk3NSAtMy45OTM1MWUtMDVMMCA0Ljk0OTcxWiIvPgo8L21hc2s+CjxwYXRoIGQ9Ik00Ljk0OTc1IC0zLjk5MzUxZS0wNUwzLjUzNTUzIC0xLjQxNDI1TDQuOTQ5NzUgLTIuODI4NDdMNi4zNjM5NiAtMS40MTQyNUw0Ljk0OTc1IC0zLjk5MzUxZS0wNVpNOC40ODUyOCA2LjM2MzkyTDMuNTM1NTMgMS40MTQxN0w2LjM2Mzk2IC0xLjQxNDI1TDExLjMxMzcgMy41MzU0OUw4LjQ4NTI4IDYuMzYzOTJaTTYuMzYzOTYgMS40MTQxN0wxLjQxNDIxIDYuMzYzOTJMLTEuNDE0MjEgMy41MzU0OUwzLjUzNTUzIC0xLjQxNDI1TDYuMzYzOTYgMS40MTQxN1oiIGZpbGw9IiM0NDhBRkYiIG1hc2s9InVybCgjcGF0aC0xLWluc2lkZS0xXzUyOV82NCkiLz4KPC9zdmc+Cg==);
+      }
+  
+      &.desc::after {
+        background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHZpZXdCb3g9IjAgMCAxMCAxMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPG1hc2sgaWQ9InBhdGgtMS1pbnNpZGUtMV81MjlfNjQiIGZpbGw9IndoaXRlIj4KPHBhdGggZD0iTTAgNC45NDk3MUw0Ljk0OTc1IC0zLjk5MzUxZS0wNUw5Ljg5OTUgNC45NDk3MUw0Ljk0OTc1IDkuODk5NDVMMCA0Ljk0OTcxWiIvPgo8L21hc2s+CjxwYXRoIGQ9Ik00Ljk0OTc1IDkuODk5NDVMMy41MzU1MyAxMS4zMTM3TDQuOTQ5NzUgMTIuNzI3OUw2LjM2Mzk2IDExLjMxMzdMNC45NDk3NSA5Ljg5OTQ1Wk04LjQ4NTI4IDMuNTM1NDlMMy41MzU1MyA4LjQ4NTI0TDYuMzYzOTYgMTEuMzEzN0wxMS4zMTM3IDYuMzYzOTJMOC40ODUyOCAzLjUzNTQ5Wk02LjM2Mzk2IDguNDg1MjRMMS40MTQyMSAzLjUzNTQ5TC0xLjQxNDIxIDYuMzYzOTJMMy41MzU1MyAxMS4zMTM3TDYuMzYzOTYgOC40ODUyNFoiIGZpbGw9IiM0NDhBRkYiIG1hc2s9InVybCgjcGF0aC0xLWluc2lkZS0xXzUyOV82NCkiLz4KPC9zdmc+Cg==);
+      }
+    }
+
+
+
+
+    @media (max-width: variables.$xl) {
+      .have-icon {
+        a {
+          font-weight: 400;
+  
+        }
+      }
+      // margin-bottom: 20px;
+    }
+  }
+  @include v.vScroll(6px);
+}

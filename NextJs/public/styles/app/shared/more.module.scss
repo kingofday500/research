@@ -1,0 +1,22 @@
+.more {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--blue);
+    gap: 0.25rem;
+
+    svg {
+        color: var(--blue);
+        transition: all 0.2s linear;
+    }
+
+    &:hover {
+        color: var(--blueActive);
+        cursor: pointer;
+
+        svg {
+            color: var(--blueActive);
+            transform: translateX(-0.25rem);
+        }
+    }
+}

@@ -1,0 +1,85 @@
+@use '../shared/variables';
+// @use './utility.module.scss';
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  gap: 160px;
+
+  .title {
+    position: relative;
+    font-size: 2.25rem;
+    font-weight: 950;
+    color: var(--text);
+    .bgTitle {
+      top: -165px;
+      position: absolute;
+      svg {
+        width: 378px;
+        height: 434px;
+      }
+    }
+  }
+  .wrapperCard {
+    display: flex;
+    gap: 1.5rem;
+    flex: 1;
+  }
+  .screenerCard {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    // background-color: var(--hover);
+    padding: 1.25rem;
+    border-radius: 20px;
+    gap: 1rem;
+    .title {
+      font-size: 1rem;
+      font-weight: 700px;
+    }
+    p {
+      color: var(--icon);
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 600;
+      a {
+        text-decoration: unset;
+        color: var(--blue);
+      }
+    }
+  }
+  @media (max-width: variables.$lg) {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    .title {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      svg {
+        width: 32px;
+        height: 32px;
+      }
+    }
+    .wrapperCard {
+      flex-wrap: wrap;
+    }
+    .screenerCard {
+      width: 100%;
+    }
+  }
+}

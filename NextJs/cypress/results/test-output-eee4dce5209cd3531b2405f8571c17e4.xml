@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="47.434" tests="5" failures="5">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:39:33" tests="0" file="cypress\integration\MarketOverview\Stock\CombinationLineAndCandleChart.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="CombinationLineAndCandleChart" timestamp="2025-03-15T13:39:33" tests="5" time="47.430" failures="5">
+    <testcase name="CombinationLineAndCandleChart should render the chart container" time="0.000" classname="should render the chart container">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `#combination-line-and-candle-chart`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `#combination-line-and-candle-chart`, but never found it.
+    at Context.eval (webpack://consulting/./cypress/integration/MarketOverview/Stock/CombinationLineAndCandleChart.cy.ts:8:0)]]></failure>
+    </testcase>
+    <testcase name="CombinationLineAndCandleChart should render the comparison checkbox" time="0.000" classname="should render the comparison checkbox">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `[data-testid=&apos;comparison-with-index&apos;]`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `[data-testid='comparison-with-index']`, but never found it.
+    at Context.eval (webpack://consulting/./cypress/integration/MarketOverview/Stock/CombinationLineAndCandleChart.cy.ts:11:0)]]></failure>
+    </testcase>
+    <testcase name="CombinationLineAndCandleChart should toggle candlestick series visibility when checkbox is clicked" time="0.000" classname="should toggle candlestick series visibility when checkbox is clicked">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `.data-testid-candlestick`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `.data-testid-candlestick`, but never found it.
+    at Context.eval (webpack://consulting/./cypress/integration/MarketOverview/Stock/CombinationLineAndCandleChart.cy.ts:15:0)]]></failure>
+    </testcase>
+    <testcase name="CombinationLineAndCandleChart should display tooltip when hovering over a data point" time="0.000" classname="should display tooltip when hovering over a data point">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `[data-testid=&apos;series-point-0&apos;]`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `[data-testid='series-point-0']`, but never found it.
+    at Context.eval (webpack://consulting/./cypress/integration/MarketOverview/Stock/CombinationLineAndCandleChart.cy.ts:23:0)]]></failure>
+    </testcase>
+    <testcase name="CombinationLineAndCandleChart should display formatted tooltip values correctly" time="0.000" classname="should display formatted tooltip values correctly">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `[data-testid=&apos;series-point-0&apos;]`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `[data-testid='series-point-0']`, but never found it.
+    at Context.eval (webpack://consulting/./cypress/integration/MarketOverview/Stock/CombinationLineAndCandleChart.cy.ts:28:0)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

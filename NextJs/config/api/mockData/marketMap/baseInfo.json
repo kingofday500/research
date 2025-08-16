@@ -1,0 +1,63 @@
+{
+  "pageProps": {
+    "pageTitle": "نقشه بازار بورس و صندوق های سرمایه گذاری | آگاه ریسرچ",
+    "pageDescription": "مشاهده تغییرات آنلاین بازار صندوق های سرمایه گذاری و بورس ایران به صورت نقشه بازار (هیت مپ) در دسته بندی هایی مانند: خدمات مالی، صنعتی و انرژی.",
+    "pageCanonicalUrl": "https://betaresearch.agah.com/tools/market-map",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "legends": [
+      {
+        "from": -100.0,
+        "to": -0.6,
+        "color": "#F63538",
+        "title": "کمتر از ‎-0.6"
+      },
+      {
+        "from": -0.6,
+        "to": -0.2,
+        "color": "#8B444E",
+        "title": "‎-0.2 تا ‎-0.6"
+      },
+      { "from": -0.2, "to": 0.2, "color": "#787B86", "title": "‎-0.2 تا 0.2" },
+      { "from": 0.2, "to": 0.6, "color": "#35764E", "title": "0.6 تا 0.2" },
+      { "from": 0.6, "to": 100.0, "color": "#30CC5A", "title": "بیشتر از 0.6" }
+    ],
+    "bubbleLegends": [
+      {
+        "key": "Communication Services",
+        "color": "#9575CD",
+        "value": "خدمات ارتباطی"
+      },
+      {
+        "key": "Consumer Discretionary",
+        "color": "#B93D47",
+        "value": "مصرفی دوره ای"
+      },
+      {
+        "key": "Consumer Staples",
+        "color": "#FF9800",
+        "value": "مصرفی غیردوره ای"
+      },
+      { "key": "Energy", "color": "#ff4081", "value": "انرژی" },
+      { "key": "financials", "color": "#F7525F", "value": "خدمات مالی" },
+      { "key": "Health care", "color": "#cd4070", "value": "بهداشتی" },
+      { "key": "industrials", "color": "#26c6da", "value": "صنعتی" },
+      {
+        "key": "Information Technology",
+        "color": "#007F5F",
+        "value": "تکنولوژی"
+      },
+      { "key": "Materials", "color": "#26C6DA", "value": "مواد پایه" },
+      { "key": "Real state", "color": "#448AFF", "value": "املاک و مستغلات" },
+      { "key": "Transportation", "color": "#01A97F", "value": "حمل و نقل" },
+      { "key": "Utilities", "color": "#00A97F", "value": "خدمات رفاهی" },
+      { "key": "Bonds", "color": "#dce103", "value": "اوراق بدهی" },
+      { "key": "ETF", "color": "#143366", "value": "صندوق های قابل معامله" }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+@use "../../shared/variables";
+
+.slider-range-filter {
+
+    .from,
+    .to {
+        min-width: 28px;
+    }
+}
+
+@media (max-width: variables.$lg) {
+    .slider-range-filter {
+        .range-group{
+            min-width: 10rem;
+        }
+    }
+}

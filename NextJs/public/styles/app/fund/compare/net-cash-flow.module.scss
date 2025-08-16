@@ -1,0 +1,61 @@
+@use '../../shared/variables';
+
+.net-cash-flow {
+  .heading {
+    display: flex;
+    gap: 10rem;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    // flex-wrap: wrap;
+    .wrapper_toggle_and_select {
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    :global {
+      .select-control {
+        min-width: 200px;
+      }
+    }
+
+    .toggle {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+
+@media (max-width: variables.$xl) {
+  .net-cash-flow {
+    #combined-columns {
+      overflow: auto !important;
+      // height: calc(100dvh - 410px) !important;
+    }
+    .heading {
+      display: flex;
+      gap: 1rem;
+    }
+    #legend-items {
+      padding-top: 0.625rem;
+      gap: 0.25rem;
+
+      .name {
+        white-space: nowrap;
+      }
+    }
+  }
+}
+
+@media (max-width: variables.$md) {
+  .net-cash-flow {
+    .heading {
+      flex-direction: column;
+    }
+    :global {
+      .select-control {
+        min-width: unset !important;
+      }
+    }
+  }
+}

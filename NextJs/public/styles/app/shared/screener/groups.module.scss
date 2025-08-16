@@ -1,0 +1,77 @@
+@use '../variables';
+.groups {
+  max-width: calc(100% - 280px);
+  button {
+    white-space: nowrap;
+    height: 32px !important;
+  }
+  .customGroup {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    .more {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 16px;
+      height: 16px;
+    }
+  }
+  .add {
+    color: var(--blue) !important;
+    gap: 0.25rem;
+    svg {
+      color: var(--blue) !important;
+      stroke: var(--blue) !important;
+      path {
+        color: var(--blue) !important;
+        stroke: var(--blue) !important;
+      }
+    }
+  }
+  @media (min-width: variables.$xl) {
+    button {
+      &:global(:not(.active)) {
+        background-color: var(--hover);
+      }
+      &:global(:not(.active):hover) {
+        color: var(--blue) !important;
+      }
+    }
+  }
+  @media (max-width: variables.$xl) {
+    @include variables.hideScrollBar;
+    max-width: 100%;
+    width: 100%;
+    button {
+      flex: 1;
+      height: 40px !important;
+    }
+  }
+}
+.actions {
+  button {
+    justify-content: flex-start;
+  }
+}
+#columnsSettingBtn {
+  position: absolute;
+  z-index: 99;
+  left: 1px;
+  top: 160px;
+  background: var(--hover);
+  width: 20px;
+  height: 46px;
+  border-radius: 0;
+
+  svg {
+    &.selected {
+      background-color: var(--selected);
+      border-radius: 6px;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    display: none;
+  }
+}

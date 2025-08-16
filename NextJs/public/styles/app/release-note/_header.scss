@@ -1,0 +1,28 @@
+@use "../shared/variables";
+.release_header {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.3125rem;
+  flex-direction: column;
+  align-items: center;
+
+  background-color: var(--hover);
+  padding: 0 0.75rem;
+  min-height: 12.5rem;
+  & h1 {
+    font-size: 2.25rem;
+  }
+
+  & .release_vector {
+    max-width: 260px;
+  }
+
+  @media only screen and (min-width: variables.$md) {
+      flex-direction: row;
+      justify-content: space-between;
+      .release_vector {
+        align-self: flex-end;
+      }
+    padding: 0 3.75rem;
+  }
+}

@@ -1,0 +1,70 @@
+@use '../../../shared/variables';
+
+#screenerFilters {
+  :global {
+    .modal-content {
+      display: flex;
+      flex-direction: column;
+      min-width: 90vw;
+      padding-bottom: 0;
+      overflow: hidden;
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+  #filterSections {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    height: calc(100dvh - 300px);
+    margin-bottom: 1.25rem;
+    padding: 1.25rem;
+    #filtersWrapper {
+      flex: 1;
+      border-right: solid 1px var(--border);
+      padding-right: 0.75rem;
+      padding-left: 0.75rem;
+
+      :global(.search-input) {
+        max-width: 20rem;
+        margin-bottom: 0.625rem;
+      }
+      :global(#filter-items) {
+        overflow-y: auto;
+        height: calc(100% - 45px);
+      }
+      :global(.checkbox-control) {
+        width: 130px;
+        white-space: nowrap;
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    #filterSections {
+      flex-direction: column;
+      height: auto;
+      margin-bottom: 0;
+      #filtersWrapper {
+        border: none;
+        order: 2;
+        padding-right: 0;
+        padding-left: 0;
+        .searchInput {
+          :global(.input-wrapper) {
+            height: 44px;
+          }
+        }
+        :global(#filter-items) {
+          height: calc(100dvh - 285px);
+        }
+        :global(.range-group.slider) {
+          flex: 1;
+        }
+        :global(.search-input) {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "isin": "IRO1MSMI0001",
+      "symbol": "فملی",
+      "companyName": "ملی صنایع مس ایران",
+      "icon": "/public/instruments/IRO1MSMI0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1FOLD0001",
+      "symbol": "فولاد",
+      "companyName": "فولاد مبارکه اصفهان",
+      "icon": "/public/instruments/IRO1FOLD0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1SSIN0001",
+      "symbol": "شیران",
+      "companyName": "سرمایه گذاری صنایع شیمیایی ایران",
+      "icon": "/public/instruments/IRO1SSIN0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1KVEH0001",
+      "symbol": "کاوه",
+      "companyName": "فولاد کاوه جنوب کیش",
+      "icon": "/public/instruments/IRO1KVEH0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1SAKH0001",
+      "symbol": "وساخت",
+      "companyName": "سرمایه گذاری ساختمان ایران",
+      "icon": "/public/instruments/IRO1SAKH0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1FKAS0001",
+      "symbol": "فخاس",
+      "companyName": "مجتمع فولاد خراسان",
+      "icon": "/public/instruments/IRO1FKAS0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1GESF0001",
+      "symbol": "قصفها",
+      "companyName": "قند اصفهان",
+      "icon": "/public/instruments/IRO1GESF0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": false
+    },
+    {
+      "isin": "IRO3DZLZ0001",
+      "symbol": "خدیزل",
+      "companyName": "بهمن دیزل",
+      "icon": "/public/instruments/IRO3DZLZ0001.png",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO3SHEP0001",
+      "symbol": "شرنگی",
+      "companyName": "صنعتی و شیمیایی رنگین",
+      "icon": null,
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO3SLIM0001",
+      "symbol": "سلیم",
+      "companyName": null,
+      "icon": null,
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO1BFJR0001",
+      "symbol": "بفجر",
+      "companyName": "فجر انرژی خلیج فارس",
+      "icon": "/public/instruments/IRO1BFJR0001.png",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": false
+    },
+    {
+      "isin": "IRO1GSKE0001",
+      "symbol": "تکشا",
+      "companyName": "گسترش صنایع و خدمات کشاورزی",
+      "icon": "/public/instruments/IRO1GSKE0001.jpg",
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": false
+    },
+    {
+      "isin": "IRO3TOTZ0001",
+      "symbol": "فن افزار",
+      "companyName": "توسعه فن افزار توسن",
+      "icon": null,
+      "marketPositionName": null,
+      "marketPositionColor": "",
+      "status": null,
+      "isOkToTrade": false
+    },
+    {
+      "isin": "IRO7HMEZ0001",
+      "symbol": "بهامرز",
+      "companyName": "بیمه زندگی هامرز50% تادیه",
+      "icon": null,
+      "marketPositionName": "بازار پایه زرد",
+      "marketPositionColor": "yellow",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO7IAGM0001",
+      "symbol": "مرقام",
+      "companyName": "ایران ارقام",
+      "icon": null,
+      "marketPositionName": "بازار پایه زرد",
+      "marketPositionColor": "yellow",
+      "status": null,
+      "isOkToTrade": true
+    },
+    {
+      "isin": "IRO7PSMP0001",
+      "symbol": "معیار",
+      "companyName": "سرمایه گذاری معیار صنعت پارس",
+      "icon": "/public/instruments/IRO7PSMP0001.png",
+      "marketPositionName": "بازار پایه زرد",
+      "marketPositionColor": "yellow",
+      "status": null,
+      "isOkToTrade": true
+    }
+  ]
+}

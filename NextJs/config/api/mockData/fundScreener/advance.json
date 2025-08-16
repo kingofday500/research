@@ -1,0 +1,162 @@
+{
+  "pageProps": {
+    "pageTitle": "انتخاب صندوق با معیارهای پایه",
+    "pageDescription": "سرمایه گذران می توانند با استفاده از فیلترهای موجود در صفحه مانند: درآمد ثابت و مختلط صندوق مناسب خود را انتخاب نمایند.",
+    "pageCanonicalUrl": "https://research.agah.com/fund/advance",
+    "pageNotification": "  ",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "filters": [
+      {
+        "name": "FundTypeCode",
+        "title": "نوع صندوق",
+        "filterTitle": "نوع صندوق",
+        "dataType": 10,
+        "viewType": 4,
+        "subTitle": null,
+        "suffix": null,
+        "unit": null,
+        "data": [
+          {
+            "Key": 4,
+            "Value": "با درآمد ثابت"
+          },
+          {
+            "Key": 6,
+            "Value": "در سهام"
+          },
+          {
+            "Key": 7,
+            "Value": "مختلط"
+          },
+          {
+            "Key": 5,
+            "Value": "مبتنی بر سپرده کالایی"
+          },
+          {
+            "Key": 17,
+            "Value": "صندوق در صندوق"
+          }
+        ],
+        "mainPageOrder": 10,
+        "fundScreenerColumnGroupModel": null,
+        "fundScreenerColumnGroupModelId": 1,
+        "fundScreenerTableGroupFundScreenerColumnModelRelations": null,
+        "fundTableGroupModels": null,
+        "isActive": true,
+        "filterOrder": 101,
+        "disabled": false,
+        "tooltip": "",
+        "isFixed": true,
+        "id": 4,
+        "createdAt": "2023-01-09T06:50:00.4042556"
+      },
+      {
+        "name": "Approches",
+        "title": "رویکرد صندوق",
+        "filterTitle": "رویکرد صندوق",
+        "dataType": 0,
+        "viewType": 4,
+        "subTitle": null,
+        "suffix": null,
+        "unit": null,
+        "data": [
+          {
+            "Key": "",
+            "Value": "سرمایه گذاری عادی"
+          },
+          {
+            "Key": "TG-4A0401F",
+            "Value": "شاخصی"
+          },
+          {
+            "Key": "TG-2A9ADE2",
+            "Value": "نیکوکاری"
+          },
+          {
+            "Key": "TG-CC8215A",
+            "Value": "بخشی"
+          }
+        ],
+        "mainPageOrder": 20,
+        "fundScreenerColumnGroupModel": null,
+        "fundScreenerColumnGroupModelId": 1,
+        "fundScreenerTableGroupFundScreenerColumnModelRelations": null,
+        "fundTableGroupModels": null,
+        "isActive": true,
+        "filterOrder": 102,
+        "disabled": false,
+        "tooltip": "",
+        "isFixed": true,
+        "id": 59,
+        "createdAt": "2023-01-09T06:50:00.4049662"
+      },
+      {
+        "name": "IsEtf",
+        "title": "شیوه سرمایه گذاری",
+        "filterTitle": "شیوه سرمایه گذاری",
+        "dataType": 0,
+        "viewType": 4,
+        "subTitle": null,
+        "suffix": null,
+        "unit": null,
+        "data": [
+          {
+            "Key": false,
+            "Value": "صدور و ابطال"
+          },
+          {
+            "Key": true,
+            "Value": "ETF"
+          }
+        ],
+        "mainPageOrder": 30,
+        "fundScreenerColumnGroupModel": null,
+        "fundScreenerColumnGroupModelId": 1,
+        "fundScreenerTableGroupFundScreenerColumnModelRelations": null,
+        "fundTableGroupModels": null,
+        "isActive": true,
+        "filterOrder": 103,
+        "disabled": false,
+        "tooltip": "",
+        "isFixed": false,
+        "id": 7,
+        "createdAt": "2023-01-09T06:50:00.4042979"
+      },
+      {
+        "name": "MinimumCapital",
+        "title": "حداقل مبلغ سرمایه مورد نیاز",
+        "filterTitle": "حداقل مبلغ سرمایه گذاری",
+        "dataType": 4,
+        "viewType": 2,
+        "subTitle": null,
+        "suffix": "ریال",
+        "unit": "(ریال)",
+        "data": {},
+        "mainPageOrder": 40,
+        "fundScreenerColumnGroupModel": null,
+        "fundScreenerColumnGroupModelId": 3,
+        "fundScreenerTableGroupFundScreenerColumnModelRelations": null,
+        "fundTableGroupModels": null,
+        "isActive": true,
+        "filterOrder": 305,
+        "disabled": false,
+        "tooltip": "",
+        "isFixed": false,
+        "id": 100,
+        "createdAt": "2023-01-09T06:50:00.4054758"
+      }
+    ],
+    "pageProps": {
+      "pageTitle": "انتخاب صندوق با معیارهای پایه | ریسرچ آگاه",
+      "pageDescription": "سرمایه گذران می توانند با استفاده از فیلترهای موجود در صفحه مانند: درآمد ثابت و مختلط صندوق مناسب خود را انتخاب نمایند.",
+      "pageCanonicalUrl": "https://research.agah.com/fund/advance",
+      "pageNotification": null,
+      "heading": null
+    }
+  }
+}

@@ -1,0 +1,58 @@
+@use '../shared/variables';
+
+.home {
+  background: rgba(240, 243, 250, 0.5);
+
+  p {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  :global {
+    @import '../../../../node_modules/keen-slider/keen-slider.min';
+  }
+
+  .bg {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: linear-gradient(180deg,
+        rgba(240, 243, 250, 0.5) 0%,
+        rgba(240, 243, 250, 0) 20.27%),
+      var(--bg);
+  }
+
+  @media (min-width: variables.$xl) {
+    .linksTo {
+      display: none;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 1rem 0;
+
+    .bg {
+      background: none;
+    }
+
+    .linksTo {
+      padding: 0 1rem;
+      display: flex;
+      gap: 1rem;
+      padding: 0 12px;
+
+      >a {
+        flex: 1;
+      }
+    }
+
+    :global(.tab-nav-list) {
+      button {
+        flex: 1;
+      }
+    }
+  }
+}

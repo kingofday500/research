@@ -1,0 +1,36 @@
+
+ 
+PushAnimation
+کانفیگ های پراستفاده (3 تکرار یا بیشتر)
+- Config: { suffix: '%', compareWithZero: true, applyColorFirstRender: true, visitableShadowAnimation: true } | Count: 30
+- Config: { disableColor: true, visitableShadowAnimation: false, directionTooltip: 'bottom' } | Count: 6
+- Config: { prefix: '(', suffix: '%)' } | Count: 5
+- Config: { prefix: t('baseCurrency'), disableColor: true, visitableShadowAnimation: false, directionTooltip: 'bottom' } | Count: 3
+- Config: { disableColor: true, visitableShadowAnimation: false } | Count: 4
+- Config: { decimalLength: 0, prefix: t('baseCurrency') } | Count: 3
+ 
+کانفیگ های یکتا (پس از حذف suffix و prefix به جز prefix: '')
+- { disableColor: true }
+- { decimalLength: 0, prefix: '' }
+- { disableColor: true, visitableShadowAnimation: false, prefix: '' }
+- { disableColor: true, visitableShadowAnimation: false, prefix: '', directionTooltip: 'bottom' }
+
+//color:{logic:"compareWithZero"|"withPrevValue",loadWithColor:boolean,hasShadowOnChange:boolean,removeColorAfterChange:boolean}
+
+
+
+
+suffix: '%' - 35+ usages
+disableColor: true - 13+ usages
+visitableShadowAnimation: false - 13+ usages
+compareWithZero: true - 30+ usages
+applyColorFirstRender: true - 30+ usages
+
+
+Percent Type: 30+ instances
+
+Simple Type: 13+ instances
+
+BigNum Type: 6+ instances
+
+UpDownChange Type: 3+ instances

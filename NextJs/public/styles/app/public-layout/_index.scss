@@ -1,0 +1,25 @@
+@use '../shared/variables';
+
+body {
+  @import './footer';
+
+  main {
+    position: relative;
+  }
+
+  
+  @media (max-width: variables.$xl) {
+    min-height: auto !important;
+    
+    .with-back-header+main {
+      padding-top: 48px;
+      padding-bottom: 0;
+    }
+    main {
+      background-color: var(--disabledBg);
+      padding-top: 0;
+      padding-bottom: 70px;
+      overflow-x: hidden;
+    }
+  }
+}

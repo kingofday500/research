@@ -1,0 +1,23 @@
+.list {
+    list-style: none;
+    margin-bottom: 0;
+    height: 100%;
+    overflow-y: auto;
+    flex: 1;
+  
+   .items {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 8px;
+      font-size: 0.8125rem;
+      color: var(--text);
+      border-bottom: solid 1px var(--border);
+    }
+  
+    a{
+        text-decoration: unset;
+        color: inherit;
+    }
+
+  }

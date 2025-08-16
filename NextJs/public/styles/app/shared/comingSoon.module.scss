@@ -1,0 +1,18 @@
+.coming_soon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+  height: calc(100vh - 240px);
+  gap: 10px;
+  padding: 24px 0;
+}
+.modal_coming_soon {
+  .coming_soon,:global(.modal-body)  {
+    max-width: 520px;
+    height: unset;
+    p {
+        text-align: center;
+    }
+  }
+}

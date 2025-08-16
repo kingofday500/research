@@ -1,0 +1,18 @@
+@use '../variables';
+
+.combination_column{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+.legends{
+    display:flex;
+    justify-content: flex-end;
+}
+  @media (max-width: variables.$md) {
+  
+ .legends{
+    display:flex;
+    justify-content: flex-start;
+}
+}
+}

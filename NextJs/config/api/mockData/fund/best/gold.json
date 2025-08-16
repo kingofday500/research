@@ -1,0 +1,29 @@
+{
+  "pageProps": {
+    "pageTitle": "راهنمای انتخاب و معرفی بهترین صندوق های طلا 1402 | ریسرچ آگاه",
+    "pageDescription": "راهنمای انتخاب بهترین صندوق های سرمایه گذاری طلا بر اساس تناسب بودجه، عملکرد صندوق، حباب لحظه ای و عنصر بازار گردان هر صندوق",
+    "pageCanonicalUrl": "/fund/best/gold",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "list": [],
+    "filters": [
+      {
+        "columnId": 4,
+        "value": "[\"5\"]"
+      },
+      {
+        "columnId": 83,
+        "value": "[\"\",\"2022-10-10T00:00:00.0000000Z\"]"
+      },
+      {
+        "columnId": 7,
+        "value": "[\"true\"]"
+      }
+    ]
+  }
+}

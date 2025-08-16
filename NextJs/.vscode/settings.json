@@ -1,0 +1,12 @@
+{
+  "nuxt.isNuxtApp": false,
+  "console-ninja.captureFunctions": true,
+  "cSpell.words": ["Agahe", "technicalpage", "visableborder"],
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "editor.formatOnSave": false,
+  "CodeGPT.apiKey": "CodeGPT Plus Beta",
+  "bitoAI.codeCompletion.enableAutoCompletion": false
+}

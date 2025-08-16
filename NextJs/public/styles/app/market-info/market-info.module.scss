@@ -1,0 +1,238 @@
+@use '../shared/variables';
+
+#marketInfo {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 60px);
+  padding-bottom: 1.25rem;
+  @import '../shared/ag-grid-common';
+
+  #topTabs {
+    margin-top: 1.25rem;
+    top: 10px;
+    position: sticky;
+    background-color: var(--bg);
+    z-index: 9;
+    transition: top 0.5s;
+
+    #objectTabs {
+      margin-bottom: 1.25rem;
+      border-bottom: 0.0625rem solid var(--border, #e0e3eb);
+
+      :global(.btn) {
+        padding: 0.625rem 0.9375rem;
+        height: auto;
+      }
+    }
+
+    #ctageoryTabsWrapper {
+      padding-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      :global(.tab-buttons) {
+        height: auto;
+
+        button {
+          white-space: nowrap;
+        }
+      }
+
+      :global(.select-control) {
+        max-width: 15.3125rem;
+        width: 100%;
+      }
+    }
+  }
+
+  #gridWrapper {
+    flex: 1;
+
+    .agGrid {
+      height: 100%;
+    }
+  }
+
+  :global {
+    .symbol-cell {
+      display: flex;
+      gap: 0.625rem;
+      justify-content: flex-start;
+      align-items: center;
+
+      a,
+      .have-icon-wrapper {
+        cursor: pointer;
+        display: flex;
+        gap: 0.625rem;
+        justify-content: flex-start;
+        align-items: center;
+      }
+
+      img,
+      svg {
+        vertical-align: middle;
+        max-width: 1.5rem;
+        border-radius: 6.25rem;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+    }
+
+    .ag-theme-alpine {
+      --ag-header-column-separator-color: var(--border) !important;
+
+      .ag-header-cell {
+        height: 2.25rem !important;
+      }
+
+      .ag-pinned-right-header {
+        .ag-header-cell {
+          &:last-child {
+            border-left: solid 1px var(--border);
+
+            &::after {
+              display: block !important;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: variables.$xl) {
+    height: 100dvh;
+    padding-bottom: 0;
+
+    #topTabs {
+      margin-top: 0;
+      position: static;
+      background-color: transparent;
+
+      #objectTabs {
+        border-bottom: none;
+        margin-top: 0.75rem;
+        margin-bottom: 0.75rem;
+
+        > :global(.btn) {
+          flex: 1;
+        }
+
+        :global(.btn:not(.active)) {
+          border: solid 1px var(--blue) !important;
+          background-color: transparent;
+          color: var(--blue);
+        }
+      }
+    }
+
+    #ctageoryTabsWrapper {
+      display: block !important;
+      background-color: var(--bg);
+      border-top-left-radius: 0.5rem;
+      border-top-right-radius: 0.5rem;
+      padding-bottom: 12px !important;
+
+      :global(.tab-buttons) {
+        min-width: 100%;
+      }
+
+      :global(.select-control) {
+        max-width: 100%;
+        margin-top: 1.25rem;
+      }
+
+      :global(.btn) {
+        flex: 1;
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+    }
+
+    #top-tabs {
+      &:global(.scrolled) {
+        padding: 1rem;
+      }
+    }
+
+    #gridWrapper {
+      padding-left: .5rem;
+      padding-right: .5rem;
+      background-color: var(--bg);
+    }
+
+    :global(.ag-theme-alpine) {
+      :global {
+        .ag-header {
+          background-color: var(--hover);
+          border-radius: 0.5rem;
+          border: solid 1px var(--border);
+        }
+
+        .ag-header-cell-comp-wrapper {
+          border-top: none !important;
+          border-bottom: none !important;
+        }
+
+        .ag-header-cell {
+          height: 18px !important;
+
+          &::before {
+            display: none;
+          }
+
+          :global(.ag-header-cell-text) {
+            font-weight: 700 !important;
+            color: var(--text) !important;
+            opacity: 1 !important;
+            font-size: 0.75rem;
+          }
+        }
+
+      }
+    }
+
+    :global(.ag-theme-alpine.h-scrolled) {
+      :global(.symbol-cell img) {
+        display: none;
+      }
+    }
+
+    :global(.auth-overlay) {
+      top: 21px !important;
+
+    }
+
+    :global {
+      .ag-header {
+        height: 18px !important;
+        min-height: 18px !important;
+      }
+    }
+  }
+
+  @media only screen and (min-width: variables.$xl) {
+    :global {
+      .cellFundType-desktop {
+        width: 120px !important
+      }
+    }
+  }
+}
+
+.effectOnIndex {
+  gap: 0.625rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100%;
+}
+
+.openPosisionField {
+  display: flex;
+  gap: 8px;
+}

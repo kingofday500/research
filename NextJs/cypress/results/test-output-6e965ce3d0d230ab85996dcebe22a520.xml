@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="71.502" tests="5" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:41:48" tests="0" file="cypress\integration\Fund\MutualScreener\advanceFilter.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="advance Filter fund mutual screener" timestamp="2025-03-15T13:41:48" tests="5" time="71.497" failures="0">
+    <testcase name="advance Filter fund mutual screener Data Screener filtering based on fund type" time="10.589" classname="Data Screener filtering based on fund type">
+    </testcase>
+    <testcase name="advance Filter fund mutual screener Data Screener filtering based 1-year return between 20 and 30" time="19.798" classname="Data Screener filtering based 1-year return between 20 and 30">
+    </testcase>
+    <testcase name="advance Filter fund mutual screener Data Screener filtering based profit sharing period" time="10.893" classname="Data Screener filtering based profit sharing period">
+    </testcase>
+    <testcase name="advance Filter fund mutual screener Data Screener filtering based activity start Date" time="11.251" classname="Data Screener filtering based activity start Date">
+    </testcase>
+    <testcase name="advance Filter fund mutual screener Data Screener filtering based on maximum Profit percent" time="12.903" classname="Data Screener filtering based on maximum Profit percent">
+    </testcase>
+  </testsuite>
+</testsuites>

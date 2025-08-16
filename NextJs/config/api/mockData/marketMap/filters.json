@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1",
+    "filterTitle": "ارزش بازار",
+    "subTitle": "ویژه سهام",
+    "filterOrder": 1,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "2",
+    "filterTitle": "ارزش معاملات",
+    "subTitle": null,
+    "filterOrder": 2,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "3",
+    "filterTitle": "ارزش خرید حقیقی",
+    "subTitle": null,
+    "filterOrder": 3,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "4",
+    "filterTitle": "ارزش فروش حقیقی",
+    "subTitle": null,
+    "filterOrder": 4,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "5",
+    "filterTitle": "حجم معاملات",
+    "subTitle": null,
+    "filterOrder": 5,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "6",
+    "filterTitle": "حجم خرید حقیقی",
+    "subTitle": null,
+    "filterOrder": 6,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "7",
+    "filterTitle": "حجم فروش حقیقی",
+    "subTitle": null,
+    "filterOrder": 7,
+    "suffix": "ریال",
+    "viewType": 2,
+    "dataType": 3,
+    "disabled": false,
+    "tooltip": "",
+    "data": null
+  },
+  {
+    "id": "8",
+    "filterTitle": "دسته بندی سهم",
+    "subTitle": "ویژه سهام",
+    "filterOrder": 8,
+    "suffix": "",
+    "viewType": 4,
+    "dataType": 4,
+    "disabled": false,
+    "tooltip": "",
+    "data": [
+      {
+        "Key": "1",
+        "Value": "سهم های کوچک"
+      },
+      {
+        "Key": "2",
+        "Value": "سهم های متوسط"
+      },
+      {
+        "Key": "3",
+        "Value": "سهم های بزرگ"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "filterTitle": "درصد آخرین قیمت",
+    "subTitle": null,
+    "filterOrder": 9,
+    "suffix": "",
+    "viewType": 1,
+    "dataType": 7,
+    "disabled": false,
+    "tooltip": "",
+    "data": [-100, 100]
+  },
+  {
+    "id": "10",
+    "filterTitle": "حجم مبنا",
+    "subTitle": null,
+    "filterOrder": 10,
+    "suffix": "",
+    "viewType": 4,
+    "dataType": 4,
+    "disabled": false,
+    "tooltip": "",
+    "data": [
+      {
+        "Key": "1",
+        "Value": "سهم هایی که حجم مبنا را پر کرده اند"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "filterTitle": "P/E",
+    "subTitle": "ویژه سهام",
+    "filterOrder": 12,
+    "suffix": "",
+    "viewType": 1,
+    "dataType": 4,
+    "disabled": false,
+    "tooltip": "",
+    "data": [1, 50]
+  }
+]

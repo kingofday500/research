@@ -1,0 +1,15 @@
+.tagTextCell {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  height: 100%;
+  :global(.tag) {
+    border-radius: 0.5rem;
+    border-width: 0;
+    padding: 3px 10px;
+    font-size: 0.75rem;
+  }
+  > span{
+    color: var(--icon);
+  }
+}

@@ -1,0 +1,193 @@
+@use '../../shared//variables';
+
+.dueDateContainer {
+  overflow: auto;
+  max-height: 600px;
+}
+
+.optionStatusITM {
+
+  display: inline-grid;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.optionStatusATM {
+  display: inline-grid;
+  color: var(--icon);
+  font-weight: 700;
+
+  .rowIcon {
+    height: 3px;
+    width: 15px;
+    background-color: var(--icon);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-left: 7px;
+
+    @media(max-width: variables.$xl) {
+      display: none;
+    }
+  }
+}
+
+.optionStatusOTM {
+  display: inline-grid;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.columnHead {
+  color: var(--text);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.dateWrpper {
+
+  margin-bottom: 30px;
+
+  .dueDateTitle {
+    font-size: 0.875rem;
+    font-weight: 400;
+    margin-left: 10px;
+    align-self: center;
+    display: flex;
+    gap: 5px;
+
+    @media(max-width: variables.$xl) {
+      display: none;
+    }
+
+  }
+
+  @media(max-width: variables.$xl) {
+    margin-bottom: 5px;
+  }
+}
+
+
+.chartTabs {
+
+  white-space: nowrap;
+
+  :global(.btn.tab:not(.active)) {
+    background-color: var(--hover);
+  }
+
+}
+
+.callOptionCell {
+  color: var(--green2Hover);
+  font-weight: 700;
+}
+
+.putOptionCell {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.strikePriceCell {
+  text-align: center;
+}
+
+.strikePriceHead {
+  @media(max-width: variables.$xl) {
+    color: vat(--text);
+    margin: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: anchor-center;
+  }
+}
+
+.lastPriceCell {
+  gap: 5px;
+  display: inline-flex;
+
+  @media(max-width: variables.$xl) {
+    flex-direction: row-reverse;
+  }
+}
+
+.dueDateTable {
+
+  tbody tr:not(:last-child) td {
+    border-bottom: transparent !important;
+  }
+
+  thead th {
+    background-color: var(--hover);
+    height: 36px;
+    opacity: 1 !important;
+    font-size: 0.75rem;
+  }
+
+  tr:nth-child(1) {
+    th:nth-child(1) {
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+      border-right: 1px solid var(--border) !important;
+
+    }
+  }
+
+  tr:nth-child(1) {
+    th:nth-child(5) {
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+      border-left: 1px solid var(--border) !important;
+    }
+  }
+
+  tr:nth-child(1) {
+    th:nth-child(6) {
+      margin-left: 15px;
+      margin-right: 15px;
+      background-color: var(--hover) !important;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+  }
+
+  tr:nth-child(1) {
+    th:nth-child(7) {
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+      border-right: 1px solid var(--border) !important;
+    }
+  }
+
+  tr:nth-child(1) {
+    th:last-child {
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+      border-left: 1px solid var(--border) !important;
+    }
+  }
+
+}
+
+.dueDateItems {
+  @media(max-width: variables.$xl) {
+
+    display: flex;
+    justify-content: space-between;
+
+    .strikePriceCell {
+      margin-top: 5px;
+    }
+
+    .optionTitle {
+      width: 33%;
+      margin-bottom: 8px;
+      padding: 3px;
+      border-radius: 8px;
+      background-color: var(--hover);
+      gap: 5px;
+      display: flex;
+      flex-direction: column;
+      align-items: anchor-center;
+    }
+  }
+}

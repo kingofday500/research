@@ -1,0 +1,51 @@
+.time-head {
+    width: 4.0625rem;
+  }
+  .time-cell,
+  .hour-cell {
+    color: var(--text) !important;
+  }
+
+  .hour-head {
+    width: 3rem;
+  }
+
+  .disclosure-cell {
+    width: 2.5rem;
+  }
+
+  .link {
+    display: flex;
+    gap: 0.3125rem;
+    align-items: center;
+    padding: 0 0.5rem;
+    visibility: hidden;
+    direction: rtl;
+    display: inline-flex;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  table {
+    thead {
+      th {
+        padding: 0.2813rem 0.5rem;
+      }
+    }
+
+    tbody {
+      tr {
+        &:hover {
+          color: var(--blue);
+
+          svg {
+            color: var(--blue);
+          }
+
+          .link {
+            visibility: visible;
+          }
+        }
+      }
+    }
+  }

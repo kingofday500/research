@@ -1,0 +1,104 @@
+@use '../shared/variables';
+
+.page {
+  padding: 20px 60px 120px 60px;
+  width: 100%;
+  //overflow-x: hidden;
+
+  @media (max-width: variables.$xs) {
+    padding: 13px 12px 0 12px;
+  }
+}
+
+.green {
+  color: var(--green) !important;
+}
+
+.red {
+  color: var(--red) !important;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+.rtl {
+  direction: rtl !important;
+}
+
+
+.text-right {
+  text-align: right !important;
+}
+
+
+.text-center {
+  text-align: center !important;
+}
+
+
+.flex {
+  display: flex;
+}
+
+
+.center {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.column {
+  flex-direction: column;
+}
+
+
+.justify-between {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bordered-avatar {
+  border: solid 0.0625rem var(--border);
+}
+
+
+.scale_animation {
+  animation: scale-animation 2s ease-in-out;
+}
+.cursor {
+  cursor: pointer;
+}
+
+@keyframes scale-animation {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+@media (min-width: variables.$xl) {
+  .only-mobile {
+    display: none!important;
+  }
+}
+@media (max-width: variables.$xl) {
+  .only-desktop { 
+    display: none!important;
+  }
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="58.164" tests="4" failures="1">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:43:36" tests="0" file="cypress\integration\Fund\MutualScreener\newWatchList.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Add new custom Column to screener" timestamp="2025-03-15T13:43:36" tests="4" time="58.160" failures="1">
+    <testcase name="Add new custom Column to screener Removed fund in watch list" time="13.897" classname="Removed fund in watch list">
+    </testcase>
+    <testcase name="Add new custom Column to screener Checking the display and adding a fund" time="0.000" classname="Checking the display and adding a fund">
+      <failure message="`cy.click()` can only be called on a single element. Your subject contained 3 elements. Pass `{ multiple: true }` if you want to serially click each element.
+
+https://on.cypress.io/click" type="CypressError"><![CDATA[CypressError: `cy.click()` can only be called on a single element. Your subject contained 3 elements. Pass `{ multiple: true }` if you want to serially click each element.
+
+https://on.cypress.io/click
+    at mouseAction (http://localhost:3000/__cypress/runner/cypress_runner.js:111635:68)
+    at Context.click (http://localhost:3000/__cypress/runner/cypress_runner.js:111802:14)
+    at wrapped (http://localhost:3000/__cypress/runner/cypress_runner.js:138862:19)
+    at <unknown> (http://localhost:3000/__cypress/runner/cypress_runner.js:144789:15)
+    at tryCatcher (http://localhost:3000/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise._settlePromiseFromHandler (http://localhost:3000/__cypress/runner/cypress_runner.js:1489:31)
+    at Promise._settlePromise (http://localhost:3000/__cypress/runner/cypress_runner.js:1546:18)
+    at Promise._settlePromiseCtx (http://localhost:3000/__cypress/runner/cypress_runner.js:1583:10)
+    at _drainQueueStep (http://localhost:3000/__cypress/runner/cypress_runner.js:2381:12)
+    at _drainQueue (http://localhost:3000/__cypress/runner/cypress_runner.js:2370:9)
+    at Async._drainQueues (http://localhost:3000/__cypress/runner/cypress_runner.js:2386:5)
+    at Async.drainQueues (http://localhost:3000/__cypress/runner/cypress_runner.js:2256:14)]]></failure>
+    </testcase>
+    <testcase name="Add new custom Column to screener Change name  Watch list item" time="15.026" classname="Change name  Watch list item">
+    </testcase>
+    <testcase name="Add new custom Column to screener Delete  Watch list item" time="13.313" classname="Delete  Watch list item">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,195 @@
+{
+  "pageProps": {
+    "pageTitle": "",
+    "pageDescription": "",
+    "pageCanonicalUrl": "",
+    "pageNotification": "",
+    "heading": ""
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "cashFlow": -11688287710298,
+    "bourseIndexToday": {
+      "last": 454545,
+      "changePercent": 34,
+      "change": 222
+    },
+    "topIndexAffects": [
+      {
+        "instrumentIsin": "IRO1PKLJ0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1PKLJ0001.jpg",
+        "pageUrl": "/stock/IRO1PKLJ0001",
+        "symbol": "فارس",
+        "lastPrice": 7030,
+        "lastPriceChangePercent": -2.901,
+        "affect": -6829.89
+      },
+      {
+        "instrumentIsin": "IRO1MSMI0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1MSMI0001.jpg",
+        "pageUrl": "/stock/IRO1MSMI0001",
+        "symbol": "فملی",
+        "lastPrice": 5840,
+        "lastPriceChangePercent": -2.829,
+        "affect": -6146.9
+      },
+      {
+        "instrumentIsin": "IRO1FOLD0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1FOLD0001.jpg",
+        "pageUrl": "/stock/IRO1FOLD0001",
+        "symbol": "فولاد",
+        "lastPrice": 2868,
+        "lastPriceChangePercent": -2.977,
+        "affect": -4293.07
+      },
+      {
+        "instrumentIsin": "IRO1PASN0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1PASN0001.jpg",
+        "pageUrl": "/stock/IRO1PASN0001",
+        "symbol": "پارسان",
+        "lastPrice": 52490,
+        "lastPriceChangePercent": -2.994,
+        "affect": -2133.85
+      },
+      {
+        "instrumentIsin": "IRO1TAMN0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1TAMN0001.png",
+        "pageUrl": "/stock/IRO1TAMN0001",
+        "symbol": "شستا",
+        "lastPrice": 1185,
+        "lastPriceChangePercent": -2.948,
+        "affect": -1915.51
+      },
+      {
+        "instrumentIsin": "IRO1PNES0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1PNES0001.jpg",
+        "pageUrl": "/stock/IRO1PNES0001",
+        "symbol": "شپنا",
+        "lastPrice": 3257,
+        "lastPriceChangePercent": -2.979,
+        "affect": -1713.39
+      },
+      {
+        "instrumentIsin": "IRO1BPAS0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1BPAS0001.jpg",
+        "pageUrl": "/stock/IRO1BPAS0001",
+        "symbol": "وپاسار",
+        "lastPrice": 4063,
+        "lastPriceChangePercent": 2.009,
+        "affect": -931.42
+      },
+      {
+        "instrumentIsin": "IRO1GOLG0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1GOLG0001.jpg",
+        "pageUrl": "/stock/IRO1GOLG0001",
+        "symbol": "کگل",
+        "lastPrice": 1845,
+        "lastPriceChangePercent": -2.997,
+        "affect": -812.27
+      },
+      {
+        "instrumentIsin": "IRO1PTEH0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1PTEH0001.png",
+        "pageUrl": "/stock/IRO1PTEH0001",
+        "symbol": "شتران",
+        "lastPrice": 2340,
+        "lastPriceChangePercent": -2.985,
+        "affect": -789.58
+      },
+      {
+        "instrumentIsin": "IRO1SAND0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1SAND0001.jpg",
+        "pageUrl": "/stock/IRO1SAND0001",
+        "symbol": "وصندوق",
+        "lastPrice": 18580,
+        "lastPriceChangePercent": -2.977,
+        "affect": -755.8
+      },
+      {
+        "instrumentIsin": "IRO1SIPA0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1SIPA0001.png",
+        "pageUrl": "/stock/IRO1SIPA0001",
+        "symbol": "خساپا",
+        "lastPrice": 368,
+        "lastPriceChangePercent": -2.902,
+        "affect": -579.97
+      },
+      {
+        "instrumentIsin": "IRO1BONA0001",
+        "icon": "https://nextstatics.agah.com/statics/instruments/IRO1BONA0001.png",
+        "pageUrl": "/stock/IRO1BONA0001",
+        "symbol": "بوعلی",
+        "lastPrice": 53520,
+        "lastPriceChangePercent": -2.991,
+        "affect": -429.37
+      }
+    ],
+    "strategies": [
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 4, "value": "[\"4\"]" },
+          {
+            "filterType": 0,
+            "columnId": 83,
+            "value": "[null, \"2024-08-02\"]"
+          },
+          { "filterType": 0, "columnId": 18, "value": "[20.5,null]" }
+        ],
+        "title": "سود بالاتر از بانک",
+        "imageUrl": "/public/strategies/coins.svg",
+        "id": 14
+      },
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 60, "value": "[\"TG-4A0401F\"]" }
+        ],
+        "title": "شاخصی",
+        "imageUrl": "/public/strategies/stockexposure.svg",
+        "id": 16
+      },
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 4, "value": "[\"5\"]" }
+        ],
+        "title": "دلاری",
+        "imageUrl": "/public/strategies/currencyexposure.svg",
+        "id": 15
+      },
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 4, "value": "[\"6\"]" },
+          { "filterType": 0, "columnId": 60, "value": "[\"TG-CC8215A\"]" }
+        ],
+        "title": "صنعت محور",
+        "imageUrl": "/public/strategies/industry.svg",
+        "id": 35
+      },
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 4, "value": "[\"4\"]" },
+          { "filterType": 0, "columnId": 80, "value": "[1]" },
+          { "filterType": 0, "columnId": 55, "value": "true" },
+          {
+            "filterType": 0,
+            "columnId": 83,
+            "value": "[\"\", \"2024-08-02\"]"
+          },
+          { "filterType": 0, "columnId": 60, "value": "[\"\"]" }
+        ],
+        "title": "واریز سود ماهانه",
+        "imageUrl": "/public/strategies/monthlycosts.svg",
+        "id": 13
+      },
+      {
+        "preDefinedValues": [
+          { "filterType": 0, "columnId": 60, "value": "[\"TG-2A9ADE2\"]" }
+        ],
+        "title": "نیکوکاری",
+        "imageUrl": "/public/strategies/charity.svg",
+        "id": 17
+      }
+    ]
+  }
+}

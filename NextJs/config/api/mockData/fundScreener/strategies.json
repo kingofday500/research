@@ -1,0 +1,845 @@
+{
+  "pageProps": {
+    "pageTitle": "راهنمای انتخاب بهترین صندوق برای سرمایه گذاری | ریسرچ آگاه",
+    "pageDescription": "سرمایه گذاران می توانند از بین 6 استراتژی توصیه شده توسط مشاوران  سرمایه گزاری آگاه مناسب ترین گزینه را انتخاب نمایند.",
+    "pageCanonicalUrl": "https://research.agah.com/fund/strategies",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "strategies": [
+      {
+        "count": 62,
+        "imageUrl": "/public/strategies/3.png",
+        "title": "پوشش هزینه های ماهیانه",
+        "id": 13,
+        "description": "این صندوق ها تقریبا بدون ریسک هستند و به صورت ماهانه مبلغی را به عنوان سود برای شما واریز می کنند که طبیعتا مبلغ سود پرداختی، وابسته به حجم سرمایه گذاری شما متغیر است.",
+        "preDefinedValues": [
+          {
+            "value": "[4]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[1]",
+            "data": [
+              {
+                "Key": 0,
+                "Value": "-"
+              },
+              {
+                "Key": 1,
+                "Value": "1 ماهه"
+              },
+              {
+                "Key": 3,
+                "Value": "3 ماهه"
+              },
+              {
+                "Key": 6,
+                "Value": "6 ماهه"
+              },
+              {
+                "Key": 12,
+                "Value": "12 ماهه"
+              }
+            ],
+            "viewType": 3,
+            "columnId": 80,
+            "title": "دوره تقسیم سود"
+          },
+          {
+            "value": "true",
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "viewType": 11,
+            "columnId": 55,
+            "title": "استمرار پرداخت سود"
+          },
+          {
+            "value": "[null, \"2022-03-27\"]",
+            "data": {},
+            "viewType": 5,
+            "columnId": 83,
+            "title": "آغاز فعالیت"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 11,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[4]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[1]",
+            "data": [
+              {
+                "Key": 0,
+                "Value": "-"
+              },
+              {
+                "Key": 1,
+                "Value": "1 ماهه"
+              },
+              {
+                "Key": 3,
+                "Value": "3 ماهه"
+              },
+              {
+                "Key": 6,
+                "Value": "6 ماهه"
+              },
+              {
+                "Key": 12,
+                "Value": "12 ماهه"
+              }
+            ],
+            "viewType": 3,
+            "columnId": 80,
+            "title": "دوره تقسیم سود"
+          },
+          {
+            "value": "true",
+            "data": [
+              {
+                "Key": true,
+                "Value": "دارد"
+              },
+              {
+                "Key": false,
+                "Value": "ندارد"
+              }
+            ],
+            "viewType": 11,
+            "columnId": 55,
+            "title": "استمرار پرداخت سود"
+          },
+          {
+            "value": "[null, \"2022-03-27\"]",
+            "data": {},
+            "viewType": 5,
+            "columnId": 83,
+            "title": "آغاز فعالیت"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 58,
+        "imageUrl": "/public/strategies/2.png",
+        "title": "سود بالاتر از بانک",
+        "id": 14,
+        "description": "این صندوق ها تقریبا بدون ریسک هستند و سود سالانه آنها از نرخ سود سالانه بانک بیشتر است.",
+        "preDefinedValues": [
+          {
+            "value": "[4]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[null, \"2022-03-27\"]",
+            "data": {},
+            "viewType": 5,
+            "columnId": 83,
+            "title": "آغاز فعالیت"
+          },
+          {
+            "value": "[20,null]",
+            "data": {},
+            "viewType": 2,
+            "columnId": 18,
+            "title": "بازدهی سالانه"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 28,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[4]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[null, \"2022-03-27\"]",
+            "data": {},
+            "viewType": 5,
+            "columnId": 83,
+            "title": "آغاز فعالیت"
+          },
+          {
+            "value": "[20,null]",
+            "data": {},
+            "viewType": 2,
+            "columnId": 18,
+            "title": "بازدهی سالانه"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 11,
+        "imageUrl": "/public/strategies/1.png",
+        "title": "پوشش نوسانات ارزی",
+        "id": 15,
+        "description": "عمده دارایی این صندوق ها در «اوراق بهادار مبتنی بر کالا» است که هر صندوق در اوراق کالایی خاص (طلا یا کشاورزی مانند زعفران و ...) سرمایه گذاری می کند و به علت ماهیت ترکیب دارایی آنها، تحت تاثیر مستقیم نوسانات ارزی هستند.",
+        "preDefinedValues": [
+          {
+            "value": "[5]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 11,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[5]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "imageUrl": "/public/strategies/4.png",
+        "title": "همگام با شاخص ها",
+        "id": 16,
+        "description": "بخش عمده دارایی این صندوق ها از سهام های شاخص ساز تشکیل شده است و هر صندوق از شاخص خاصی پیروی می کند.",
+        "preDefinedValues": [
+          {
+            "value": "[\"TG-4A0401F\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 3,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[\"TG-4A0401F\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 11,
+        "imageUrl": "/public/strategies/5.png",
+        "title": "نیکوکاری",
+        "id": 17,
+        "description": "در راستای مسئولیت اجتماعی، سرمایه گذاران این صندوق ها با هدف امور نیکوکارانه در سه روش مشارکت می کنند:\r\n1-اصل مبلغ و تمام منافع حاصل از سرمایه گذاری\r\n2-تمام منافع حاصل از سرمایه گذاری\r\n3-بخشی از منافع حاصل از سرمایه گذاری",
+        "preDefinedValues": [
+          {
+            "value": "[\"TG-2A9ADE2\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 0,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[\"TG-2A9ADE2\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 97,
+        "imageUrl": "/public/strategies/6.png",
+        "title": "سهام محور",
+        "id": 18,
+        "description": "عمده دارایی این صندوق ها (حداقل 70%) از سهام شرکت های پذیرفته شده در بازار سرمایه تشکیل شده است.",
+        "preDefinedValues": [
+          {
+            "value": "[6]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 40,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[6]",
+            "data": [
+              {
+                "Key": 4,
+                "Value": "با درآمد ثابت"
+              },
+              {
+                "Key": 6,
+                "Value": "در سهام"
+              },
+              {
+                "Key": 7,
+                "Value": "مختلط"
+              },
+              {
+                "Key": 5,
+                "Value": "مبتنی بر سپرده کالایی"
+              },
+              {
+                "Key": 17,
+                "Value": "صندوق در صندوق"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 4,
+            "title": "نوع صندوق"
+          },
+          {
+            "value": "[\"\",\"TG-99BBD7F\",\"TG-4A0401F\",\"TG-34831AB\"]",
+            "data": [
+              {
+                "Key": "",
+                "Value": "سرمایه گذاری عادی"
+              },
+              {
+                "Key": "TG-4A0401F",
+                "Value": "شاخصی"
+              },
+              {
+                "Key": "TG-2A9ADE2",
+                "Value": "نیکوکاری"
+              },
+              {
+                "Key": "TG-CC8215A",
+                "Value": "بخشی"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 59,
+            "title": "رویکرد صندوق"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      },
+      {
+        "count": 107,
+        "imageUrl": "",
+        "title": "",
+        "id": 19,
+        "description": "فقط صندوق‌هایی را نشان بده که صرفا خرید فروش آنها با کد معاملاتی امکان‌پذیر است.",
+        "preDefinedValues": [
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ],
+        "type": 0,
+        "withETFCount": 107,
+        "withETFPreDefinedValues": [
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          },
+          {
+            "value": "[true]",
+            "data": [
+              {
+                "Key": false,
+                "Value": "صدور و ابطال"
+              },
+              {
+                "Key": true,
+                "Value": "ETF"
+              }
+            ],
+            "viewType": 4,
+            "columnId": 7,
+            "title": "شیوه سرمایه گذاری"
+          }
+        ]
+      }
+    ]
+  }
+}

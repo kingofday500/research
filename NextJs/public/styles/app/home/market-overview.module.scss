@@ -1,0 +1,115 @@
+@use '../../app/shared/variables' as v;
+@use './utility.module.scss' as u;
+
+.marketOverView {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    justify-content: space-between;
+
+    .clock {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .boxesWrapper {
+        @include u.boxesWrapper;
+
+        .box {
+            &:hover {
+                .label {
+                    cursor: pointer;
+                    transition: all 0.3s ease-in;
+                    color: var(--blue);
+                }
+            }
+
+            .cashFlow,
+            .returns,
+            .bourseIndexes,
+            .netInOutCashFlow {
+                display: flex;
+                flex-direction: column;
+
+                .label {
+                    font-weight: 700;
+                }
+            }
+        }
+
+        .bourseIndexesBox {
+            width: 476px;
+        }
+
+        .returnsBox {
+            width: 326px !important;
+        }
+
+        .returns {
+            gap: 24px;
+        }
+
+        .cashFlow {
+            gap: 0.6875rem;
+            font-size: 0.8125rem;
+        }
+
+        .netInOutCashFlow {
+            width: 354px;
+            gap: 0.85rem;
+
+            .inOutCashflowNumber {
+                margin-top: 0;
+            }
+        }
+
+        .timeLineBox {
+            width: 350px;
+        }
+
+        @media (max-width: 1440px) {
+            .bourseIndexesBox {
+                right: 0 !important;
+            }
+
+            .cashFlowBox {
+                right: 520px !important;
+            }
+
+            .returnsBox {
+                right: 50px !important;
+            }
+
+            .netInOutCashFlowBox {
+                right: 420px !important;
+            }
+
+            .timeLineBox {
+                right: 200px !important;
+            }
+        }
+    }
+
+    @media (max-width: v.$xl) {
+        padding-top: 0;
+        padding-bottom: 0;
+
+        .boxesWrapper {
+            height: auto;
+            justify-content: space-between;
+            gap: 1rem;
+
+            .bourseIndexesBox {
+                height: 151px;
+                position: static;
+                left: auto;
+                right: auto;
+                animation: none;
+                width: calc(50% - 10px);
+                border: none;
+                border-radius: 0.5rem;
+            }
+        }
+    }
+}

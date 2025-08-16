@@ -1,0 +1,27 @@
+options Summary:
+
+1.  prefix: t('baseCurrency'), hasShadowOnChange: false, directionTooltip: 'bottom' - 4 times
+2.  prefix: t('baseCurrency'), loadWithColor: false, directionTooltip: 'bottom' - 1 time
+3.  suffix: t('stock'), hasShadowOnChange: false - 1 time
+4.  prefix: t('baseCurrency') - 1 time
+5.  hasShadowOnChange: false, directionTooltip: 'bottom' - 4 times
+6.  prefix: '', hasShadowOnChange: false, directionTooltip: 'bottom' - 1 time
+7.  prefix: '(', suffix: '%)' - 4 times
+8.  hasShadowOnChange: false, prefix: '' - 1 time
+9.  hasShadowOnChange: false - 1 time
+10. prefix: t('stock'), hasShadowOnChange: false, directionTooltip: 'bottom' - 2 times
+11. disableColor: true, hasShadowOnChange: false - 1 time
+12. hasShadowOnChange: false, directionTooltip: 'bottom', prefixTooltip: t('stock') - 1 time
+13. decimalLength: 0, prefix: t('baseCurrency') - 1 time
+14. hasShadowOnChange: false, hasChevronIcon: true, iconSize: 11 - 2 times
+15. addPositiveSign: true, compareWithZero: true, loadWithColor: true, hasShadowOnChange: true, disableColor: true - 1 time
+16. suffix: t('supplyVolume') - 1 time
+17. suffix: t('total') - 1 time
+18. prefix: t('total') - 2 times
+19.ها  hasShadowOnChange: false, compareWithZero: true, hasChevronIcon: true, loadWithColor: true - 1 time
+20. addPositiveSign: true, compareWithZero: true, loadWithColor: true, hasShadowOnChange: true, disableColor: false - 3 times
+21. hasShadowOnChange: false, hasChevronIcon: true - 1 time
+22. disableColor: true - 3 times
+23. disableColor: true, hasShadowOnChange: false, - 2 times
+24. hasShadowOnChange: false, prefixTooltip: unit??undefined - 2 times
+25. suffix: '%', compareWithZero: true, loadWithColor: true - 40 times

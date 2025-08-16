@@ -1,0 +1,48 @@
+@use '../shared/variables';
+
+.tradeValueBoxContainer {
+  margin-top: 1.25rem;
+  :global(.card) {
+    padding: 10px 23px;
+  }
+  .tradeValueBox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .boxButton button {
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .boxTitle {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      p {
+        font-size: 1rem;
+        font-weight: 400;
+      }
+      span {
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
+    }
+  }
+  @media (max-width: variables.$sm) {
+    .tradeValueBox {
+      display: flex;
+      flex-direction: column;
+      align-items: unset;
+      justify-content: center;
+
+      .boxButton {
+        display: flex;
+        justify-content: center;
+      }
+      .boxTitle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+  }
+}

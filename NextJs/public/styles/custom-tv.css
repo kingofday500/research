@@ -1,0 +1,25 @@
+[dir="rtl"] div[class^='tooltip-']:after {
+    border-color: #0000 #0000 #0000 #fff;
+    border-left-width: 13px;
+    border-right-width: 10px;
+    right: -20px;
+}
+
+[dir="rtl"] div[class^='tooltip-'] [class^="text-"] {
+    white-space: pre;
+}
+
+[dir="rtl"] div[class^='tooltip-'] [class^="text-"]::first-line {
+    font-weight: bold;
+}
+
+[data-name="go-to-date-dialog"] [class^='calendar-'] {
+    display: none!important;
+}
+#save-analysis-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    cursor: pointer;
+    margin-top: .25rem;
+}

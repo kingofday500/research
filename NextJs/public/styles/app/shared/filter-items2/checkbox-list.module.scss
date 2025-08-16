@@ -1,0 +1,10 @@
+@use '../variables';
+.checkboxListFilter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem !important;
+  @media (max-width: variables.$xl) {
+    flex-direction: column;
+    align-items: flex-start!important;
+  }
+}

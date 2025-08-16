@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="10.922" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-03-15T13:41:09" tests="0" file="cypress\integration\Fund\Comapre\Returns.cy.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Compare Returns" timestamp="2025-03-15T13:41:09" tests="1" time="10.920" failures="0">
+    <testcase name="Compare Returns check legend for show and hide series and change visibility checkBox series" time="9.264" classname="check legend for show and hide series and change visibility checkBox series">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,73 @@
+{
+  "supports_search": true,
+  "supports_group_request": false,
+  "supports_marks": true,
+  "supports_timescale_marks": false,
+  "supports_time": true,
+  "has_no_volume": false,
+  "supported_resolutions": [
+    "1",
+    "5",
+    "30",
+    "60",
+    "240",
+    "1D",
+    "1W",
+    "1M",
+    "6M",
+    "12M"
+  ],
+  "exchanges": [
+    {
+      "value": "",
+      "name": "AllUnits",
+      "desc": ""
+    }
+  ],
+  "symbols_types": [
+    {
+      "value": "",
+      "name": "همه"
+    },
+    {
+      "value": "Stock",
+      "name": "سهام"
+    },
+    {
+      "value": "Index",
+      "name": "شاخص"
+    },
+    {
+      "value": "Fund",
+      "name": "صندوق"
+    },
+    {
+      "value": "Energy",
+      "name": "انرژی"
+    },
+    {
+      "value": "Currency",
+      "name": "ارز"
+    },
+    {
+      "value": "Coin",
+      "name": "سکه"
+    },
+    {
+      "value": "Metal",
+      "name": "فلزات گرانبها"
+    },
+    {
+      "value": "Crypto",
+      "name": "ارز دیجیتال"
+    },
+    {
+      "value": "Industry",
+      "name": "صنعت"
+    },
+    {
+      "value": "BaseMetal",
+      "name": "فلزات پایه"
+    }
+  ]
+}

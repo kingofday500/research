@@ -1,0 +1,11 @@
+.multilineEllipsis {
+    color: var(--text);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    direction: rtl;
+    white-space: pre-wrap;
+    text-align: right;
+    // width: max-content;
+    /* let the text wrap preserving spaces */
+  }

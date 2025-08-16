@@ -1,0 +1,11 @@
+@use "../../shared/variables";
+.date-range-filter {
+    .input-wrapper {
+        width: 200px;
+    }
+    @media(max-width:variables.$xl){
+        .input-wrapper {
+            width: auto;
+        }
+    }
+}

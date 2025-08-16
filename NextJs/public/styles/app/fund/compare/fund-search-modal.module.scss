@@ -1,0 +1,99 @@
+@use "../../shared/variables";
+.fund-search-modal {
+  :global {
+    .modal-body {
+      min-width: 31.25rem;
+
+      .modal-content {
+        overflow: hidden;
+      }
+
+      .btn-close {
+        margin: 0;
+        left: 1.5rem;
+        top: 1.875rem;
+      }
+
+      .spinner-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+      }
+
+      .max-funds-alert {
+        display: block;
+        margin-top: 0.3125rem;
+      }
+
+      .form-control {
+        padding-bottom: 0.625rem;
+        max-width: 18.75rem;
+      }
+
+    }
+    .compare-search-result {
+
+      .disableText {
+        color: var(--disabledText) !important;
+        cursor: no-drop !important;
+    }
+    
+    .noDrop {
+        cursor: no-drop !important;
+    }
+
+      height: 30.625rem;
+
+      &.list {
+        
+        .rowWrapper{
+          display: flex;
+          gap: 8px;
+        }
+
+        li {
+          cursor: pointer;
+
+          &:hover {
+            background-color: var(--hover);
+          }
+
+          .item-row {
+            display: flex;
+            gap: 0.3125rem;
+
+            .tag {
+              line-height: normal;
+            }
+          }
+
+          span {
+            direction: rtl;
+            display: flex;
+            align-items: center;
+            gap: 0.625rem;
+            text-align: right;
+          }
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: variables.$md) {
+    padding-bottom: 0;
+    :global {
+      .modal-body {
+        min-width: auto;
+
+        .compare-search-result {
+          height: 100vh;
+        }
+
+        .form-control {
+          max-width: 50%;
+        }
+      }
+    }
+  }
+}

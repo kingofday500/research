@@ -1,0 +1,42 @@
+[
+  {
+    "name": "وب سایت",
+    "url": "/",
+    "logo": "/img/logo-light.png"
+  },
+  {
+    "name": "آگاه من",
+    "url": "https://my.agah.com",
+    "logo": "/img/apps/my-agah.png"
+  },
+  {
+    "name": "سامانه آنلاین",
+    "url": "https://online.agah.com/Auth/Login?ReturnUrl=%2f#",
+    "logo": "/img/apps/online.png"
+  },
+  {
+    "name": "پدیا",
+    "url": "https://online.agah.com",
+    "logo": "/img/apps/pedia.png"
+  },
+  {
+    "name": "آوا",
+    "url": "https://ava.agah.com",
+    "logo": "/img/apps/ava.png"
+  },
+  {
+    "name": "آموزش",
+    "url": "https://learning.agah.com",
+    "logo": "/img/apps/amozesh.png"
+  },
+  {
+    "name": "آتی کالا",
+    "url": "https://onlineime.agah.com/Account/Login?ReturnUrl=%2f&_gl=1*go9rvh*_ga*OTg4NTIxNDU4LjE2ODcyMzQzNTI.*_ga_CX6292C44K*MTY4Nzk1MjI1Ni4xLjEuMTY4Nzk1MjYyOC4wLjAuMA",
+    "logo": "/img/apps/aati.png"
+  },
+  {
+    "name": "سبد گردان",
+    "url": "https://agahinvest.com",
+    "logo": "/img/apps/sabad.png"
+  }
+]

@@ -1,0 +1,1424 @@
+{
+    "errorMessage": "",
+    "isSuccess": true,
+    "statusCode": 200,
+  "data": {
+    "isPreOpening": false,
+    "customerPowers": [
+        {
+            "value": 615.469,
+            "instrumentIsin": "IRO5MOMS0001",
+            "symbol": "مهرمام"
+        },
+        {
+            "value": 57.701,
+            "instrumentIsin": "IRO3MAAZ0001",
+            "symbol": "الکتروماد"
+        },
+        {
+            "value": 40.161,
+            "instrumentIsin": "IRO1HDYE0001",
+            "symbol": "محتشم"
+        },
+        {
+            "value": 32.205,
+            "instrumentIsin": "IRO3IKSZ0001",
+            "symbol": "خیمن"
+        },
+        {
+            "value": 31.67,
+            "instrumentIsin": "IRO3AKHZ0001",
+            "symbol": "اخشان"
+        },
+        {
+            "value": 23.449,
+            "instrumentIsin": "IRO7SREP0001",
+            "symbol": "اتکاسا"
+        },
+        {
+            "value": 21,
+            "instrumentIsin": "IRO7TPOP0001",
+            "symbol": "تپولا"
+        },
+        {
+            "value": 20.655,
+            "instrumentIsin": "IRO3CBBP0001",
+            "symbol": "سباقر"
+        },
+        {
+            "value": 19.891,
+            "instrumentIsin": "IRO3ANIZ0001",
+            "symbol": "وآوا"
+        },
+        {
+            "value": 15.483,
+            "instrumentIsin": "IRO7ESLP0001",
+            "symbol": "استقلال"
+        },
+        {
+            "value": 14.288,
+            "instrumentIsin": "IRO3GOFZ0001",
+            "symbol": "شفام"
+        },
+        {
+            "value": 12.667,
+            "instrumentIsin": "IRO1DMOR0001",
+            "symbol": "غدشت"
+        },
+        {
+            "value": 12.538,
+            "instrumentIsin": "IRO3KBIZ0001",
+            "symbol": "وکبهمن"
+        },
+        {
+            "value": 11.412,
+            "instrumentIsin": "IRO5AVKS0001",
+            "symbol": "آواک"
+        },
+        {
+            "value": 11.154,
+            "instrumentIsin": "IRO1NMOH0001",
+            "symbol": "خمحرکه"
+        },
+        {
+            "value": 11.088,
+            "instrumentIsin": "IRO3CAWZ0001",
+            "symbol": "چخزر"
+        },
+        {
+            "value": 11.071,
+            "instrumentIsin": "IRO1TOOM0001",
+            "symbol": "ثامید"
+        },
+        {
+            "value": 9.217,
+            "instrumentIsin": "IRO3GEDZ0001",
+            "symbol": "بگیلان"
+        },
+        {
+            "value": 9.013,
+            "instrumentIsin": "IRO7CEIP0001",
+            "symbol": "کارام"
+        },
+        {
+            "value": 8.888,
+            "instrumentIsin": "IRO1DTAM0001",
+            "symbol": "داتام"
+        }
+    ],
+    "individualBuyMinusSellCapitals": [
+        {
+            "value": 5401697828.571,
+            "instrumentIsin": "IRO3CBBP0001",
+            "symbol": "سباقر"
+        },
+        {
+            "value": 2719987618.534,
+            "instrumentIsin": "IRO7PKBP0001",
+            "symbol": "شکبیر"
+        },
+        {
+            "value": 2598200642.4,
+            "instrumentIsin": "IRO7CKHP0001",
+            "symbol": "وثخوز"
+        },
+        {
+            "value": 2319870146.909,
+            "instrumentIsin": "IRO7NEOP0001",
+            "symbol": "چنوپا"
+        },
+        {
+            "value": 2091191333.333,
+            "instrumentIsin": "IRO7GHUP0001",
+            "symbol": "قاروم"
+        },
+        {
+            "value": 1891093387.097,
+            "instrumentIsin": "IRO7SHOP0001",
+            "symbol": "وشمال"
+        },
+        {
+            "value": 1886311771.429,
+            "instrumentIsin": "IRO7TPOP0001",
+            "symbol": "تپولا"
+        },
+        {
+            "value": 1615129264.453,
+            "instrumentIsin": "IRO1BPAR0001",
+            "symbol": "وپارس"
+        },
+        {
+            "value": 1432017385.088,
+            "instrumentIsin": "IRO3ANIZ0001",
+            "symbol": "وآوا"
+        },
+        {
+            "value": 1227683769.879,
+            "instrumentIsin": "IRO7MILP0001",
+            "symbol": "بمیلا"
+        },
+        {
+            "value": 1169451094.715,
+            "instrumentIsin": "IRO1KOSR0001",
+            "symbol": "زکوثر"
+        },
+        {
+            "value": 1057030906.695,
+            "instrumentIsin": "IRO1NMOH0001",
+            "symbol": "خمحرکه"
+        },
+        {
+            "value": 1056563198.681,
+            "instrumentIsin": "IRO1VLMT0001",
+            "symbol": "ولملت"
+        },
+        {
+            "value": 1020575185.556,
+            "instrumentIsin": "IRO3GFRZ0001",
+            "symbol": "غفارس"
+        },
+        {
+            "value": 936769466.667,
+            "instrumentIsin": "IRO7AZRP0001",
+            "symbol": "ساذری"
+        },
+        {
+            "value": 935939336.508,
+            "instrumentIsin": "IRO7CEIP0001",
+            "symbol": "کارام"
+        },
+        {
+            "value": 853347332.183,
+            "instrumentIsin": "IRO7SREP0001",
+            "symbol": "اتکاسا"
+        },
+        {
+            "value": 836717341.451,
+            "instrumentIsin": "IRO1HDYE0001",
+            "symbol": "محتشم"
+        },
+        {
+            "value": 823320242.075,
+            "instrumentIsin": "IRO3ASKZ0001",
+            "symbol": "وملل"
+        },
+        {
+            "value": 821592900.52,
+            "instrumentIsin": "IRO7PGOP0001",
+            "symbol": "تفارس"
+        }
+    ],
+    "individualPerCapitas": [
+        {
+            "pageUrl": "/stock/IRO3CBBP0001",
+            "value": 5676518400,
+            "instrumentIsin": "IRO3CBBP0001",
+            "symbol": "سباقر"
+        },
+        {
+            "pageUrl": "/stock/IRO7CKHP0001",
+            "value": 3252634800,
+            "instrumentIsin": "IRO7CKHP0001",
+            "symbol": "وثخوز"
+        },
+        {
+            "pageUrl": "/stock/IRO7PKBP0001",
+            "value": 3155185637.5,
+            "instrumentIsin": "IRO7PKBP0001",
+            "symbol": "شکبیر"
+        },
+        {
+            "pageUrl": "/stock/IRO7GHUP0001",
+            "value": 3136787000,
+            "instrumentIsin": "IRO7GHUP0001",
+            "symbol": "قاروم"
+        },
+        {
+            "pageUrl": "/stock/IRO7NEOP0001",
+            "value": 3070416370.909,
+            "instrumentIsin": "IRO7NEOP0001",
+            "symbol": "چنوپا"
+        },
+        {
+            "pageUrl": "/stock/IRO7SHOP0001",
+            "value": 2548865000,
+            "instrumentIsin": "IRO7SHOP0001",
+            "symbol": "وشمال"
+        },
+        {
+            "pageUrl": "/stock/IRO1LIRZ0001",
+            "value": 2498813935.313,
+            "instrumentIsin": "IRO1LIRZ0001",
+            "symbol": "وایران"
+        },
+        {
+            "pageUrl": "/stock/IRO7MILP0001",
+            "value": 2321728594.286,
+            "instrumentIsin": "IRO7MILP0001",
+            "symbol": "بمیلا"
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAR0001",
+            "value": 2025010602.628,
+            "instrumentIsin": "IRO1BPAR0001",
+            "symbol": "وپارس"
+        },
+        {
+            "pageUrl": "/stock/IRO7TPOP0001",
+            "value": 1980627360,
+            "instrumentIsin": "IRO7TPOP0001",
+            "symbol": "تپولا"
+        },
+        {
+            "pageUrl": "/stock/IRO1SGAZ0001",
+            "value": -1591147876.765,
+            "instrumentIsin": "IRO1SGAZ0001",
+            "symbol": "کگاز"
+        },
+        {
+            "pageUrl": "/stock/IRO1SGOS0001",
+            "value": -1742178916.364,
+            "instrumentIsin": "IRO1SGOS0001",
+            "symbol": "ثامان"
+        },
+        {
+            "pageUrl": "/stock/IRO3TOIZ0001",
+            "value": -2082546854,
+            "instrumentIsin": "IRO3TOIZ0001",
+            "symbol": "وطوبی"
+        },
+        {
+            "pageUrl": "/stock/IRO3GIRZ0001",
+            "value": -2131121917.5,
+            "instrumentIsin": "IRO3GIRZ0001",
+            "symbol": "فغدیر"
+        },
+        {
+            "pageUrl": "/stock/IRO1ABDI0001",
+            "value": -2236956335,
+            "instrumentIsin": "IRO1ABDI0001",
+            "symbol": "دعبید"
+        },
+        {
+            "pageUrl": "/stock/IRO1LIRZ0001",
+            "value": -2273773890.481,
+            "instrumentIsin": "IRO1LIRZ0001",
+            "symbol": "وایران"
+        },
+        {
+            "pageUrl": "/stock/IRO3DSNZ0001",
+            "value": -2452167740,
+            "instrumentIsin": "IRO3DSNZ0001",
+            "symbol": "دسانکو"
+        },
+        {
+            "pageUrl": "/stock/IRO1POYA0001",
+            "value": -2631184566.29,
+            "instrumentIsin": "IRO1POYA0001",
+            "symbol": "بپویا"
+        },
+        {
+            "pageUrl": "/stock/IRO1SBAH0001",
+            "value": -2669461819.388,
+            "instrumentIsin": "IRO1SBAH0001",
+            "symbol": "وبهمن"
+        },
+        {
+            "pageUrl": "/stock/IRO3TASZ0001",
+            "value": -4438664662.5,
+            "instrumentIsin": "IRO3TASZ0001",
+            "symbol": "تپسی"
+        }
+    ],
+    "disclosureEvents": [
+        {
+            "pageUrl": "/stock/IRO7VHSP0001",
+            "symbol": "واحصا",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO7VHSP0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=uPsnKcfSGUIeG5yqjD8JGg%3d%3d&rt=2&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7VHSP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-02T12:51:59+03:30",
+            "isOpen": false,
+            "traceNo": 1315702
+        },
+        {
+            "pageUrl": "/stock/IRO1LAMI0001",
+            "symbol": "فلامی",
+            "title": "افشای اطلاعات بااهمیت - (توثیق یا فک رهن دارایی ها - گروه ب) منتهی به سال مالی 1404/06/31",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1LAMI0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=c2Qgyuh2OOObOOOb09zPnaOOObOOOEtRpw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1LAMI0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T12:43:08+03:30",
+            "isOpen": false,
+            "traceNo": 1315712
+        },
+        {
+            "pageUrl": "/stock/IRO7BZGP0001",
+            "symbol": "بازرگام",
+            "title": "افشای اطلاعات بااهمیت - (نقل و انتقال دارایی های ثابت شرکت - گروه الف) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "الف",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=4I5wnmuShQFkNfEYSQQQaQQQF3ZQ%3d%3d&rt=5&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7BZGP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-02T11:59:30+03:30",
+            "isOpen": false,
+            "traceNo": 1315837
+        },
+        {
+            "pageUrl": "/stock/IRO1GESF0001",
+            "symbol": "قصفها",
+            "title": "افشای اطلاعات بااهمیت - (افشای معاملات موضوع ماده 129 لایحه اصلاحی قانون تجارت یا سایر اشخاص وابسته - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1GESF0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=FxLSv98d5cyBwrtdAv5znw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1GESF0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T11:11:14+03:30",
+            "isOpen": false,
+            "traceNo": 1315698
+        },
+        {
+            "pageUrl": "/stock/IRO1TAMI0001",
+            "symbol": "کماسه",
+            "title": "افشای اطلاعات بااهمیت - (نتیجه نهایی دعوی له شرکت - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1TAMI0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fpyvv1KlWIHqOOObOOOtEDuDx4Kg%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1TAMI0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T11:05:41+03:30",
+            "isOpen": false,
+            "traceNo": 1315769
+        },
+        {
+            "pageUrl": "/stock/IRO1DADE0001",
+            "symbol": "مداران",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - عدم نتیجه موضوع افشای اطلاعات با کد پیگیری 1303097- گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1DADE0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Dl32ZSqiiV4B6cD8waECUQ%3d%3d&rt=5&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1DADE0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T11:01:07+03:30",
+            "isOpen": false,
+            "traceNo": 1315636
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAR0001",
+            "symbol": "وپارس",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Xeh4e5qotg5E21oe5WzoAw%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T10:21:19+03:30",
+            "isOpen": true,
+            "traceNo": 1315190
+        },
+        {
+            "pageUrl": "/stock/IRO1BEKA0001",
+            "symbol": "ثبهساز",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مناقصه - گروه ب) منتهی به سال مالی 1404/09/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BEKA0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OJFXR8NtrZ36l299TGoIuw%3d%3d&rt=1&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BEKA0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T10:18:48+03:30",
+            "isOpen": true,
+            "traceNo": 1315732
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAR0001",
+            "symbol": "وپارس",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=mngw9wklJECvICbFQKQQQaQQQYbQ%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T10:17:20+03:30",
+            "isOpen": true,
+            "traceNo": 1315193
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAR0001",
+            "symbol": "وپارس",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zVg4EbiC8WFS4yMeTzGdyg%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T10:14:09+03:30",
+            "isOpen": true,
+            "traceNo": 1315201
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAR0001",
+            "symbol": "وپارس",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=xToA6SyhHr7lzT9ne6LWRg%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T10:11:59+03:30",
+            "isOpen": true,
+            "traceNo": 1315196
+        },
+        {
+            "pageUrl": "/stock/IRO1TRIR0001",
+            "symbol": "تایرا",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - فروش عرصه و اعیان به همراه یک حلقه چاه به شرکت فرع- گروه ب) منتهی به سال مالی 1404/12/29(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1TRIR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=hrrZdkhp18zFqI9cPHs8oA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1TRIR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T09:35:20+03:30",
+            "isOpen": true,
+            "traceNo": 1315706
+        },
+        {
+            "pageUrl": "/stock/IRO7FVAP0001",
+            "symbol": "فوکا",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO7FVAP0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zsLuS22FjoJAPipi9QQQaQQQMrqw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7FVAP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-02T09:30:33+03:30",
+            "isOpen": true,
+            "traceNo": 1315640
+        },
+        {
+            "pageUrl": "/stock/IRO1PELC0001",
+            "symbol": "لپارس",
+            "title": "افشای اطلاعات بااهمیت - (تغییر سهامدار عمده - گروه الف) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "الف",
+            "icon": "/public/instruments/IRO1PELC0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fiGZsWY1p2pgQplIi0e9ZA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1PELC0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T09:10:02+03:30",
+            "isOpen": false,
+            "traceNo": 1315676
+        },
+        {
+            "pageUrl": "/stock/IRO1SHOY0001",
+            "symbol": "شوینده",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - نتایج برگزاری مزایده فروش سهام شرکت آلی شیمی قم- گروه ب) منتهی به سال مالی 1404/09/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1SHOY0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=GEgvrgT7nSt9ktnvJicpNA%3d%3d&rt=2&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1SHOY0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T09:01:28+03:30",
+            "isOpen": true,
+            "traceNo": 1315606
+        },
+        {
+            "pageUrl": "/stock/IRO7CEIP0001",
+            "symbol": "کارام",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مناقصه - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=c1zEGbY46bnGtsZF3qbQgA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7CEIP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-02T09:01:07+03:30",
+            "isOpen": true,
+            "traceNo": 1315642
+        },
+        {
+            "pageUrl": "/stock/IRO1PELC0001",
+            "symbol": "لپارس",
+            "title": "افشای اطلاعات بااهمیت - (تغییر سهامدار عمده - گروه الف) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+            "disclosureType": "الف",
+            "icon": "/public/instruments/IRO1PELC0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Oh45PqqSlwDHFM7anm06vA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1PELC0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T08:59:44+03:30",
+            "isOpen": false,
+            "traceNo": 1315647
+        },
+        {
+            "pageUrl": "/stock/IRO1SHOY0001",
+            "symbol": "شوینده",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1404/09/30(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1SHOY0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=CdaseRpMXcRts3CgPy22vg%3d%3d&rt=2&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1SHOY0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T08:46:22+03:30",
+            "isOpen": true,
+            "traceNo": 1315617
+        },
+        {
+            "pageUrl": "/stock/IRO3GIRZ0001",
+            "symbol": "فغدیر",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - ابلاغ برگ قطعی مالیات 1401- گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO3GIRZ0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=dGpxhkYm25Kvf5hBbBpqBQ%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO3GIRZ0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T08:28:59+03:30",
+            "isOpen": true,
+            "traceNo": 1315468
+        },
+        {
+            "pageUrl": "/stock/IRO1SHOY0001",
+            "symbol": "شوینده",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1404/09/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1SHOY0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RhNC3o6YnApyGtQeHZ2WbQ%3d%3d&rt=2&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1SHOY0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T08:27:12+03:30",
+            "isOpen": true,
+            "traceNo": 1315607
+        },
+        {
+            "pageUrl": "/stock/IRO7AZMP0001",
+            "symbol": "لازما",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - تسویه بدهی سند رهنی کارخانه آزمایش مرودشت- گروه ب) منتهی به سال مالی 1404/06/31",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO7AZMP0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=CcQiptgOOObOOOw5jNIQQQaQQQbUguFPOQ%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7AZMP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-02T08:17:40+03:30",
+            "isOpen": false,
+            "traceNo": 1315591
+        },
+        {
+            "pageUrl": "/stock/IRO1BTEJ0001",
+            "symbol": "وتجارت",
+            "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BTEJ0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vG2r5tupE0BBD1p6bMGL6w%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BTEJ0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-02T07:56:18+03:30",
+            "isOpen": false,
+            "traceNo": 1315589
+        },
+        {
+            "pageUrl": "/stock/IRO7KHEP0001",
+            "symbol": "خفولا",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از شرکت در مناقصه - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO7KHEP0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2H78llZmP2ifn1gE4TV7iw%3d%3d&rt=5&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO7KHEP0001",
+            "marketPositionColor": "yellow",
+            "marketPositionName": "بازار پایه زرد",
+            "publishTime": "2025-03-01T23:15:52+03:30",
+            "isOpen": true,
+            "traceNo": 1315583
+        },
+        {
+            "pageUrl": "/stock/IRO1DMOR0001",
+            "symbol": "غدشت",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - صورت های مالی شرکت فرعی- گروه ب) منتهی به سال مالی 1404/03/31",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1DMOR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HdkzPzvn3ojxPKWQrOUnNA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1DMOR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T19:39:40+03:30",
+            "isOpen": true,
+            "traceNo": 1313506
+        },
+        {
+            "pageUrl": "/stock/IRO1NOVN0001",
+            "symbol": "ونوین",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1NOVN0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=q1nGXQzwjSrY3rpsczkQSA%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1NOVN0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T17:26:58+03:30",
+            "isOpen": true,
+            "traceNo": 1315462
+        },
+        {
+            "pageUrl": "/stock/IRO1TRIR0001",
+            "symbol": "تایرا",
+            "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - فروش عرصه و اعیان بهمراه یک حلقه چاه به شرکت فرعی- گروه ب) منتهی به سال مالی 1404/12/29(اصلاحیه)",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1TRIR0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JbhtrI2O4ztlbcyRiuaK4g%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1TRIR0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T17:19:14+03:30",
+            "isOpen": true,
+            "traceNo": 1315507
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAS0001",
+            "symbol": "وپاسار",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAS0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ezbypNk0oujmWZdKKxDgGQ%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAS0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T16:59:17+03:30",
+            "isOpen": true,
+            "traceNo": 1315006
+        },
+        {
+            "pageUrl": "/stock/IRO1KRDN0001",
+            "symbol": "تکاردان",
+            "title": "افشای اطلاعات بااهمیت - (پذیرش تعهدات جدید - گروه ب) منتهی به سال مالی 1404/09/30",
+            "disclosureType": "ب",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=n5Rh3s5oQQQaQQQH5zB2KUbxGX0Q%3d%3d&rt=9&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1KRDN0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T16:55:21+03:30",
+            "isOpen": true,
+            "traceNo": 1315487
+        },
+        {
+            "pageUrl": "/stock/IRO1BPAS0001",
+            "symbol": "وپاسار",
+            "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "ب",
+            "icon": "/public/instruments/IRO1BPAS0001.jpg",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ky97Q09k8CZ6i2UxGCv3ng%3d%3d&rt=3&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO1BPAS0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T16:40:13+03:30",
+            "isOpen": true,
+            "traceNo": 1315497
+        },
+        {
+            "pageUrl": "/stock/IRO3GIRZ0001",
+            "symbol": "فغدیر",
+            "title": "افشای اطلاعات بااهمیت - (شروع مجدد فعالیت متوقف شده قبلی - گروه الف) منتهی به سال مالی 1403/12/30",
+            "disclosureType": "الف",
+            "icon": "/public/instruments/IRO3GIRZ0001.png",
+            "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QSFBEnZfIT2IVwiv3tTgfg%3d%3d&rt=0&let=11&ct=0&ft=-1",
+            "instrumentIsin": "IRO3GIRZ0001",
+            "marketPositionColor": "",
+            "publishTime": "2025-03-01T15:35:14+03:30",
+            "isOpen": true,
+            "traceNo": 1315442
+        }
+    ],
+    "upComingEvent": [
+        {
+            "isin": "IRO3PGLZ0001",
+            "symbol": "غگلستا",
+            "icon": "/public/instruments/IRO3PGLZ0001.png",
+            "sessionTime": "2025-03-02T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 11 ماهه منتهی به 1403/09/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOSgwArjJFd2PR1LiJxrJDg%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1DLGM0001",
+            "symbol": "دلقما",
+            "icon": "/public/instruments/IRO1DLGM0001.jpg",
+            "sessionTime": "2025-03-02T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RypQkSgPxuq5fjuD6UnfgA%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1SEPK0001",
+            "symbol": "سپ",
+            "icon": "/public/instruments/IRO1SEPK0001.png",
+            "sessionTime": "2025-03-02T13:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=xnqPKqhkWReCdARJNumjkg%3d%3d&rt=5&let=16&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO3TPCZ0001",
+            "symbol": "کزغال",
+            "icon": "/public/instruments/IRO3TPCZ0001.png",
+            "sessionTime": "2025-03-02T13:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=IdeDnLQQQaQQQ6YV8Npj7ukViJMg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1OS110001",
+            "symbol": "وسخراش",
+            "icon": "",
+            "sessionTime": "2025-03-03T11:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=lfayEabK2opKuQDgJHBZjg%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO7EFSP0001",
+            "symbol": "وفتخار",
+            "icon": "/public/instruments/IRO7EFSP0001.png",
+            "sessionTime": "2025-03-03T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQp8vKKBPCd7wqewMe5jJHw%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1TAMI0001",
+            "symbol": "کماسه",
+            "icon": "/public/instruments/IRO1TAMI0001.jpg",
+            "sessionTime": "2025-03-03T16:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=rTFqnmRjZAxzviIaJyr0bQ%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO7BDYZ0001",
+            "symbol": "دی",
+            "icon": "",
+            "sessionTime": "2025-03-04T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5FDuqt1hoJoObfkl909L7Q%3d%3d&rt=3&let=18&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO3PSFZ0001",
+            "symbol": "فنر",
+            "icon": "",
+            "sessionTime": "2025-03-04T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=yRwpk5UitEb0f6pQLt8suA%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1PASH0001",
+            "symbol": "پاکشو",
+            "icon": "/public/instruments/IRO1PASH0001.jpg",
+            "sessionTime": "2025-03-05T00:00:00Z",
+            "title": "زمان تشکیل جلسه هیئت مدیره درخصوص افزایش سرمایه",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Etzqa7vY9wJVQP8UUndTvQ%3d%3d&rt=0&let=23&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1AYEG0001",
+            "symbol": "پردیس",
+            "icon": "/public/instruments/IRO1AYEG0001.jpg",
+            "sessionTime": "2025-03-05T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=mOOObOOOCkWFEOOObOOOmEykyJxiOOObOOO2w4Lg%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7LOIP0001",
+            "symbol": "ولقمان",
+            "icon": "/public/instruments/IRO7LOIP0001.png",
+            "sessionTime": "2025-03-05T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=uKOOObOOOHecpM6iuBo6K4joqdnw%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1ZMYD0001",
+            "symbol": "خزامیا",
+            "icon": "/public/instruments/IRO1ZMYD0001.png",
+            "sessionTime": "2025-03-05T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KimeAOOObOOODj91BEQQQaQQQ6JELZQpSQ%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3BIPZ0001",
+            "symbol": "بپاس",
+            "icon": "/public/instruments/IRO3BIPZ0001.jpg",
+            "sessionTime": "2025-03-05T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQsy3obJnJn4OAEGq9liaxQ%3d%3d&rt=6&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3SHHZ0001",
+            "symbol": "غشهداب",
+            "icon": "/public/instruments/IRO3SHHZ0001.png",
+            "sessionTime": "2025-03-05T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=uaGWlN44bQQQaQQQAZV9ASyJU2kQ%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7LOIP0001",
+            "symbol": "ولقمان",
+            "icon": "/public/instruments/IRO7LOIP0001.png",
+            "sessionTime": "2025-03-05T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WtEPtgPo3ecWCWryBvNbkA%3d%3d&rt=2&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3NPMP0001",
+            "symbol": "غپونه",
+            "icon": "/public/instruments/IRO3NPMP0001.png",
+            "sessionTime": "2025-03-05T10:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MF6VaFILT3SOOObOOOGUsEdsYdOA%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1AZAB0001",
+            "symbol": "فاذر",
+            "icon": "/public/instruments/IRO1AZAB0001.png",
+            "sessionTime": "2025-03-05T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wj0HcuDwswWjkFwyx7S3XA%3d%3d&rt=5&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7BSHP0001",
+            "symbol": "وشهر",
+            "icon": "/public/instruments/IRO7BSHP0001.png",
+            "sessionTime": "2025-03-05T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQB3S2OI4aLjm6Nkk5Yowtw%3d%3d&rt=3&let=18&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO3GASZ0001",
+            "symbol": "قاسم",
+            "icon": "/public/instruments/IRO3GASZ0001.jpg",
+            "sessionTime": "2025-03-06T08:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=j9QQQaQQQP8mUPtXMzjmOOObOOOi2I9lSQ%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1BARZ0001",
+            "symbol": "پکرمان",
+            "icon": "/public/instruments/IRO1BARZ0001.jpg",
+            "sessionTime": "2025-03-06T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9UTTJdZmOOObOOO7MAKkfHbOunQg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1KARP0001",
+            "symbol": "وآفری",
+            "icon": "",
+            "sessionTime": "2025-03-06T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/12/29",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=duv4aC5S7KiW8AYZv8OqFA%3d%3d&rt=6&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3MNOZ0001",
+            "symbol": "غمینو",
+            "icon": "/public/instruments/IRO3MNOZ0001.png",
+            "sessionTime": "2025-03-06T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=R1AjXSNAlFUfZVaEv5E4Xg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1ASTC0001",
+            "symbol": "اسیاتک",
+            "icon": "/public/instruments/IRO1ASTC0001.png",
+            "sessionTime": "2025-03-06T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MhUCyIulyoTKGW94RVDgHA%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1TSRZ0001",
+            "symbol": "کرازی",
+            "icon": "/public/instruments/IRO1TSRZ0001.jpg",
+            "sessionTime": "2025-03-06T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=tHpGWxpXQQQaQQQjiFn0o7hT2b4g%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7NEOP0001",
+            "symbol": "چنوپا",
+            "icon": "/public/instruments/IRO7NEOP0001.png",
+            "sessionTime": "2025-03-06T10:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TlzHYWr6znxeAYG3ByrjUw%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO5MOMS0001",
+            "symbol": "مهرمام",
+            "icon": "",
+            "sessionTime": "2025-03-08T08:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=b8nQQQaQQQMQuO3N5Tn07wGxz5OA%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1RIIR0001",
+            "symbol": "خریخت",
+            "icon": "/public/instruments/IRO1RIIR0001.jpg",
+            "sessionTime": "2025-03-08T08:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOcrNyzXYz5fgWdOOObOOOqaTLpNQ%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1HTOK0001",
+            "symbol": "حتوکا",
+            "icon": "/public/instruments/IRO1HTOK0001.jpg",
+            "sessionTime": "2025-03-08T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=NitDnSqWPeQQQaQQQNYJUW6FQoKQ%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1PAKS0001",
+            "symbol": "شپاکسا",
+            "icon": "/public/instruments/IRO1PAKS0001.jpg",
+            "sessionTime": "2025-03-08T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MQQQaQQQ9pQRc4mfVgpQtjH055GA%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1SAMA0001",
+            "symbol": "فاما",
+            "icon": "/public/instruments/IRO1SAMA0001.jpg",
+            "sessionTime": "2025-03-08T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOeT4YlZOOObOOOX24SUCzjDrxHnA%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1SLMN0001",
+            "symbol": "غسالم",
+            "icon": "/public/instruments/IRO1SLMN0001.jpg",
+            "sessionTime": "2025-03-08T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=h0IG5Hwy7lXBB66wIeaakA%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3SBZZ0001",
+            "symbol": "سبزوا",
+            "icon": "/public/instruments/IRO3SBZZ0001.jpg",
+            "sessionTime": "2025-03-08T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/06/31",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=W1tZmLXkxfZr112DzbLtgg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1SEFH0001",
+            "symbol": "سصفها",
+            "icon": "/public/instruments/IRO1SEFH0001.jpg",
+            "sessionTime": "2025-03-08T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=BQkOOObOOOeV3kp2L3CoEtNiyIVQ%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3FTJZ0001",
+            "symbol": "بمولد",
+            "icon": "",
+            "sessionTime": "2025-03-08T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZFcghdcHmUgyP1yckE0Jcw%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3SBZZ0001",
+            "symbol": "سبزوا",
+            "icon": "/public/instruments/IRO3SBZZ0001.jpg",
+            "sessionTime": "2025-03-08T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه نوبت دوم دوره 12 ماهه منتهی به 1403/06/31",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JSe1S9uCj0uELfAFLBJodw%3d%3d&rt=0&let=52&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3SUGZ0001",
+            "symbol": "نیشکر",
+            "icon": "",
+            "sessionTime": "2025-03-08T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=0JWtv52efamMsPgwImJ4uA%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1NORI0001",
+            "symbol": "نوری",
+            "icon": "/public/instruments/IRO1NORI0001.jpg",
+            "sessionTime": "2025-03-08T11:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/12/29",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wNhme7YGBo0udEohdwub8A%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1NASI0001",
+            "symbol": "کفرا",
+            "icon": "/public/instruments/IRO1NASI0001.jpg",
+            "sessionTime": "2025-03-08T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3ZKmdcwzVDzrKUxV52riPg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3PSRZ0001",
+            "symbol": "درازی",
+            "icon": "/public/instruments/IRO3PSRZ0001.png",
+            "sessionTime": "2025-03-08T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OHBJROtQQQaQQQ2dzi5TVYPfoH0A%3d%3d&rt=5&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3YZTZ0001",
+            "symbol": "پیزد",
+            "icon": "/public/instruments/IRO3YZTZ0001.png",
+            "sessionTime": "2025-03-08T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WBa7A1B1FttgTQQQaQQQJXufUZfA%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1LPRS0001",
+            "symbol": "ولپارس",
+            "icon": "/public/instruments/IRO1LPRS0001.png",
+            "sessionTime": "2025-03-09T08:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/10/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vQQQaQQQNp3mgiOXHwXWLL1YZYZA%3d%3d&rt=4&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1FOLD0001",
+            "symbol": "فولاد",
+            "icon": "/public/instruments/IRO1FOLD0001.jpg",
+            "sessionTime": "2025-03-09T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vzq6N6HXn5JdTX7R4K0d6A%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3AFRZ0001",
+            "symbol": "افرا",
+            "icon": "/public/instruments/IRO3AFRZ0001.jpg",
+            "sessionTime": "2025-03-09T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=iesZfi4h1s2do499xBoWBg%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1DRKH0001",
+            "symbol": "پدرخش",
+            "icon": "/public/instruments/IRO1DRKH0001.png",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zGI9vL1cAcQCcqDOY2Ciww%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1FKAS0001",
+            "symbol": "فخاس",
+            "icon": "/public/instruments/IRO1FKAS0001.jpg",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RphWUOYlwrWqvlOJfjmPWA%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1OS290001",
+            "symbol": "وسهمدا",
+            "icon": "",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=FQQQaQQQOOObOOOjWJclLVN8YN8GQdmnPA%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1SFKZ0001",
+            "symbol": "سفارس",
+            "icon": "/public/instruments/IRO1SFKZ0001.jpg",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/02/31",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=26TO5OOObOOOAdWUYa6QQQaQQQaKUBgBBw%3d%3d&rt=2&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1SHKR0001",
+            "symbol": "قشکر",
+            "icon": "/public/instruments/IRO1SHKR0001.jpg",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=aPolFOzQ7pOmfGSJ1aiHWg%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7SREP0001",
+            "symbol": "اتکاسا",
+            "icon": "/public/instruments/IRO7SREP0001.png",
+            "sessionTime": "2025-03-09T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2YgqfW6Suh7zuvK5IYlHMA%3d%3d&rt=6&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1FIBR0001",
+            "symbol": "چفیبر",
+            "icon": "/public/instruments/IRO1FIBR0001.png",
+            "sessionTime": "2025-03-09T11:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XnocHUj4YC3xrE3naqTYqA%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1OS290001",
+            "symbol": "وسهمدا",
+            "icon": "",
+            "sessionTime": "2025-03-09T11:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/06/31",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zkOv3wPMpUh9OOObOOOxkeywAXYw%3d%3d&rt=2&let=18&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1SHSI0001",
+            "symbol": "شسینا",
+            "icon": "/public/instruments/IRO1SHSI0001.jpg",
+            "sessionTime": "2025-03-09T15:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=b7r7Vf9tch3sdcNdT4k9Fg%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1GTSH0001",
+            "symbol": "شگل",
+            "icon": "/public/instruments/IRO1GTSH0001.jpg",
+            "sessionTime": "2025-03-10T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JkzNCm7aZeyTfPXlivlYQQQaQQQw%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1LTOS0001",
+            "symbol": "لوتوس",
+            "icon": "/public/instruments/IRO1LTOS0001.png",
+            "sessionTime": "2025-03-10T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/10/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XOA41Cqf7Jkt5QzpulxHPw%3d%3d&rt=9&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1BALI0001",
+            "symbol": "وبوعلی",
+            "icon": "/public/instruments/IRO1BALI0001.jpg",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/11/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=j4GwYDrzg8A7a1ona4nxQg%3d%3d&rt=2&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1LTOS0001",
+            "symbol": "لوتوس",
+            "icon": "/public/instruments/IRO1LTOS0001.png",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1404/10/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=coTSosGRo0CQQQaQQQaXTcf0D8OOObOOOw%3d%3d&rt=9&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1OS270001",
+            "symbol": "وسمرکز",
+            "icon": "",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=aueOOObOOOJjIVuKZwgHylHYu87w%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1PELC0001",
+            "symbol": "لپارس",
+            "icon": "/public/instruments/IRO1PELC0001.jpg",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=K5R5mDLRAOOObOOOUmOB4Le6h7LQ%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO3ETKZ0001",
+            "symbol": "اتکای",
+            "icon": "/public/instruments/IRO3ETKZ0001.png",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vxV0iCgYr0IlmanVPfMzAw%3d%3d&rt=6&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3SUGZ0001",
+            "symbol": "نیشکر",
+            "icon": "",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gxx5513R1rKaWtVOOObOOOEPbx4A%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7IFMP0001",
+            "symbol": "ومشان",
+            "icon": "/public/instruments/IRO7IFMP0001.png",
+            "sessionTime": "2025-03-10T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 7 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=N11XVojOOObOOOdWX4htQjOOObOOOAYtEA%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1DOSE0001",
+            "symbol": "داسوه",
+            "icon": "/public/instruments/IRO1DOSE0001.jpg",
+            "sessionTime": "2025-03-10T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nlyjZ65wrujuyg9uhZuTIg%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1NOVN0001",
+            "symbol": "ونوین",
+            "icon": "/public/instruments/IRO1NOVN0001.jpg",
+            "sessionTime": "2025-03-10T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Yd3ykXF3Okdtph73WuZAHg%3d%3d&rt=3&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1ABDI0001",
+            "symbol": "دعبید",
+            "icon": "/public/instruments/IRO1ABDI0001.jpg",
+            "sessionTime": "2025-03-10T14:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=A2ul5anxenZEqkXH6Zkrkw%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1HWEB0001",
+            "symbol": "های وب",
+            "icon": "/public/instruments/IRO1HWEB0001.png",
+            "sessionTime": "2025-03-11T08:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZEtaLGel4QQQaQQQ5ZOOObOOOChptWiwSg%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3ASAZ0001",
+            "symbol": "حآسا",
+            "icon": "/public/instruments/IRO3ASAZ0001.png",
+            "sessionTime": "2025-03-11T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=qQQQaQQQMkuZujL3n3j3OSVNaRWQ%3d%3d&rt=5&let=18&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1OS150001",
+            "symbol": "وسیستا",
+            "icon": "",
+            "sessionTime": "2025-03-11T10:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=DJRbgnz0xvURXu1j2OOObOOOT1OOObOOOg%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO1APPE0001",
+            "symbol": "آپ",
+            "icon": "/public/instruments/IRO1APPE0001.png",
+            "sessionTime": "2025-03-11T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=DLMOtknQoMNMfw9baotEZw%3d%3d&rt=5&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1SIMS0001",
+            "symbol": "سشمال",
+            "icon": "/public/instruments/IRO1SIMS0001.jpg",
+            "sessionTime": "2025-03-11T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TtDXnZaWeSkNOeiDAZjQQQaQQQYw%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3TPSZ0001",
+            "symbol": "شتوکا",
+            "icon": "/public/instruments/IRO3TPSZ0001.png",
+            "sessionTime": "2025-03-12T00:00:00Z",
+            "title": "زمان تشکیل جلسه هیئت مدیره درخصوص افزایش سرمایه",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=B1nop3P99o4eaN5ZOOObOOOzOOObOOOYqg%3d%3d&rt=0&let=23&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO3BHPZ0001",
+            "symbol": "بهپاک",
+            "icon": "/public/instruments/IRO3BHPZ0001.png",
+            "sessionTime": "2025-03-12T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=a9kY8rQwp14M41Bh4QQQaQQQaMBg%3d%3d&rt=0&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1OS030001",
+            "symbol": "وساربیل",
+            "icon": "",
+            "sessionTime": "2025-03-12T12:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=0287ruGVa2X2LQwGtIz0lw%3d%3d&rt=2&let=17&ct=0&ft=-1",
+            "isOpen": false
+        },
+        {
+            "isin": "IRO3TOIZ0001",
+            "symbol": "وطوبی",
+            "icon": "/public/instruments/IRO3TOIZ0001.png",
+            "sessionTime": "2025-03-12T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQjyhqG90OOObOOOLJOUsOOObOOOG5lmy8g%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7BEGP0001",
+            "symbol": "کهرام",
+            "icon": "/public/instruments/IRO7BEGP0001.jpg",
+            "sessionTime": "2025-03-12T14:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3Z2qzQQQaQQQMTMc1B4eQQQaQQQDi86ayQ%3d%3d&rt=0&let=17&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO7PYAP0001",
+            "symbol": "لپیام",
+            "icon": "/public/instruments/IRO7PYAP0001.png",
+            "sessionTime": "2025-03-16T08:30:00Z",
+            "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره 12 ماهه منتهی به 1403/09/30(اصلاحیه)",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fwK2vUVp0PgPjVUnbTeuEQ%3d%3d&rt=2&let=16&ct=0&ft=-1",
+            "isOpen": true
+        },
+        {
+            "isin": "IRO1NSAZ0001",
+            "symbol": "کاذر",
+            "icon": "/public/instruments/IRO1NSAZ0001.jpg",
+            "sessionTime": "2025-03-16T09:00:00Z",
+            "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره 12 ماهه منتهی به 1403/12/30",
+            "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=xAlqh4CLlzZDkzycOgkeow%3d%3d&rt=0&let=18&ct=0&ft=-1",
+            "isOpen": true
+        }
+    ]
+}
+  }

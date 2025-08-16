@@ -1,0 +1,28 @@
+.mainHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-right: 2px;
+  .name {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 0 0.624rem;
+  }
+  .sortIcon {
+    padding-left: 0.25rem;
+
+    svg {
+      vertical-align: middle;
+      //color: $primary500;
+    }
+  }
+  .searchWrapper {
+    width: 200px;
+    opacity: 1;
+    background-color: var(--bg);
+    :global(.suffix) {
+      opacity: 1;
+    }
+  }
+}

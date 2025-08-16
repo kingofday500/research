@@ -1,0 +1,24 @@
+#myNote-modal {
+    .modal-content {
+      overflow: unset;
+    }
+    .modal-body {
+      max-width: 415px;
+      border-radius: 6px  4px 0 0;
+    }
+  
+    .delete-footer {
+      display: flex;
+      gap: 8px;
+      button {
+        min-width: 4.5625rem;
+      }
+    }
+    @media (max-width: variables.$xl) {
+      .footer { 
+        button {
+          width: 100%;
+        }
+      }
+    }
+  }

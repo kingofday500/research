@@ -1,0 +1,207 @@
+@use '../../shared/variables';
+.asset-composition {
+  .container_chart_and_filter {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .top-actions {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-self: flex-start;
+    gap: 1rem;
+    :global {
+      .switch {
+        justify-content: flex-start;
+        flex-flow: row-reverse;
+        align-items: center;
+        gap: 0.625rem;
+
+        .switch-labels {
+          span {
+            font-size: 0.8125rem;
+          }
+        }
+      }
+    }
+  }
+
+  .asset-table {
+    display: flex;
+    // width: 100%;
+
+    .list {
+      min-width: 20%;
+      overflow-y: hidden;
+      flex: 0;
+
+      @media only screen and (max-width: variables.$md) {
+        flex: auto;
+        overflow: visible;
+        min-width: 40%;
+      }
+
+      li {
+        align-items: center;
+        min-height: 48px;
+        border-bottom: none;
+        border-top: solid 1px var(--border);
+        color: var(--text);
+        white-space: nowrap;
+
+        span {
+          font-weight: 400;
+          white-space: nowrap;
+        }
+
+        &:first-child {
+          min-height: 59px;
+          border-bottom: none;
+          border-top: none;
+        }
+
+        &:last-child {
+          border-bottom: solid 1px var(--border);
+        }
+      }
+    }
+
+    .funds-wrapper {
+      display: flex;
+      flex: auto;
+
+      &::-webkit-scrollbar {
+        height: 0.1875rem;
+      }
+
+      .funds-container {
+        flex: 1 1;
+
+        .title {
+          padding: 8px 16px;
+          height: 59px;
+          font-size: 0.8125rem;
+          font-weight: 700;
+          line-height: 22.5px;
+          margin-left: 4px;
+          white-space: nowrap;
+          text-overflow: ellipsis;
+          display: block;
+          text-align: center;
+          position: relative;
+          cursor: pointer;
+          user-select: none;
+
+          &.index-1 {
+            border-top: solid 3px var(--purple);
+          }
+
+          &.index-2 {
+            border-top: solid 3px var(--turquise);
+          }
+
+          &.index-3 {
+            border-top: solid 3px var(--orange);
+          }
+
+          &.index-4 {
+            border-top: solid 3px var(--blue);
+          }
+
+          &.index-5 {
+            border-top: solid 3px var(--red);
+          }
+
+          .to {
+            font-weight: 400;
+            font-size: 0.8125rem;
+          }
+        }
+
+        ul {
+          &.bubble {
+            li {
+              justify-content: center;
+            }
+          }
+
+          li {
+            border-top: solid 1px var(--border);
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+
+            .circle-shape {
+              border-radius: 100px;
+              width: 32px;
+              height: 32px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+              span {
+                background-color: var(--pics);
+                display: inline-block;
+                border-radius: 100px;
+                cursor: pointer;
+                min-width: 5%;
+                min-height: 5%;
+                position: relative;
+
+                &.empty {
+                  min-width: auto;
+                  min-height: auto;
+                }
+              }
+
+              .color-1 {
+                &:hover {
+                  background-color: var(--purple);
+                }
+              }
+
+              .color-2 {
+                &:hover {
+                  background-color: var(--turquise);
+                }
+              }
+
+              .color-3 {
+                &:hover {
+                  background-color: var(--orange);
+                }
+              }
+
+              .color-4 {
+                &:hover {
+                  background-color: var(--blue);
+                }
+              }
+
+              .color-5 {
+                &:hover {
+                  background-color: var(--red);
+                }
+              }
+            }
+
+            &:last-child {
+              border-bottom: solid 1px var(--border);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .date-range {
+    .input-group {
+      &:first-child {
+        display: none;
+      }
+    }
+  }
+}

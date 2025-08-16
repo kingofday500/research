@@ -1,0 +1,200 @@
+@use '../../shared/variables';
+@use '../../shared/instrument-status-bg-color' as mixins; // Adjust the path based on your directory structure
+
+#price-history-chart {
+
+  .highcharts-xaxis-labels,
+  .highcharts-yaxis-labels {
+    text {
+      fill: white !important;
+    }
+  }
+}
+
+.wrapper {
+  color: var(--textBtn);
+  @import "../../shared/range-button-highChart";
+
+  &.green-back {
+    @include mixins.modal-background(var(--green));
+    @include mixins.shared-modal-styles;
+  }
+
+  &.red-back {
+    @include mixins.modal-background(var(--red));
+    @include mixins.shared-modal-styles;
+  }
+
+  &.gray-back {
+    @include mixins.modal-background(var(--disabledBorder));
+    @include mixins.shared-modal-styles;
+  }
+
+  .head_info {
+    display: flex;
+    gap: 0.625rem;
+    margin: 0;
+
+    .icon_wrapper {
+      padding-top: 0.25rem;
+    }
+
+    .names {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 0.625rem;
+
+      a {
+        text-decoration: none;
+        color: var(--bg);
+        font-weight: 700;
+        font-size: 1.5rem;
+        line-height: 32px;
+      }
+
+      small {
+        display: inline-flex;
+        gap: 0.625rem;
+        font-weight: 400;
+        font-size: 0.8125rem;
+        line-height: 21px;
+        opacity: 0.75;
+      }
+    }
+  }
+
+  .content_header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .values {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      white-space: nowrap;
+
+      .grid_values_item {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+      }
+
+      .manage-number-separation_currency {
+        font-size: 0.8125rem;
+        font-weight: 400;
+      }
+
+      .value_item_by_label {
+        display: inline-flex;
+        flex-direction: column;
+        gap: 0.25rem;
+
+        .wrapper_values {
+          display: flex;
+          align-items: flex-end;
+          gap: 0.5rem;
+        }
+
+        >label {
+          font-weight: 400;
+          line-height: 21px;
+        }
+
+        .value {
+          font-weight: 700;
+          font-size: 1.5rem;
+          line-height: 32px;
+        }
+      }
+    }
+
+    .dueDate {
+      display: inline-flex;
+      gap: .5rem;
+
+      .dueDateDays {
+        font-weight: 400 !important;
+        font-size: 12px !important;
+      }
+    }
+  }
+
+  .container_chart {
+    flex: 1;
+    overflow: hidden;
+  }
+
+  .navigate_technicalpage_btn {
+    width: auto;
+    padding: 1rem;
+    color: var(--textBtn);
+
+    &:hover,
+    &:focus {
+      background-color: unset;
+    }
+  }
+
+  :global {
+    .modal-body {
+
+      .highcharts-xaxis-labels,
+      .highcharts-yaxis-labels {
+        text {
+          fill: white !important;
+        }
+      }
+
+      .modal-content {
+        display: flex;
+        flex-direction: column;
+        gap: 3.75rem;
+        color: var(--bg);
+        padding: 0.625rem 2.5rem;
+        height: 100%;
+
+        @media (max-width: variables.$xl) {
+          padding: 0.625rem;
+          gap: 1.5rem;
+        }
+      }
+    }
+
+    .highcharts-text-outline {
+      stroke: transparent;
+      fill: transparent;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    .values {
+      justify-content: space-between;
+      gap: 1rem;
+
+      .grid_values_item {
+        width: 100%;
+        justify-content: space-between;
+
+        .value_item_by_label {
+          flex: 1;
+        }
+      }
+
+      .closing_price:last-child {
+        align-self: flex-end;
+      }
+    }
+
+    .navigate_technicalpage_btn {
+      width: 100%;
+    }
+  }
+}

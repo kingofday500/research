@@ -1,0 +1,63 @@
+@use '../shared/variables';
+
+.screenerBanner {
+  // margin-bottom: 1.875rem;
+  position: relative;
+  display: flex;
+  padding: 24px 36px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  border-radius: 24px 24px 0px 24px;
+  border: 1px solid var(--blue);
+  background: var(--hover);
+  z-index: 1;
+  background-image: url('/img/pattern-cube.avif');
+  &::after{
+    content: " ";
+    position: absolute;
+    inset: 0;
+    border-radius: 24px 24px 0px 24px;
+    z-index: -1;
+    background: linear-gradient(270.05deg, var(--hover) 3%, transparent 82.2%);
+  }
+
+  .screenerBannerLabel {
+    gap: 1.5rem;
+
+    .headerBanner {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      @media(max-width: variables.$xl) {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 0.25rem;
+      }
+    }
+
+    p {
+      font-weight: 600;
+      margin: 0;
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+
+    display: flex;
+    flex-direction: column;
+    background-repeat: repeat;
+    align-items: center;
+    text-align: center;
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+    .screenerBannerLabel {
+      flex-direction: column;
+
+      .screenerBannerLabelImage {
+        display: none;
+      }
+    }
+  }
+}

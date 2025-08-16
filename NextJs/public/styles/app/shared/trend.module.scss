@@ -1,0 +1,144 @@
+@use 'variables';
+
+.trend_mobile,
+.trend_desktop {
+  :global {
+    .select-control {
+      min-width: 9.625rem;
+    }
+    .range-buttons {
+      @media only screen and (max-width: variables.$md) {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    .chart-filter {
+      margin-top: 1.25rem;
+
+      > div {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+      }
+
+      .range-buttons-wrapper {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+
+        @media (max-width: variables.$lg) {
+          justify-content: center;
+        }
+      }
+    }
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+
+      @media only screen and (max-width: variables.$md) {
+        margin-top: 0.625rem;
+      }
+
+      .hx {
+        font-style: normal;
+        font-weight: 700;
+        font-size: 0.875rem;
+        display: inline-flex;
+        gap: 0.25rem;
+        align-items: center;
+        &.select-hx {
+          font-size: inherit;
+        }
+      }
+
+      .toggle {
+        label {
+          margin-right: 0.25rem;
+        }
+      }
+    }
+
+    #nav-cancellation-statistical-diff,
+    #bubble-price-trend {
+      .chart-wrapper {
+        height: 220px;
+        margin-bottom: 1.25rem;
+      }
+      .wrapper_legend {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 20px;
+      }
+
+      .toggle {
+        display: flex;
+      }
+    }
+
+    #asset-process {
+      .dates-range {
+        display: flex;
+        align-items: center;
+        margin-top: 0.625rem;
+
+        .lbl {
+          padding-left: 0.625rem;
+
+          &:not(:first-child) {
+            padding-right: 0.625rem;
+          }
+        }
+
+        input {
+          max-width: 200px;
+        }
+      }
+    }
+
+    #profit-sharing {
+      :global {
+        .highcharts-axis-labels.highcharts-xaxis-labels {
+          direction: ltr;
+        }
+      }
+      .select-options {
+        height: auto;
+      }
+
+      .title {
+        display: flex;
+        justify-content: space-between;
+
+        .selector {
+          display: flex;
+          align-items: center;
+          gap: 1rem;
+        }
+      }
+    }
+  }
+}
+.trend_mobile {
+  display: none;
+  visibility: hidden;
+}
+@media only screen and (max-width: variables.$xl) {
+  .trend_mobile {
+    display: inline-block;
+  }
+  .trend_desktop {
+    display: none;
+    :global {
+      .type,
+      .select-hx,
+      .select-control {
+        width: 100%;
+      }
+    }
+  }
+}

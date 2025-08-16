@@ -1,0 +1,124 @@
+@use '../../shared/variables';
+ .introduction_landing {
+    background-color: var(--disabledBg);
+    padding: 1.25rem 3.75rem;
+    min-height: calc(100vh - 4.0625rem);
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    .details {
+      gap: 1.5625rem;
+      text-align: right;
+      display: flex !important;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    .main_img  {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .title,
+    .search {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .title {
+      gap: 0.5rem;
+
+      h1 {
+        color: var(--pics);
+        font-size: 1.125rem;
+        font-weight: 700;
+      }
+
+      h2 {
+        font-size: 5rem;
+        font-weight: 900;
+        background: linear-gradient(
+          270deg,
+          #f7525f 0.11%,
+          #323e54 50.63%,
+          #00a97f 100.11%
+        );
+        mix-blend-mode: difference;
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    }
+
+    .search {
+      gap: 0.75rem;
+
+      a {
+        color: var(--blue);
+        text-decoration: unset;
+      }
+    }
+
+    $base: 0.3rem;
+
+    .container_chevron {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: var(--bg);
+      border-radius: 6.25rem;
+      height: 1.25rem;
+      width: min-content;
+      margin: 0 auto;
+      padding: 1.25rem 0rem;
+      cursor: pointer;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,
+      100% {
+        transform: translateY(0rem);
+      }
+
+      50% {
+        transform: translateY(-1.25rem);
+      }
+    }
+
+    @media (max-width: variables.$md) {
+      padding: 0 1.25rem 1.5rem 1.25rem;
+
+      .search {
+        width: 100%;
+      }
+
+      .row_wrapper {
+        flex-direction: column-reverse;
+        justify-content: center;
+      }
+
+      .title {
+        h1 {
+          text-align: center;
+        }
+
+        h2 {
+          white-space: nowrap;
+          font-size: 3.125rem;
+          text-align: center;
+        }
+      }
+      .main_img img {
+          width: 13.4375rem;
+          height: 13.125rem;
+          display: flex !important;
+          justify-content: center;
+          align-items: center;
+      }
+
+      .search a {
+        text-align: center;
+      }
+    }
+  }

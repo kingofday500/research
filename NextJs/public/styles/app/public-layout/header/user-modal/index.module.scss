@@ -1,0 +1,100 @@
+@mixin action {
+  .action {
+    width: 100%;
+    justify-content: space-between;
+    padding: 8px 0;
+    .iconWrapper {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      .icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 6px;
+        width: 34px;
+        height: 34px;
+      }
+    }
+  }
+}
+.modal {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 68px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+    background-color: var(--bg);
+  }
+  :global(.modal-content) {
+    margin-top: 0 !important;
+    padding: 0 !important;
+    max-height: 100%!important;
+  }
+  :global(.modal-body) {
+    background-color: var(--hover);
+  }
+}
+.logedInUserModal {
+  list-style: none;
+  margin-bottom: -20px;
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 20px 0;
+  }
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 1.25rem;
+    margin: 0 8px;
+    background-color: var(--bg);
+    padding: 12px;
+    border-radius: 8px;
+    @include action;
+    .notesBtn {
+      .icon {
+        background-color: var(--purple);
+      }
+    }
+    .themeBtn {
+      .icon {
+        background-color: var(--text);
+      }
+    }
+    .divider {
+      height: 1px;
+      width: 100%;
+      background-color: var(--border);
+    }
+  }
+  .socials {
+    text-align: center;
+    padding: 38px 0;
+  }
+  .logout {
+    background-color: var(--bg);
+    padding: 12px;
+    margin: 0 8px;
+    border-radius: 8px;
+    @include action;
+    .logoutBtn {
+      color: var(--red);
+      .icon {
+        background-color: var(--red);
+      }
+    }
+  }
+  .version {
+    text-align: center;
+    padding: 20px 0;
+    color: var(--gray);
+  }
+}
+.notLogedInUserModal {
+}

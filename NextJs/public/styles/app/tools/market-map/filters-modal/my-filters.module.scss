@@ -1,0 +1,51 @@
+@use "../../variables";
+#myFilters {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 240px;
+
+    .filtersControl {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+
+        label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        :global(.select-control) {
+            width: 220px;
+        }
+        :global(.filter-tags) {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+          }
+    }
+
+    .btnSave {
+        color: var(--blue);
+        font-size: .8125rem;
+
+        svg {
+            color: var(--blue);
+        }
+
+        &:hover {
+            color: var(--blueHover);
+
+            svg {
+                color: var(--blueHover);
+            }
+        }
+    }
+    @media(max-width:variables.$xl){
+        display: none;
+
+    }
+}

@@ -1,0 +1,10 @@
+.locked_status {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  padding: 3px;
+  border-radius: 3px;
+  svg {
+    border-radius: unset !important;
+  }
+}

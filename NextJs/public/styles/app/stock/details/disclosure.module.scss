@@ -1,0 +1,7 @@
+.wrapper {
+  overflow: auto;
+  :global {
+    @import './custom-style-table';
+  }
+}
+

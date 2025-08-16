@@ -1,0 +1,41 @@
+.strategy-types {
+    max-width: 1081px;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.75rem;
+    gap: 40px;
+
+    .str-type {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        width: 260.33px;
+        height: 174px;
+
+        figure {
+            margin: 0;
+            padding: 0.5rem;
+            border-radius: 0.75rem;
+            width: 200px;
+            height: 200px;
+            text-align: center;
+
+            figcaption {
+                text-align: center;
+                font-size: 1rem;
+                font-style: normal;
+                font-weight: 700;
+            }
+
+            &:hover {
+                background-color: var(--hover);
+                color: var(--blue);
+            }
+        }
+    }
+}

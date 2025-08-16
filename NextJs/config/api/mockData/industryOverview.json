@@ -1,0 +1,472 @@
+{
+  "isSuccess": true,
+  "errorMessage": "",
+  "data": {
+    "effectOnIndex": [
+      {
+        "type": "stock",
+        "industry": "خودرو",
+        "effect": 2319.04,
+        "value": 123456,
+        "changeValue": 2319.04,
+        "changePercent": 4.99,
+        "shareCount": 30,
+        "positiveShareCount": 21,
+        "negativeShareCount": 9
+      },
+      {
+        "type": "stock",
+        "industry": "شیمیایی",
+        "effect": 233.03,
+        "value": 123456,
+        "changeValue": 233.06,
+        "changePercent": 4.99,
+        "shareCount": 36,
+        "positiveShareCount": 18,
+        "negativeShareCount": 8
+      },
+      {
+        "type": "stock",
+        "industry": "فلزات اساسی",
+        "effect": 461.29,
+        "value": 123456,
+        "changeValue": 461.29,
+        "changePercent": -4.99,
+        "shareCount": 17,
+        "positiveShareCount": 2,
+        "negativeShareCount": 15
+      },
+      {
+        "type": "stock",
+        "industry": "فرآورده‌های نفتی",
+        "effect": -2987.17,
+        "value": 123456,
+        "changeValue": -2987.17,
+        "changePercent": 4.99,
+        "shareCount": 33,
+        "positiveShareCount": 28,
+        "negativeShareCount": 5
+      },
+      {
+        "type": "stock",
+        "industry": "سیمان",
+        "effect": -1098.51,
+        "value": 123456,
+        "changeValue": -1098.51,
+        "changePercent": 4.99,
+        "shareCount": 16,
+        "positiveShareCount": 13,
+        "negativeShareCount": 3
+      }
+    ],
+    "cashFlow": [
+      {
+        "date": "2022-09-23T05:00:00.000Z",
+        "value": 210000000
+      },
+      {
+        "date": "2022-09-23T06:00:00.000Z",
+        "value": 230000000
+      },
+      {
+        "date": "2022-09-23T07:00:00.000Z",
+        "value": 250000000
+      },
+      {
+        "date": "2022-09-23T08:00:00.000Z",
+        "value": 220000000
+      },
+      {
+        "date": "2022-09-23T09:00:00.000Z",
+        "value": 180000000
+      },
+      {
+        "date": "2022-09-23T10:00:00.000Z",
+        "value": 170000000
+      },
+      {
+        "date": "2022-09-23T11:00:00.000Z",
+        "value": 250000000
+      },
+      {
+        "date": "2022-09-23T12:00:00.000Z",
+        "value": 150000000
+      },
+      {
+        "date": "2022-09-23T13:00:00.000Z",
+        "value": 190000000
+      },
+      {
+        "date": "2022-09-23T14:00:00.000Z",
+        "value": 130000000
+      },
+      {
+        "date": "2022-09-23T15:00:00.000Z",
+        "value": 80000000
+      },
+      {
+        "date": "2022-09-23T16:00:00.000Z",
+        "value": 20000000
+      },
+      {
+        "date": "2022-09-23T17:00:00.000Z",
+        "value": 10000000
+      },
+      {
+        "date": "2022-09-23T18:00:00.000Z",
+        "value": 0
+      },
+      {
+        "date": "2022-09-23T19:00:00.000Z",
+        "value": -20000000
+      },
+      {
+        "date": "2022-09-23T20:00:00.000Z",
+        "value": -50000000
+      },
+      {
+        "date": "2022-09-23T21:00:00.000Z",
+        "value": -80000000
+      },
+      {
+        "date": "2022-09-23T22:00:00.000Z",
+        "value": -10000000
+      },
+      {
+        "date": "2022-09-23T23:00:00.000Z",
+        "value": -30000000
+      },
+      {
+        "date": "2022-09-23T24:00:00.000Z",
+        "value": -100000000
+      },
+      {
+        "date": "2022-09-24T01:00:00.000Z",
+        "value": -200000000
+      }
+    ],
+    "lastCashFlow": 123456789,
+    "incomingCashFlow": [
+      {
+        "industryName": "خودرو",
+        "netFlow": 123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "فلزات اساسی",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "سیمان",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "شیمیایی",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "انبوه سازی و مستغلات",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "انبوه سازی و مستغلات",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "فراورده‌های نفتی",
+        "netFlow": 123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      }
+    ],
+    "outgoingCashFlow": [
+      {
+        "industryName": "خودرو",
+        "netFlow": -123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "فلزات اساسی",
+        "netFlow": -123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "سیمان",
+        "netFlow": -123456000000,
+        "percent": -4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "شیمیایی",
+        "netFlow": -123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "انبوه سازی و مستغلات",
+        "netFlow": -123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "انبوه سازی و مستغلات",
+        "netFlow": -123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      },
+      {
+        "industryName": "فراورده‌های نفتی",
+        "netFlow": -123456000000,
+        "percent": 4.51,
+        "fundType": null,
+        "icon": null,
+        "symbol": null,
+        "totalPrice": null,
+        "type": "industry"
+      }
+    ],
+    "bestReturn": [
+      {
+        "type": "mostIncrease",
+        "industry": "خودرو",
+        "dayPercent": 4.99,
+        "monthReturn": 4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostIncrease",
+        "industry": "شیمیایی",
+        "dayPercent": 4.99,
+        "monthReturn": -4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostIncrease",
+        "industry": "فلزات اساسی",
+        "dayPercent": 4.99,
+        "monthReturn": 4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostIncrease",
+        "industry": "فرآورده‌های نفتی",
+        "dayPercent": 4.99,
+        "monthReturn": -4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostIncrease",
+        "industry": "سیمان",
+        "dayPercent": 4.99,
+        "monthReturn": 4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostDecrease",
+        "industry": "سیمان",
+        "dayPercent": 4.99,
+        "monthReturn": 4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostDecrease",
+        "industry": "فرآورده‌های نفتی",
+        "dayPercent": 4.99,
+        "monthReturn": -4.99,
+        "PE": 8.78
+      },
+      {
+        "type": "mostDecrease",
+        "industry": "فلزات اساسی",
+        "dayPercent": 4.99,
+        "monthReturn": 4.99,
+        "PE": 8.78
+      }
+    ],
+    "mostTradesValue": [
+      {
+        "industry": "خودرو",
+        "value": 123456000000,
+        "tradesCount": 35266
+      },
+      {
+        "industry": "شیمیایی",
+        "value": 123456000000,
+        "tradesCount": 35266
+      },
+      {
+        "industry": "فلزات اساسی",
+        "value": 123456000000,
+        "tradesCount": 35266
+      },
+      {
+        "industry": "فرآورده های نفتی",
+        "value": 123456000000,
+        "tradesCount": 35266
+      },
+      {
+        "industry": "فرآورده های نفتی",
+        "value": 123456000000,
+        "tradesCount": 35266
+      },
+      {
+        "industry": "سیمان",
+        "value": 123456000000,
+        "tradesCount": 35266
+      }
+    ],
+    "bestInMarket": [
+      {
+        "type": "mostValue",
+        "industry": "خودرو",
+        "value": 123456000000,
+        "percentOfTotalMarket": 4.99
+      },
+      {
+        "type": "mostValue",
+        "industry": "شیمیایی",
+        "value": 123456000000,
+        "percentOfTotalMarket": -4.99
+      },
+      {
+        "type": "mostValue",
+        "industry": "فلزات اساسی",
+        "value": 123456000000,
+        "percentOfTotalMarket": 4.99
+      },
+      {
+        "type": "mostValue",
+        "industry": "فرآورده های نفتی",
+        "value": 123456000000,
+        "percentOfTotalMarket": -4.99
+      },
+      {
+        "type": "mostValue",
+        "industry": "سیمان",
+        "value": 123456000000,
+        "percentOfTotalMarket": 4.99
+      }
+    ],
+    "financialRatio": [
+      {
+        "industry": "سرمایه‌گذاری",
+        "marketValue": 123456000000,
+        "industryIndex": 8.78,
+        "PETTMS": 8.78,
+        "PS": 8.78,
+        "PB": 8.78,
+        "industryIndexChangePercent": null
+      },
+      {
+        "industry": "بانکها و موسسات اعتباری",
+        "marketValue": 123456000000,
+        "industryIndex": 17.49,
+        "PETTMS": 17.49,
+        "PS": 17.49,
+        "PB": 17.49,
+        "industryIndexChangePercent": null
+      },
+      {
+        "industry": "بیمه",
+        "marketValue": 123456000000,
+        "industryIndex": 22.44,
+        "PETTMS": 22.44,
+        "PS": 22.44,
+        "PB": 22.44,
+        "industryIndexChangePercent": null
+      },
+      {
+        "industry": "آهن و فولاد",
+        "marketValue": 123456000000,
+        "industryIndex": 23.34,
+        "PETTMS": 23.34,
+        "PS": 23.34,
+        "PB": 23.34,
+        "industryIndexChangePercent": null
+      },
+      {
+        "industry": "خودرو",
+        "marketValue": 123456000000,
+        "industryIndex": 9.27,
+        "PETTMS": 9.27,
+        "PS": 9.27,
+        "PB": 9.27,
+        "industryIndexChangePercent": null
+      },
+      {
+        "industry": "قطعات خودرو",
+        "marketValue": 123456000000,
+        "industryIndex": 12.98,
+        "PETTMS": 12.98,
+        "PS": 12.98,
+        "PB": 12.98,
+        "industryIndexChangePercent": null
+      }
+    ]
+  }
+}

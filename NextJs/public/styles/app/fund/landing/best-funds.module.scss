@@ -1,0 +1,58 @@
+ @use '../../shared/variables';
+
+ .bestFund_landing {
+    padding: 1.25rem 3.75rem;
+    background: var(--disabledBg);
+    min-height: 23.75rem;
+    display: flex;
+    align-items: center;
+
+    .wrapper_item {
+      justify-content: center;
+      gap: 1rem;
+      border-left: 0.3125rem solid var(--bg);
+
+      &:last-child {
+        border-left: unset;
+      }
+
+      @media (max-width: variables.$xl) {
+        flex-flow: column;
+        border-left: none;
+        border-bottom: 0.3125rem solid var(--bg);
+        padding-bottom: 1.5625rem;
+
+        &:last-child {
+          border-bottom: unset;
+        }
+      }
+    }
+
+    .details {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+
+      h6 {
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
+    }
+
+    @media (max-width: variables.$md) {
+      padding: 1.25rem;
+
+      .wrapper-item {
+        flex-direction: column;
+        border-left: unset;
+        border-bottom: 0.3125rem solid var(--bg);
+        padding-bottom: 1.25rem;
+        text-align: center;
+
+        &:last-child {
+          border-bottom: unset;
+        }
+      }
+    }
+  }

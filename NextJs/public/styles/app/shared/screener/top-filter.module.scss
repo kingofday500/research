@@ -1,0 +1,14 @@
+.topFilter {
+  button {
+    border: solid 1px var(--border);
+    white-space: nowrap;
+    &:hover{
+        background-color: var(--hover) !important;
+    }
+    &:global(.active) {
+      background-color: rgba(var(--blueRgb), 0.15) !important;
+      color: var(--blue) !important;
+      border:solid 1px var(--blue);
+    }
+  }
+}

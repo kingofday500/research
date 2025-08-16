@@ -1,0 +1,323 @@
+{
+  "pageProps": {
+    "pageTitle": "لیست سهام بازار بورس | آگاه ریسرچ ",
+    "pageDescription": "صفحه غربالگر سهام آگاه ریسرچ امکان مشاهده لیست، مقایسه و فیلتر سهام (نماد های) بازار بورس براساس پارامترهای مهم را فراهم کرده است.",
+    "pageCanonicalUrl": "https://betaresearch.agah.com/stock/screener",
+    "pageNotification": " ",
+    "heading": " "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "categories": [
+      {
+        "title": "نبض بازار",
+        "status": 0,
+        "id": 1,
+        "createdAt": "2025-07-01T09:53:22.895595+03:30"
+      },
+      {
+        "title": "حقیقی و حقوقی",
+        "status": 0,
+        "id": 2,
+        "createdAt": "2025-07-01T09:53:22.8956263+03:30"
+      }
+    ],
+    "columns": [
+      "OptionIsin",
+      "Name",
+      "Icon",
+      "PageUrl",
+      "EndDate",
+      "OptionTypeText",
+      "OptionStatusText",
+      "OptionTypeColor",
+      "HasSuspiciousValue",
+      "HasSuspiciousValue2",
+      "StrikePrice",
+      "TradedQuantity",
+      "TransactionValue",
+      "LastPriceChangePercent",
+      "LastPrice",
+      "TradedQuantity",
+      "SuspiciousValue",
+      "ContractSize",
+      "DifferencePercentage",
+      "OpenPosition",
+      "TestCellType31Text",
+      "TestCellType31Color"
+    ],
+    "groups": [
+      {
+        "title": "نبض بازار",
+        "columnInfoIds": [1, 2, 3, 4, 5, 7, 8, 11],
+        "status": 0,
+        "id": 1,
+        "createdAt": "2025-07-01T09:53:22.8954438+03:30"
+      },
+      {
+        "title": "حقیقی و حقوقی",
+        "columnInfoIds": [1],
+        "status": 0,
+        "id": 2,
+        "createdAt": "2025-07-01T09:53:22.8955475+03:30"
+      }
+    ],
+    "columnsInfo": [
+      {
+        "title": "-",
+        "relatedData": [
+          "Name",
+          "Icon",
+          null,
+          "PageUrl",
+          null,
+          "Symbol",
+          "OptionTypeColor",
+          null
+        ],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": true,
+        "isSortAbsolute": false,
+        "type": 17,
+        "status": 0,
+        "id": 1,
+        "createdAt": "2025-07-01T09:53:22.8952041+03:30"
+      },
+      {
+        "title": "وضعیت",
+        "relatedData": ["TestCellType31Text", "TestCellType31Color"],
+        "minWidth": 100,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 31,
+        "status": 0,
+        "id": 2,
+        "createdAt": "2025-07-01T09:53:22.8953703+03:30"
+      },
+      {
+        "title": "قیمت اعمال ",
+        "relatedData": ["StrikePrice"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 4,
+        "status": 0,
+        "id": 2,
+        "createdAt": "2025-07-01T09:53:22.8953703+03:30"
+      },
+      {
+        "title": "آخرین قیمت و درصد",
+        "relatedData": ["LastPrice", "LastPriceChangePercent"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 19,
+        "status": 0,
+        "id": 3,
+        "createdAt": "2025-07-01T09:53:22.8953706+03:30"
+      },
+      {
+        "title": "ارزش معاملات",
+        "relatedData": ["TransactionValue"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 4,
+        "status": 0,
+        "id": 4,
+        "createdAt": "2025-07-01T09:53:22.895371+03:30"
+      },
+      {
+        "title": "حجم معاملات",
+        "relatedData": ["TradedQuantity", "HasSuspiciousValue2"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 26,
+        "status": 0,
+        "id": 5,
+        "createdAt": "2025-07-01T09:53:22.8953712+03:30"
+      },
+      {
+        "title": "تعداد موقعیت های باز و درصد",
+        "relatedData": ["OpenPosition", "DifferencePercentage"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 19,
+        "status": 0,
+        "id": 7,
+        "createdAt": "2025-07-01T09:53:22.8953716+03:30"
+      },
+      {
+        "title": "اندازه قرارداد",
+        "relatedData": ["ContractSize"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 4,
+        "status": 0,
+        "id": 8,
+        "createdAt": "2025-07-01T09:53:22.8953718+03:30"
+      },
+      {
+        "title": "تاریخ سررسید",
+        "relatedData": ["EndDate"],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 21,
+        "status": 0,
+        "id": 11,
+        "createdAt": "2025-07-01T09:53:22.8953719+03:30"
+      },
+      {
+        "title": "",
+        "relatedData": [],
+        "minWidth": 300,
+        "unit": "",
+        "suffix": "",
+        "prefix": "",
+        "tooltip": "",
+        "isDefault": false,
+        "isSortAbsolute": false,
+        "type": 30,
+        "status": 0,
+        "id": 19,
+        "createdAt": "2025-07-01T09:53:22.8953721+03:30"
+      }
+    ],
+    "filtersInfo": [
+      {
+        "title": "نوع قرارداد",
+        "column": "OptionTypeText",
+        "data": ["اختیار خرید", "اختیار فروش"],
+        "type": 4,
+        "categoryId": 1,
+        "status": 0,
+        "id": 2,
+        "createdAt": "2025-07-01T09:53:22.8947538+03:30"
+      },
+      {
+        "title": "قیمت اعمال",
+        "column": "StrikePrice",
+        "type": 2,
+        "categoryId": 1,
+        "status": 0,
+        "id": 4,
+        "createdAt": "2025-07-01T09:53:22.8950429+03:30"
+      },
+      {
+        "title": "وضعیت",
+        "column": "OptionStatusText",
+        "data": ["در سود(ITM)", "در ضرر (OTM)", "بی تفاوت (ATM)"],
+        "type": 4,
+        "categoryId": 1,
+        "status": 0,
+        "id": 5,
+        "createdAt": "2025-07-01T09:53:22.8950431+03:30"
+      },
+      {
+        "title": "روز تا سررسید",
+        "column": "EndDate",
+        "suffix": "روز",
+        "type": 5,
+        "categoryId": 1,
+        "status": 0,
+        "id": 6,
+        "createdAt": "2025-07-01T09:53:22.8950443+03:30"
+      },
+      {
+        "title": "ارزش معاملات ",
+        "column": "TransactionValue",
+        "suffix": "میلیون ریال",
+        "type": 2,
+        "categoryId": 1,
+        "status": 0,
+        "id": 7,
+        "createdAt": "2025-07-01T09:53:22.8950889+03:30"
+      },
+      {
+        "title": "تعداد موقعیت های باز",
+        "column": "OpenPosition",
+        "type": 2,
+        "categoryId": 1,
+        "status": 0,
+        "id": 8,
+        "createdAt": "2025-07-01T09:53:22.8950899+03:30"
+      },
+      {
+        "title": "حجم معاملات",
+        "column": "TradedQuantity",
+        "suffix": "قرارداد",
+        "type": 2,
+        "categoryId": 1,
+        "status": 0,
+        "id": 9,
+        "createdAt": "2025-07-01T09:53:22.89509+03:30"
+      },
+      {
+        "title": "حجم مشکوک",
+        "column": "HasSuspiciousValue2",
+        "type": 11,
+        "categoryId": 1,
+        "status": 0,
+        "id": 10,
+        "createdAt": "2025-07-01T09:53:22.8950901+03:30"
+      }
+    ],
+    "typeFilter": {
+      "title": "انواع صندوق ها",
+      "data": [
+        {
+          "label": "نزدیک ترین سر رسید ها",
+          "preDefinedValues": [
+            {
+              "filterInfoId": 2,
+              "value": "[\"سهامی\"]"
+            }
+          ],
+          "count": 159
+        }
+      ]
+    }
+  }
+}

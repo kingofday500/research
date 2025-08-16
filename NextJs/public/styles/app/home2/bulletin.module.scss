@@ -1,0 +1,41 @@
+@use '../shared/variables';
+//@use './utility.module.scss';
+
+.bulletin {
+  padding: 2.5rem 3.75rem;
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+
+    img {
+      min-width: 100%;
+    }
+  }
+  .labelContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    width: 422px;
+    .title {
+      font-size: 3rem;
+      font-weight: 900;
+      white-space: pre-line;
+      word-break: break-all;
+      word-spacing: 1000px;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    padding: 0.8125rem;
+
+    .row {
+      flex-direction: column-reverse;
+      gap: 2rem;
+    }
+
+    .label {
+      display: none;
+    }
+  }
+}

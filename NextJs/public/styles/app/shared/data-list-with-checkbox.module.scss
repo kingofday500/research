@@ -1,0 +1,72 @@
+@use './variables';
+
+.wrapper {
+  display: flex;
+  list-style: none;
+  justify-content: space-around;
+  direction: ltr;
+  padding-left: 7.5rem;
+  position: relative;
+  border-bottom: solid 0.0625rem var(--border);
+  li {
+    flex: Calc(1 / 6);
+    text-align: center;
+    padding: 0.625rem 0;
+
+    span {
+      display: inline-flex;
+      direction: ltr;
+    //   font-weight: 600;
+    //   font-size: 0.875rem;
+         font-weight: normal;
+      font-size: 0.8125rem;
+    }
+  }
+
+  :global {
+    .checkbox-control {
+      position: absolute;
+      top: 50%;
+      left: 0;
+    }
+  }
+
+  .values-label {
+    position: absolute;
+    top: 50%;
+    left: 1.5rem;
+    transform: translateY(-50%);
+    width: 7rem;
+    white-space: nowrap;
+    text-align: right;
+  }
+
+}
+
+@media (max-width: variables.$lg) {
+
+
+  .wrapper {
+    // height: 100px;
+    height: auto;
+    // padding-left: 5.5rem;
+    min-width: 47.5rem;
+    li {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      span {
+        white-space: nowrap;
+
+        // writing-mode: vertical-rl;
+        // writing-mode: tb-lr;
+        // -webkit-writing-mode: vertical-rl;
+      }
+    }
+  }
+
+
+
+
+}

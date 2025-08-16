@@ -1,0 +1,78 @@
+@use "../../shared/variables";
+// @import "../../../app/shared/notes-dataEntry";
+
+.fund-mutual-leverage-details {
+  // @import "../shared/leverageAndParentTrend";
+  // @import "../shared/trend";
+  // // @import "../shared/combination";
+  // @import "../../shared/top-info";
+  //   @import "../../shared/technical";
+  // @import "../../shared/box-item";
+  //   @import "../../shared/further-info";
+  //   @import "../../shared/progressTable";
+  // @import "../../shared/operation";
+
+  .effectiveProfit_number {
+    display: flex;
+    gap: 6px;
+  }
+  :global {
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+  
+    .hx {
+      gap: 1.125rem;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 0.875rem;
+      display: inline-flex;
+      align-items: center;
+    }
+    .toggle {
+      display: flex;
+      align-items: center;
+      grid-area: 2px;
+    }
+
+    .chart-filter {
+      margin-top: 1.25rem;
+
+      > div {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+      }
+
+      .range-buttons-wrapper {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+
+        @media (max-width: variables.$lg) {
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    .breadcrumb-wrapper {
+      margin-top: 1rem;
+    }
+  }
+  
+}
+//@import "../../shared/per-page";
+.adaptive{
+:global(.tab-nav-list) {
+button {
+  flex: 1;
+} 
+}
+}

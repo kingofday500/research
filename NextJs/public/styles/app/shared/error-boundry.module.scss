@@ -1,0 +1,21 @@
+.error-boundry {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    gap: 12px;
+
+    button {
+        max-width: 102px;
+    }
+}
+.loading{
+    min-height: calc(100dvh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

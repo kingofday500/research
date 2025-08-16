@@ -1,0 +1,9 @@
+@use '../shared/variables';
+.screener {
+  padding-bottom: 0;
+  @media (max-width: variables.$xl) {
+    :global(.grid) {
+      height: calc(100dvh - 160px) !important;
+    }
+  }
+}

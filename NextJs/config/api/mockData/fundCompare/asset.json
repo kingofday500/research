@@ -1,0 +1,27 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+      {
+          "nationalCode": "14010078924",
+          "date": "2025-03-04",
+          "bondPercent": 0,
+          "cashAndDepositPercent": 2.05,
+          "ccdPercent": 6.71,
+          "fundUnitPercent": 0,
+          "otherAssetPercent": 2.11,
+          "stockPercent": 89.13
+      },
+      {
+          "nationalCode": "14004856587",
+          "date": "2025-03-04",
+          "bondPercent": 0,
+          "cashAndDepositPercent": 0.04,
+          "ccdPercent": 5.76,
+          "fundUnitPercent": 0,
+          "otherAssetPercent": 2.9,
+          "stockPercent": 91.3
+      }
+  ]
+}

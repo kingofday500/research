@@ -1,0 +1,34 @@
+{
+  "isSuccess": true,
+  "errorMessage": "",
+  "data": [
+    {
+      "id": 1,
+      "title": "میانگین متحرک 20 دوره",
+      "key": "Moving Average Exponential",
+      "type": 1,
+      "params": "{\"length\":20}"
+    },
+    {
+      "id": 2,
+      "title": "میانگین متحرک 50 دوره",
+      "key": "Moving Average Exponential",
+      "type": 1,
+      "params": "{\"length\":50}"
+    },
+    {
+      "id": 3,
+      "title": "MACD(12.5)",
+      "key": "MACD",
+      "type": 2,
+      "params": "{\"in_0\":14,\"in_1\":30,\"in_3\":\"close\",\"in_2\":9}"
+    },
+    {
+      "id": 4,
+      "title": "RSI",
+      "key": "MACD",
+      "type": 2,
+      "params": "{\"in_0\":14,\"in_1\":30,\"in_3\":\"close\",\"in_2\":9}"
+    }
+  ]
+}

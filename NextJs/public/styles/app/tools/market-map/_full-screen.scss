@@ -1,0 +1,39 @@
+.full-screen {
+  gap: 0 !important;
+  .market-map {
+    padding: 0;
+  }
+  &[data-status=full-screen] {
+
+    #bubble-chart,
+    #chart-container {
+      height: calc(100vh - 70px) !important;
+    }
+
+    #max-full-screen {
+      display: none !important;
+    }
+    #min-full-screen {
+      display: inline-flex !important;
+    }
+    
+  }
+  #tile-chart {
+    padding-top: 0 !important;
+  }
+
+  #min-full-screen {
+    display: none !important;
+  }
+  .chart-breadcrumb,
+  .chart-toolBar {
+    padding: 0 5px;
+
+    svg {
+      cursor: pointer;
+    }
+  }
+  .chart-breadcrumb {
+    padding-right: 1rem;
+  }
+}

@@ -1,0 +1,12 @@
+@use "../../shared/variables";
+.leverage_ratio_wrapper {
+  .heading {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    .select_box {
+      min-width: 195px;
+    }
+  }
+}

@@ -1,0 +1,31 @@
+@use "../../shared/variables";
+#fund-screeer {
+  padding-bottom: 0;
+  margin-bottom: 120px;
+  height: calc(100dvh - 60px);
+}
+
+#fund-screeer .top-filters {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 2rem;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+#fund-screeer :global .screener {
+  border-radius: 6px;
+  border: solid 1px var(--border);
+}
+
+#fund-screeer :global .screener .records {
+  height: calc(100dvh - 225px);
+  min-height: auto;
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+}
+/*# sourceMappingURL=index.module.css.map */

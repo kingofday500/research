@@ -1,0 +1,143 @@
+{
+  "companyInfo": {
+    "email": "research@agah.com",
+    "address": "تهران، خیابان نلسون ماندلا (آفریقا)، بالاتر از میرداماد، بن بست پیروز، پلاک 13",
+    "location": "https://goo.gl/maps/G6jJEPPMWtvTdzK16",
+    "socials": [
+      {
+        "name": "telegram",
+        "url": "https://t.me/+XgobWx-RaZRmMjg0",
+        "icon": "/public/socials/telegram.png"
+      },
+      {
+        "name": "aparat",
+        "url": "https://www.aparat.com/agahex/%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A2%DA%AF%D8%A7%D9%87",
+        "icon": "/public/socials/aparat.png"
+      },
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/company/agahgroup",
+        "icon": "/public/socials/linkedin.png"
+      },
+      {
+        "name": "twitter",
+        "url": "https://twitter.com/agahgroup?s=21",
+        "icon": "/public/socials/twitter.png"
+      },
+      {
+        "name": "instagram",
+        "url": "http://www.instagram.com/agahcom",
+        "icon": "/public/socials/instagram.png"
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "کارگزاری آگاه",
+      "items": [
+        { "title": "درباره آگاه", "url": "https://agah.com/about-agah" },
+        { "title": "تماس با آگاه", "url": "https://agah.com/contact-us" },
+        { "title": "همکاری با آگاه", "url": "https://jobs.agah.com" },
+        {
+          "title": "شعب کارگزاری آگاه",
+          "url": "https://agah.com/agah-branches"
+        },
+        {
+          "title": "شماره حساب های کارگزاری",
+          "url": "https://agah.com/bank-accounts"
+        }
+      ]
+    },
+    {
+      "title": "گروه آگاه",
+      "items": [
+        { "title": "دریافت کد بورسی آگاه", "url": "https://ex.agah.com/" },
+        {
+          "title": "باشگاه مشتریان آگاه",
+          "url": "https://bashgah.com/Intro"
+        },
+        { "title": "مدیریت دارایی آگاه", "url": "https://agahinvest.com/" },
+        {
+          "title": "مشاوره سرمایه گذاری آگاه",
+          "url": "https://ava.agah.com/"
+        },
+        { "title": "آموزش آگاه", "url": "https://agah.com/agah-academy" }
+      ]
+    },
+    {
+      "title": "دسترسی سریع",
+      "items": [
+        {
+          "title": "ثبت نام در سامانه",
+          "url": "https://research.agah.com/login"
+        },
+        { "title": "اخبار", "url": "https://research.agah.com/#" },
+        {
+          "title": "دیده بان صندوق",
+          "url": "https://research.agah.com/fund/screener"
+        },
+        {
+          "title": "نقشه بازار",
+          "url": "https://research.agah.com/tools/market-map"
+        },
+        {
+          "title": "یادداشت های انتشار",
+          "url": "https://research.agah.com/release-note"
+        }
+      ]
+    },
+    {
+      "title": "سامانه های معاملاتی",
+      "items": [
+        {
+          "title": "سامانه معاملاتی آساتریدر",
+          "url": "https://online.agah.com/Auth/Login"
+        },
+        { "title": "اپلیکیشن موبایل آساتریدر", "url": "https://m.agah.com/" }
+      ]
+    }
+  ],
+  "copyRigthText": "تمام حقوق مادی و معنوی این وب سایت متعلق به کارگزاری آگاه است.",
+  "partners": [
+    {
+      "title": "کدال",
+      "url": "https://www.codal.ir/",
+      "icon": "/public/partners/codal.png"
+    },
+    {
+      "title": "شرکت مدیریت فناوری بورس تهران (TSETMC)",
+      "url": "http://www.tsetmc.com/",
+      "icon": "/public/partners/fanavari.png"
+    },
+    {
+      "title": "فرابورس ایران",
+      "url": "https://www.ifb.ir/",
+      "icon": "/public/partners/fara.png"
+    },
+    {
+      "title": "بورس کالای ایران",
+      "url": "https://www.ime.co.ir/",
+      "icon": "/public/partners/kala.png"
+    },
+    {
+      "title": "کانون کارگزاران بورس و اوراق بهادار",
+      "url": "https://www.seba.ir/",
+      "icon": "/public/partners/kanun.png"
+    },
+    {
+      "title": "سمات",
+      "url": "https://csdiran.ir/",
+      "icon": "/public/partners/samat.png"
+    },
+    {
+      "title": "سازمان بورس و اوراق بهادار",
+      "url": "https://seo.ir/",
+      "icon": "/public/partners/seo.png"
+    },
+    {
+      "title": "بورس اوراق بهادار تهران",
+      "url": "https://www.tse.ir/",
+      "icon": "/public/partners/tse.png"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+
+
+.wrapper {
+ 
+  .preOpening {
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    color: var(--orange);
+  }
+  .loadingCardQueue {
+    text-align: center;
+    min-height: 400px;
+    :global(.content) {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+  :global {
+    [class^='progress-bar'],
+    [class*='progress-bar'] {
+      margin-top: 8px;
+    }
+  }
+}

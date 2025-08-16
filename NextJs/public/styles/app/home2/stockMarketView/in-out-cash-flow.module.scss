@@ -1,0 +1,67 @@
+@use '../../shared/variables' as v;
+.netInOutCashFlow {
+  width: 428px;
+  height: 262px;
+
+  .label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 13px;
+  }
+
+  &.hovered {
+    animation: none;
+
+    .label {
+      cursor: pointer;
+      transition: all 0.3s ease-in;
+      color: var(--blue);
+    }
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    height: 100%;
+  }
+  :global(.empty) {
+    padding: 0;
+    gap: 0.25rem;
+    p {
+      font-size: 10px;
+      white-space: nowrap;
+    }
+  }
+  .number {
+    margin-top: 13px;
+
+    > label {
+      font-weight: 500;
+      font-size: 0.75rem;
+    }
+  }
+  .lastValue {
+    text-align: end;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  @media (max-width: v.$xl) {
+    animation: none;
+    position: static;
+    height: 151px;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: none;
+    padding: 12px 1rem;
+    .number {
+      display: none;
+    }
+    .wrapper {
+      gap: 0;
+      justify-content: space-between;
+    }
+  }
+}

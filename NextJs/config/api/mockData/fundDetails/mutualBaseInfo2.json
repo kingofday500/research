@@ -1,0 +1,144 @@
+{
+  "pageProps": {
+    "pageTitle": "صندوق سرمایه گذاری مشترک یکم اکسیر فارابی | ریسرچ آگاه",
+    "pageDescription": "سرمایه گذاری بر روی صندوق مشترک یکم اکسیر فارابی و مشاهده : حباب قیمت، بازده 1 تا 5 ساله، خالص ارزش دارایی، حجم معاملات،  قیمت ابطال لحظه ای و اطلاعات مدیران این صندوق",
+    "pageCanonicalUrl": "/fund/mutual/14004329930",
+    "pageNotification": "",
+    "heading": "  "
+  },
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "topInfo": {
+      "icon": "/public/funds/14004329930.png",
+      "name": "مشترک یکم اکسیر فارابی",
+      "nav": 5230176494868,
+      "nickName": "یکم اکسیر فارابی",
+      "fundType": "در سهام",
+      "dividendIntervalPeriod": 0,
+      "purchaseNavPerShare": 2207697,
+      "sellStatisticalNavDifferencePercent": 0,
+      "assetDate": "2023-12-23"
+    },
+    "isComingSoon": false,
+    "icon": "/public/funds/14004329930.png",
+    "operation": {
+      "fundDate": "2023-12-23",
+      "activityStartDate": "2009-11-22"
+    },
+    "trends": {
+      "activityStartDate": "2009-11-22",
+      "isProfitSharingAtAll": false,
+      "isSahami": true,
+      "lastTrendDate": "2023-12-23",
+      "isDaramadSabet": false
+    },
+    "summary": {
+      "manager": "سبدگردان فارابی",
+      "dividendIntervalPeriod": 0,
+      "activityStartDate": "2009-11-22",
+      "nav": 5230176494868
+    },
+    "combination": {
+      "industryStructure5MostAsKeyValue": [
+        {
+          "key": "محصولات شیمیایی",
+          "value": 16.63
+        },
+        {
+          "key": "فلزات اساسی",
+          "value": 14.848
+        },
+        {
+          "key": "بانکها و موسسات اعتباری",
+          "value": 8.662
+        },
+        {
+          "key": "استخراج کانه های فلزی",
+          "value": 7.582
+        },
+        {
+          "key": "فراورده های نفتی، کک و سوخت هسته ای",
+          "value": 7.167
+        }
+      ],
+      "allAssetsListAsKeyValue": [
+        {
+          "key": "سهام",
+          "value": 93.18
+        },
+        {
+          "key": "نقد و بانک",
+          "value": 6.36
+        },
+        {
+          "key": "اوراق مشارکت",
+          "value": 0
+        },
+        {
+          "key": "واحدهای صندوق",
+          "value": 0
+        },
+        {
+          "key": "گواهی سپرده کالایی",
+          "value": 0
+        },
+        {
+          "key": "سایر دارایی ها",
+          "value": 0.46
+        }
+      ],
+      "premiumOwnersAsKeyValue": [
+        {
+          "key": "شرکت سبدگردان فارابی (سهامی خاص)",
+          "value": 75
+        },
+        {
+          "key": "کارگزاری فارابی",
+          "value": 25
+        }
+      ],
+      "individualCorporationAsKeyValue": [
+        {
+          "key": "سرمایه گذار حقیقی",
+          "value": 81
+        },
+        {
+          "key": "سرمایه گذار حقوقی",
+          "value": 19
+        }
+      ]
+    },
+    "name": "مشترک یکم اکسیر فارابی",
+    "furtherInfo": {
+      "indexNameVisible": false,
+      "sellNavPerShare": 2191782,
+      "purchaseNavPerShare": 2207697,
+      "statisticalNavPerShare": 2191782,
+      "sellStatisticalNavDifferencePercent": 0,
+      "assetDate": "2023-12-23",
+      "baseIndustryVisible": false,
+      "baseCommodityName": "",
+      "baseCommodityNameVisible": false,
+      "lastProfitDateVisible": false,
+      "unitProfitVisible": false,
+      "unitProfitEfficientVisible": false,
+      "unitProfitYearlyVisible": false,
+      "profitsContinuationsStatusVisible": false,
+      "totalNumberOfInvestmentUnits": 10000000,
+      "totalNumberOfInvestmentUnitsVisible": true,
+      "completedCapacityPercent": 23.863,
+      "completedCapacityPercentVisible": true,
+      "remainingInvestmentCapacity": 16808817,
+      "remainingInvestmentCapacityVisible": true,
+      "investmentManagers": "زهرا گودرزی,حسین محمودی,پریسا زارعی",
+      "auditor": "موسسه حسابرسی و خدمات مدیریت ارقام نگر آریا",
+      "marketing": "",
+      "marketingVisible": false,
+      "fundGuarantorVisible": true,
+      "webSite": "http://exir1.irfarabi.com",
+      "trustee": "موسسه حسابرسی بهراد مشار"
+    }
+  }
+}

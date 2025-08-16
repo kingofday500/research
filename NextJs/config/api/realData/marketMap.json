@@ -1,0 +1,585 @@
+{
+  "heatMap": {
+    "quickSettings": [
+      {
+        "title": "ارزش معاملات",
+        "sizeKey": "tradeCapital",
+        "showCaseKey": "lastPriceChangePercent"
+      },
+      {
+        "title": "خالص ورود و خروج پول حقیقی",
+        "sizeKey": "tradeCapital",
+        "showCaseKey": "normalMarketCashFlow"
+      },
+      {
+        "title": "تحرکات حقوقی",
+        "sizeKey": null,
+        "showCaseKey": "corporationMovement"
+      },
+      {
+        "title": "قدرت خرید حقیقی",
+        "sizeKey": "individualBuyPerCapita",
+        "showCaseKey": "customerPower"
+      }
+    ],
+    "defaultSizeKey": "tradeCapital",
+    "defaultShowCaseKey": "lastPriceChangePercent"
+  },
+  "bubble": {
+    "legends": [
+      {
+        "key": "Real state",
+        "value": "املاک و مستغلات",
+        "color": "#448AFF"
+      },
+      {
+        "key": "Information Technology",
+        "value": "تکنولوژی",
+        "color": "#007F5F"
+      },
+      {
+        "key": "Communication Services",
+        "value": "ارتباطی",
+        "color": "#9575CD"
+      },
+      {
+        "key": "financials",
+        "value": "مالی",
+        "color": "#F7525F"
+      },
+      {
+        "key": "Consumer Staples",
+        "value": "مصرفی غیردوره ای",
+        "color": "#FF9800"
+      },
+      {
+        "key": "Materials",
+        "value": "مواد پایه",
+        "color": "#26C6DA"
+      },
+      {
+        "key": "Consumer Discretionary",
+        "value": "مصرفی دوره ای",
+        "color": "#B93D47"
+      },
+      {
+        "key": "Utilities",
+        "value": "رفاهی",
+        "color": "#00A97F"
+      },
+      {
+        "key": "Bonds",
+        "value": "اوراق بدهی",
+        "color": "#dce103"
+      },
+      {
+        "key": "Health care",
+        "value": "بهداشتی",
+        "color": "#cd4070"
+      },
+      {
+        "key": "industrials",
+        "value": "صنعتی",
+        "color": "#26c6da"
+      },
+      {
+        "key": "Energy",
+        "value": "انرژی",
+        "color": "#ff4081"
+      },
+      {
+        "key": "ETF",
+        "value": "صندوق قابل معامله",
+        "color": "#143366"
+      }
+    ],
+    "defaultSizeKey": "tradeCapital",
+    "defaultX": "lastPriceChangePercent",
+    "defaultY": "bubbleLegend"
+  },
+  "sizeOptions": [
+    {
+      "key": "tradeCapital",
+      "value": "ارزش معاملات",
+      "pushEventName": "stockClosePrice",
+      "pushEventProp": "totalTradeValue"
+    },
+    {
+      "key": "marketCapital",
+      "value": "ارزش بازار"
+    },
+    {
+      "key": "tradeQuantity",
+      "value": "حجم معاملات",
+      "pushEventName": "stockClosePrice",
+      "pushEventProp": "tradesQuantity"
+    },
+    {
+      "key": "individualBuyPerCapita",
+      "value": "سرانه خرید حقیقی"
+    },
+    {
+      "key": "customerPower",
+      "value": "قدرت خرید حقیقی"
+    },
+    {
+      "key": null,
+      "value": "اندازه یکسان"
+    }
+  ],
+  "showCaseOptions": [
+    {
+      "key": "bubbleLegend",
+      "value": "صنعت",
+      "mode": "bubble"
+    },
+    {
+      "key": "lastPriceChangePercent",
+      "value": "درصد آخرین قیمت",
+      "isPercent": true,
+      "pushEventName": "stockLastPrice",
+      "pushEventProp": "lastPriceChangePercent",
+      "mode": "both"
+    },
+    {
+      "key": "customerPower",
+      "value": "قدرت خرید حقیقی",
+      "isPercent": false,
+      "mode": "both"
+    },
+    {
+      "key": "corporationMovement",
+      "value": "تحرکات حقوقی",
+      "isPercent": true,
+      "decimalLength": 0,
+      "mode": "both"
+    },
+    {
+      "key": "weekReturn",
+      "value": "بازده 1 هفته",
+      "isPercent": true,
+      "mode": "both"
+    },
+    {
+      "key": "monthReturn",
+      "value": "بازده 1 ماه",
+      "isPercent": true,
+      "mode": "both"
+    },
+    {
+      "key": "threeMonthReturn",
+      "value": "بازده 3 ماه",
+      "isPercent": true,
+      "mode": "both"
+    },
+    {
+      "key": "sixMonthReturn",
+      "value": "بازده 6 ماه",
+      "isPercent": true,
+      "mode": "both"
+    },
+    {
+      "key": "yearReturn",
+      "value": "بازده 1 سال",
+      "isPercent": true,
+      "mode": "both"
+    },
+    {
+      "key": "normalMarketCashFlow",
+      "value": "خالص ورود و خروج پول حقیقی",
+      "isPercent": false,
+      "mode": "both"
+    },
+    {
+      "key": "individualBuyMinusSellPerCapital",
+      "value": "خالص خرید هر حقیقی",
+      "isPercent": false,
+      "mode": "both"
+    }
+  ],
+  "columns": [
+    {
+      "id": 10,
+      "name": "marketId",
+      "filterTitle": "بازار",
+      "subTitle": "",
+      "filterOrder": 1,
+      "suffix": "",
+      "filterType": 4,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        {
+          "Key": 1,
+          "Value": "بورس"
+        },
+        {
+          "Key": 2,
+          "Value": "فرابورس"
+        },
+        {
+          "Key": 4,
+          "Value": "پایه"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "typeCategory",
+      "filterTitle": "نوع",
+      "subTitle": "",
+      "filterOrder": 2,
+      "suffix": "",
+      "filterType": 4,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        {
+          "Key": "Instrument",
+          "Value": "سهام"
+        },
+        {
+          "Key": "Fund",
+          "Value": "صندوق"
+        },
+        {
+          "Key": "Bonds",
+          "Value": "اوراق با درآمد ثابت"
+        }
+      ],
+      "disabledFilters": [
+        [40, ["Fund"]],
+        [100, ["Fund"]],
+        [120, ["Fund"]],
+        [160, ["Fund"]],
+        [40, ["Bonds"]],
+        [100, ["Bonds"]],
+        [120, ["Bonds"]],
+        [160, ["Bonds"]],
+        [30, ["Instrument"]],
+        [30, ["Bonds"]],
+        [30, ["Bonds", "Instrument"]],
+        [40, ["Fund", "Bonds"]],
+        [100, ["Fund", "Bonds"]],
+        [120, ["Fund", "Bonds"]],
+        [160, ["Fund", "Bonds"]]
+      ]
+    },
+    {
+      "id": 30,
+      "name": "fundTypeCode",
+      "filterTitle": "نوع صندوق",
+      "subTitle": "",
+      "filterOrder": 2,
+      "suffix": "",
+      "filterType": 4,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        {
+          "Key": "4",
+          "Value": "درآمد ثابت"
+        },
+        {
+          "Key": "6",
+          "Value": "سهامی"
+        },
+        {
+          "Key": "5",
+          "Value": "کالایی"
+        },
+        {
+          "Key": "others",
+          "Value": "سایر"
+        }
+      ],
+      "disabledFilters": []
+    },
+    {
+      "id": 40,
+      "name": "scaleId",
+      "filterTitle": "مقیاس",
+      "subTitle": "ویژه سهام",
+      "filterOrder": 3,
+      "suffix": "",
+      "filterType": 4,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        {
+          "Key": 1,
+          "Value": "بزرگ"
+        },
+        {
+          "Key": 0,
+          "Value": "متوسط"
+        },
+        {
+          "Key": -1,
+          "Value": "کوچک"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "tradeCapital",
+      "filterTitle": "ارزش معاملات",
+      "subTitle": "",
+      "filterOrder": 4,
+      "suffix": "ریال",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 60,
+      "name": "lastPriceChangePercent",
+      "filterTitle": "درصد آخرین قیمت",
+      "subTitle": "",
+      "filterOrder": 5,
+      "suffix": "",
+      "filterType": 1,
+      "dataType": 7,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [-100, 100]
+    },
+    {
+      "id": 70,
+      "name": "weekReturn",
+      "filterTitle": "بازده",
+      "subTitle": "",
+      "filterOrder": 6,
+      "suffix": "%",
+      "filterType": 16,
+      "dataType": 7,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        {
+          "Key": "weekReturn",
+          "Value": "1 هفته"
+        },
+        {
+          "Key": "monthReturn",
+          "Value": "1 ماه"
+        },
+        {
+          "Key": "threeMonthReturn",
+          "Value": "3 ماه"
+        },
+        {
+          "Key": "sixMonthReturn",
+          "Value": "6 ماه"
+        },
+        {
+          "Key": "yearReturn",
+          "Value": "1 سال"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "normalMarketCashFlow",
+      "filterTitle": "خالص ورود و خروج پول",
+      "subTitle": "",
+      "filterOrder": 7,
+      "suffix": "ریال",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 90,
+      "name": "corporationMovement",
+      "filterTitle": "تحرکات حقوقی",
+      "subTitle": "",
+      "filterOrder": 8,
+      "suffix": null,
+      "filterType": 1,
+      "dataType": 7,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [-100, 100]
+    },
+    {
+      "id": 100,
+      "name": "marketCapital",
+      "filterTitle": "ارزش بازار",
+      "subTitle": "ویژه سهام",
+      "filterOrder": 9,
+      "suffix": "ریال",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 110,
+      "name": "tradeQuantity",
+      "filterTitle": "حجم معاملات",
+      "subTitle": null,
+      "filterOrder": 9,
+      "suffix": "سهم",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 130,
+      "name": "individualBuyPerCapita",
+      "filterTitle": "سرانه خرید حقیقی",
+      "subTitle": null,
+      "filterOrder": 12,
+      "suffix": "ریال",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 140,
+      "name": "customerPower",
+      "filterTitle": "قدرت خرید حقیقی",
+      "subTitle": null,
+      "filterOrder": 13,
+      "suffix": null,
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 150,
+      "name": "individualBuyMinusSellPerCapital",
+      "filterTitle": "خالص خرید هر حقیقی",
+      "subTitle": null,
+      "filterOrder": 14,
+      "suffix": "ریال",
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 160,
+      "name": "ptoE",
+      "filterTitle": "P/E ttm",
+      "subTitle": "ویژه سهام",
+      "filterOrder": 15,
+      "suffix": null,
+      "filterType": 2,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": null
+    },
+    {
+      "id": 170,
+      "name": "sellBuyQueue",
+      "filterTitle": "صف",
+      "subTitle": "",
+      "filterOrder": 4,
+      "suffix": "",
+      "filterType": 14,
+      "dataType": 0,
+      "disabled": false,
+      "tooltip": "",
+      "categoryId": 1,
+      "unit": null,
+      "title": null,
+      "isFixed": null,
+      "data": [
+        "فقط نماد‌های دارای صف",
+        [
+          {
+            "Key": "",
+            "Value": "صف خرید و فروش"
+          },
+          {
+            "Key": 1,
+            "Value": "صف فروش"
+          },
+          {
+            "Key": 2,
+            "Value": "صف خرید"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@use '../shared/variables';
+
+.wrapper {
+  font-size: 32px;
+}
+
+.cursor {
+  animation: puls var(--duration) ease infinite;
+  margin-right: 4px;
+}
+// :global {
+@keyframes puls {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+// }
+.main_element {
+  font-size: inherit;
+  display: inline;
+}
+.main_element_mobile {
+  font-size: inherit;
+  display: none;
+}
+
+@media (max-width: variables.$lg) {
+  .wrapper {
+    display: none;
+  }
+  .main_element_mobile {
+    display: inline-flex;
+  }
+}

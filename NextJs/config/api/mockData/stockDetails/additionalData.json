@@ -1,0 +1,536 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "events": {
+      "stockMessages": [
+        {
+          "isin": "IRO1BMLT0001",
+          "description": "به اطلاع می‌رساند، بخشی از معاملات نماد معاملاتی شرکت‌های سیمان اردستان(اردستان)، بانک ملت (وبملت)، کارخانجات کاشی و سرامیک حافظ (کحافظ)، پتروشیمی بوعلی سینا (بوعلی)، داروسازی اکسیر (دلر)، گروه مالی داتام (داتام)، نفت سپاهان (شسپا)، سرمایه گذاری توکا فولاد (وتوکا)، فولاد آلیاژی ایران (فولاژ)، گروه گسترش نفت و گاز پارسیان (پارسان)، پتروشیمی جم (جم)، داروسازی فارابی (دفارا)، کربن ایران (شکربن)، سایپا (خساپا)، پالایش نفت اصفهان (شپنا)، گروه بهمن (خبهمن)، سرمایه گذاری خوارزمی (وخارزم)، سرمایه گذاری سیمان تامین (سیتا)، سیمان شاهرود (سرود)، پالایش نفت بندرعباس (شبندر)، سیمان خوزستان (سخوز)، سرمایه گذاری صنایع پتروشیمی (وپترو)، سیمان ابیک (سآبیک) در روز جاری مطابق با بند 4 مکرر ماده 30 دستورالعمل اجرایی نحوه انجام معاملات در بورس اوراق بهادار تهران، مبنی‌بر عدم رعایت اصل انصاف تایید نگردید. مدیریت عملیات بازار شرکت بورس اوراق بهادار تهران",
+          "title": "اطلاعیه درخصوص عدم تایید بخشی از معاملات در برخی از نمادها",
+          "sessionTime": "2025-03-08T15:11:09+03:30"
+        },
+        {
+          "isin": "IRO1BMLT0001",
+          "description": "به اطلاع سرمایه گذاران محترم می رساند، نماد معاملاتی اوراق اختیار فروش تبعی سهام بانک ملت (هملت405) با توجه به بازگشایی نماد اصلی در بازار نقد (وبملت) آماده انجام معامله می باشد.لازم به ذکر است تعدیلات مربوط به نماد مذکور در اطلاعیه شماره 181/4047637 مورخ 1403/12/07 بورس تهران منتشره در سایت (www.tse.ir) اعلام شده است.اوراق تبعی-مدیریت ابزارهای نوین مالی شرکت بورس تهران",
+          "title": "بازگشایی نماد معاملاتی اوراق اختیار فروش تبعی وبملت (هملت405)",
+          "sessionTime": "2025-02-25T10:47:51+03:30"
+        },
+        {
+          "isin": "IRO1BMLT0001",
+          "description": "به اطلاع سرمایه گذاران محترم می رساند، نمادهای معاملاتی قراردادهای اختیار معامله خرید و فروش سهام بانک ملت با سررسیدهای فروردین‌ماه و خردادماه 1404، با توجه به بازگشایی نماد اصلی در بازار نقد (وبملت) با استفاده از مکانیزم حراج آماده انجام معامله می باشند.لازم به ذکر است تعدیلات مربوط به نمادهای اختیار معامله مذکور در اطلاعیه شماره 181/4047614 مورخ 1403/12/07 بورس تهران منتشره در سایت (www.tse.ir) اعلام شده است.قراردادهای اختیار معامله-مدیریت ابزارهای نوین مالی شرکت بورس اوراق بهادار تهران",
+          "title": "بازگشایی نماد معاملاتی اختیارمعاملات خرید و فروش سهام (وبملت)",
+          "sessionTime": "2025-02-25T10:47:07+03:30"
+        },
+        {
+          "isin": "IRO1BMLT0001",
+          "description": "به اطلاع می‌رساند، نماد معاملاتی شرکت بانک ملت (وبملت) با توجه به برگزاری مجمع عمومی فوق‌العاده مبنی‌بر تصویب افزایش سرمایه، بدون محدودیت نوسان قیمت آماده انجام معامله می‌باشد. مدیریت عملیات بازار شرکت بورس اوراق بهادار تهران",
+          "title": "بازگشایی نماد معاملاتی(وبملت)",
+          "sessionTime": "2025-02-25T10:47:00+03:30"
+        },
+        {
+          "isin": "IRO1BMLT0001",
+          "description": "به اطلاع میرساند نماد معاملاتی شرکت بانک ملت (وبملت1) با توجه به افشای اطلاعات با اهمیت گروه ب، متوقف گردید. نماد مذکور حداکثر تا ساعت 10:15 روز معاملاتی جاری با محدودیت دامنه نوسان قیمت بازگشایی خواهد شد. مدیریت عملیات بازار شرکت بورس اوراق بهادار تهران",
+          "title": "توقف نماد (وبملت1) به علت افشای اطلاعات با اهمیت گروه ب",
+          "sessionTime": "2025-02-23T08:00:16+03:30"
+        }
+      ],
+      "disclosures": [
+        {
+          "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+          "disclosureType": "ب",
+          "sessionTime": "2025-02-22T15:41:50+03:30",
+          "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zWnNoyosLfMEcSchtkQJyg%3d%3d&rt=3&let=11&ct=0&ft=-1"
+        },
+        {
+          "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30(اصلاحیه)",
+          "disclosureType": "ب",
+          "sessionTime": "2025-02-11T09:25:43+03:30",
+          "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=rjp6M5YaJ87TBs9Wa7Sxag%3d%3d&rt=3&let=11&ct=0&ft=-1"
+        },
+        {
+          "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی 1403/12/30",
+          "disclosureType": "ب",
+          "sessionTime": "2025-02-11T09:00:41+03:30",
+          "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=s8bfXSlG2EovDym2IE59dw%3d%3d&rt=3&let=11&ct=0&ft=-1"
+        },
+        {
+          "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - صورتهای 6 ماهه 2024 حسابرسی شده فی بانک مالزی- گروه ب) منتهی به سال مالی 1403/12/30",
+          "disclosureType": "ب",
+          "sessionTime": "2024-10-15T09:22:39+03:30",
+          "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=D9hfrqP1PggQQQaQQQ1XQQ0dxePw%3d%3d&rt=3&let=11&ct=0&ft=-1"
+        },
+        {
+          "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - صورتهای مالی6ماهه 2024 بانک ملت ارمنستان حسابرسی ش- گروه ب) منتهی به سال مالی 1403/12/30",
+          "disclosureType": "ب",
+          "sessionTime": "2024-10-15T09:19:33+03:30",
+          "codalUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wyntrj3lptrCTd6XV6iVFw%3d%3d&rt=3&let=11&ct=0&ft=-1"
+        }
+      ],
+      "cashProfits": [
+        {
+          "dateTime": "2019-07-22T15:00:00",
+          "fiscalYear": "2019-03-20T00:00:00",
+          "dividendPercentage": 92.186,
+          "dividendPerShare": 6500,
+          "earningsPerShareAfterTax": 7051
+        },
+        {
+          "dateTime": "2020-07-07T09:00:00",
+          "fiscalYear": "2020-03-19T00:00:00",
+          "dividendPercentage": 87.897,
+          "dividendPerShare": 10000,
+          "earningsPerShareAfterTax": 11377
+        },
+        {
+          "dateTime": "2021-07-11T16:00:00",
+          "fiscalYear": "2021-03-20T00:00:00",
+          "dividendPercentage": 103.566,
+          "dividendPerShare": 14200,
+          "earningsPerShareAfterTax": 13711
+        },
+        {
+          "dateTime": "2022-07-13T10:00:00",
+          "fiscalYear": "2022-03-20T00:00:00",
+          "dividendPercentage": 95.785,
+          "dividendPerShare": 14000,
+          "earningsPerShareAfterTax": 14616
+        },
+        {
+          "dateTime": "2023-07-11T11:00:00",
+          "fiscalYear": "2023-03-20T00:00:00",
+          "dividendPercentage": 100.434,
+          "dividendPerShare": 13200,
+          "earningsPerShareAfterTax": 13143
+        },
+        {
+          "dateTime": "2024-07-06T10:00:00",
+          "fiscalYear": "2024-03-19T00:00:00",
+          "dividendPercentage": 81.523,
+          "dividendPerShare": 20000,
+          "earningsPerShareAfterTax": 24533
+        }
+      ],
+      "capitalChanges": [
+        {
+          "registerDate": "2011-07-07T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 7900000,
+              "percentage": 30.62,
+              "earningTypeCode": "CashIncoming",
+              "earningTypeName": "آورده نقدی و مطالبات"
+            },
+            {
+              "amount": 2100000,
+              "percentage": 8.14,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 38.76,
+          "capitalValue": 10000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197481+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2014-01-28T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 4200000,
+              "percentage": 11.667,
+              "earningTypeCode": "CashIncoming",
+              "earningTypeName": "آورده نقدی و مطالبات"
+            },
+            {
+              "amount": 6000000,
+              "percentage": 16.667,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 28.333,
+          "capitalValue": 10200000,
+          "updateDatetime": "2025-04-22T01:50:17.7197471+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2015-03-11T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 12500000,
+              "percentage": 25,
+              "earningTypeCode": "CashIncoming",
+              "earningTypeName": "آورده نقدی و مطالبات"
+            },
+            {
+              "amount": 1500000,
+              "percentage": 3,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 28,
+          "capitalValue": 14000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197475+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2016-04-23T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 20000000,
+              "percentage": 26.667,
+              "earningTypeCode": "CashIncoming",
+              "earningTypeName": "آورده نقدی و مطالبات"
+            },
+            {
+              "amount": 5000000,
+              "percentage": 6.667,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 33.333,
+          "capitalValue": 25000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197462+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2019-03-03T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 55000000,
+              "percentage": 42.308,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 42.308,
+          "capitalValue": 55000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197466+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2020-04-27T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 79000000,
+              "percentage": 37.799,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 37.799,
+          "capitalValue": 79000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197446+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2021-06-30T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 83553738,
+              "percentage": 28.517,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            },
+            {
+              "amount": 446262,
+              "percentage": 0.152,
+              "earningTypeCode": "Reserves",
+              "earningTypeName": "سود اندوخته"
+            }
+          ],
+          "capitalValuePercentage": 28.669,
+          "capitalValue": 84000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197452+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2022-10-22T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 237000000,
+              "percentage": 44.717,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 44.717,
+          "capitalValue": 237000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197456+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2023-03-16T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 270000000,
+              "percentage": 33.75,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 33.75,
+          "capitalValue": 270000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197421+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2024-03-13T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 280000000,
+              "percentage": 25.926,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 25.926,
+          "capitalValue": 280000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197436+03:30",
+          "url": ""
+        },
+        {
+          "registerDate": "2025-03-10T00:00:00",
+          "earningApprovals": [
+            {
+              "amount": 420000000,
+              "percentage": 28,
+              "earningTypeCode": "RetaindedEarning",
+              "earningTypeName": "سود انباشته"
+            }
+          ],
+          "capitalValuePercentage": 28,
+          "capitalValue": 420000000,
+          "updateDatetime": "2025-04-22T01:50:17.7197441+03:30",
+          "url": ""
+        }
+      ]
+    },
+    "company": {
+      "stockHolders": {
+        "stockHolderChangeList": [
+          {
+            "name": "سازمان توسعه ونوسازي معادن وصنايع معدني ايران",
+            "count": 250646584145,
+            "percent": 0,
+            "changeAmount": 70181043445,
+            "code": "150340918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت توسعه سرمايه رفاه -سهامي خاص -",
+            "count": 157636770049,
+            "percent": 0,
+            "changeAmount": 8000000,
+            "code": "150820918260634",
+            "dateTime": "2025-05-05"
+          },
+          {
+            "name": "موسسه صندوق بازنشستگي  ،وظيفه  ،ازكارافتادگي وپ",
+            "count": 50032768395,
+            "percent": 0,
+            "changeAmount": 14009175127,
+            "code": "151226918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "موسسه صندوق بيمه اجتماعي روستائيان وعشاير",
+            "count": 37964549002,
+            "percent": 0,
+            "changeAmount": 10630073703,
+            "code": "152043918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت سرمايه گذاري صدرتامين -سهامي عام -",
+            "count": 36082118011,
+            "percent": 0,
+            "changeAmount": 10102993026,
+            "code": "151128918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت بهسازان انرژي تدبيرزنگان -سهامي خاص -",
+            "count": 28364902406,
+            "percent": 0,
+            "changeAmount": 7942172660,
+            "code": "151178918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.تهران -سهامي عام --م ك م ف...",
+            "count": 26016900537,
+            "percent": 0,
+            "changeAmount": 7284732138,
+            "code": "152448918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت .س .سهام عدالت .ا.خراسان رضوي -س ع --م ك م...",
+            "count": 25097853226,
+            "percent": 0,
+            "changeAmount": 7027398891,
+            "code": "150231918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.فارس -سهامي عام --م ك م ف ع -",
+            "count": 18912917678,
+            "percent": 0,
+            "changeAmount": 5295616941,
+            "code": "153349918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت سرمايه گذاري .اخوزستان .سهامي عام -م ك م ف...",
+            "count": 18418027517,
+            "percent": 0,
+            "changeAmount": 5157047696,
+            "code": "151833918260634",
+            "dateTime": "2025-03-15"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.اصفهان .سهامي عام -م ك م ف...",
+            "count": 16581682894,
+            "percent": 0,
+            "changeAmount": 4642871202,
+            "code": "153043918260634",
+            "dateTime": "2025-03-15"
+          }
+        ],
+        "stockHolderList": [
+          {
+            "name": "دولت جمهوري اسلامي ايران",
+            "count": 79266126170,
+            "percent": 11.164,
+            "code": "207203463360600"
+          },
+          {
+            "name": "BFMصندوق سرمايه گذاري .ا.بازارگرداني ملت",
+            "count": 70168532666,
+            "percent": 9.882,
+            "code": "210185463360600"
+          },
+          {
+            "name": "PRXسبد-شرك76894--موس33322-",
+            "count": 53292873684,
+            "percent": 7.506,
+            "code": "208286463360600"
+          },
+          {
+            "name": "صندوق سرمايه گذاري واسطه گري مالي يكم",
+            "count": 39659452247,
+            "percent": 5.585,
+            "code": "207146463360600"
+          },
+          {
+            "name": "شركت پتروشيمي فن آوران -سهامي عام -",
+            "count": 31731893981,
+            "percent": 4.469,
+            "code": "209865463360600"
+          },
+          {
+            "name": "شركت گروه مالي صباتامين -سهامي عام -",
+            "count": 17866441029,
+            "percent": 2.516,
+            "code": "208207463360600"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.تهران -سهامي عام --م ك م ف...",
+            "count": 12236515428,
+            "percent": 1.723,
+            "code": "207678463360600"
+          },
+          {
+            "name": "شركت .س .سهام عدالت .ا.خراسان رضوي -س ع --م ك م...",
+            "count": 11804260273,
+            "percent": 1.662,
+            "code": "207634463360600"
+          },
+          {
+            "name": "شركت گروه توسعه مالي مهرآيندگان -سهامي عام -",
+            "count": 10455815352,
+            "percent": 1.472,
+            "code": "207477464360600"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.فارس -سهامي عام --م ك م ف ع -",
+            "count": 8895302762,
+            "percent": 1.252,
+            "code": "208587464360600"
+          },
+          {
+            "name": "شركت سرمايه گذاري .اخوزستان .سهامي عام -م ك م ف...",
+            "count": 8662541333,
+            "percent": 1.22,
+            "code": "209554464360600"
+          },
+          {
+            "name": "شركت شيرين عسل -سهامي خاص -",
+            "count": 8490466983,
+            "percent": 1.195,
+            "code": "209726464360600"
+          },
+          {
+            "name": "شركت سرمايه گذاري .ا.اصفهان .سهامي عام -م ك م ف...",
+            "count": 7798854351,
+            "percent": 1.098,
+            "code": "209941464360600"
+          }
+        ]
+      },
+      "introCompany": {
+        "name": "بانک ملت",
+        "activitySubjectCode": "Bank",
+        "activitySubjectName": "بانک",
+        "companyActivitySubjectDescription": "1-افتتاح و نگهداری حساب سپرده قرض الحسنه جاری، پس انداز و حسابهای سپرده سرمایه گذاری کوتاه مدت و بلند مدت و سایر حسابهای مشابه و صدور انواع کارت/ کارتهای مجاز و صدور انواع گواهی سپرده. 2-اعطای انواع تسهیلات مالی و اعتباری به اشخاص حقیقی و حقوقی در قالب قوانین جاری کشور",
+        "capital": 1210000000,
+        "ceo": "فرشید فرخ نژاد",
+        "address": "",
+        "email": "info@bankmellat.ir",
+        "fiscalYear": "2025-03-20T00:00:00",
+        "industryName": "خدمات مالی"
+      },
+      "boardAuditors": [
+        {
+          "newBoardMemberName": "سيدکاظم چاوشي",
+          "hasDuty": "True",
+          "agentBoardMemberName": "فاقد نماینده",
+          "position": "نایب رئیس هیئت مدیره ",
+          "positionEnum": 1,
+          "degree": "دکترا"
+        },
+        {
+          "newBoardMemberName": "مسعود نصراصفهاني",
+          "hasDuty": "True",
+          "agentBoardMemberName": "فاقد نماینده",
+          "position": "رئیس هیئت مدیره",
+          "positionEnum": 2,
+          "degree": "کارشناسي ارشد"
+        },
+        {
+          "newBoardMemberName": "عباس اشرف نژاد",
+          "hasDuty": "True",
+          "agentBoardMemberName": "فاقد نماینده",
+          "position": "عضو هیئت مدیره ",
+          "positionEnum": 0,
+          "degree": "کارشناسي ارشد"
+        },
+        {
+          "newBoardMemberName": "سيدرضا موسوي",
+          "hasDuty": "True",
+          "agentBoardMemberName": "فاقد نماینده",
+          "position": "عضو هیئت مدیره ",
+          "positionEnum": 0,
+          "degree": "دکترا"
+        }
+      ]
+    },
+    "analysis": [],
+    "news": []
+  }
+}

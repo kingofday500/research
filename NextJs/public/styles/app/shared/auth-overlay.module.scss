@@ -1,0 +1,23 @@
+.wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 7%;
+    gap: 16px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+    background: #FFFFFF4D;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    p {
+        font-size: .875rem;
+        font-weight: 700;
+        line-height: 1.3125rem;
+    }
+}

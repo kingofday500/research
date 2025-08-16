@@ -1,0 +1,1820 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "natoinalCode": "10320624310",
+      "isin": null,
+      "name": "آتیه ملت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005547430",
+      "isin": null,
+      "name": "آرمان آتی کوثر",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005274995",
+      "isin": null,
+      "name": "آرمان آتیه درخشان مس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320900715",
+      "isin": null,
+      "name": "آرمان سپهر آشنا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320506000",
+      "isin": null,
+      "name": "آرمان کارآفرین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003725635",
+      "isin": null,
+      "name": "آسمان آرمانی سهام",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009649560",
+      "isin": null,
+      "name": "آوای فردای زاگرس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009195120",
+      "isin": null,
+      "name": "آوای معیار",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006126974",
+      "isin": null,
+      "name": "آهنگ سهام کیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009488886",
+      "isin": null,
+      "name": "اتحاد آرمان اقتصاد",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009114370",
+      "isin": null,
+      "name": "ارزش آفرین بیدار",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005622525",
+      "isin": null,
+      "name": "ارزش آفرین گلرنگ",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320658317",
+      "isin": null,
+      "name": "ارزش آفرینان دی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320675064",
+      "isin": null,
+      "name": "ارمغان ایرانیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320617848",
+      "isin": null,
+      "name": "ارمغان یکم ملل",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009058927",
+      "isin": null,
+      "name": "اعتبار آفرین ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009062297",
+      "isin": null,
+      "name": "اعتبار سهام ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004756202",
+      "isin": null,
+      "name": "اعتماد آفرین پارسیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009208148",
+      "isin": null,
+      "name": "اعتماد داریک",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006791590",
+      "isin": null,
+      "name": "اعتماد کارگزاری بانک ملی ایران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008962873",
+      "isin": null,
+      "name": "افرا نماد پایدار",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003872154",
+      "isin": null,
+      "name": "افق ملت",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009359342",
+      "isin": null,
+      "name": "الماس کوروش",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320752394",
+      "isin": null,
+      "name": "امین آشنا ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320885802",
+      "isin": null,
+      "name": "امین انصار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004082913",
+      "isin": null,
+      "name": "امین تدبیرگران فردا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320809109",
+      "isin": null,
+      "name": "امین ملت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006221689",
+      "isin": null,
+      "name": "امین یکم فردا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009012883",
+      "isin": null,
+      "name": "اندوخته آمیتیس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320866327",
+      "isin": null,
+      "name": "اندوخته پایدار سپهر",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005496342",
+      "isin": null,
+      "name": "اندوخته توسعه صادرات آرمانی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320732304",
+      "isin": null,
+      "name": "اندوخته ملت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004926180",
+      "isin": null,
+      "name": "اندیشه خبرگان سهام",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320795207",
+      "isin": null,
+      "name": "اوج ملت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006107130",
+      "isin": null,
+      "name": "با در آمد ثابت اعتماد ملل",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004621377",
+      "isin": null,
+      "name": "با در آمد ثابت کاریزما",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005317072",
+      "isin": null,
+      "name": "در اوراق بهادار با درآمد ثابت امید انصار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007429460",
+      "isin": null,
+      "name": "با درآمد ثابت تصمیم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006847020",
+      "isin": null,
+      "name": "با درآمد ثابت کمند",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005281735",
+      "isin": null,
+      "name": "با درآمد ثابت کوثر یکم",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004939403",
+      "isin": null,
+      "name": "گنجینه امید ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010101937",
+      "isin": null,
+      "name": "ثابت مانی",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320903912",
+      "isin": null,
+      "name": "باران کارگزاری بانک کشاورزی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320723505",
+      "isin": null,
+      "name": "بانک ایران زمین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320765499",
+      "isin": null,
+      "name": "توسعه اعتماد رفاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320572390",
+      "isin": null,
+      "name": "بانک دی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320600788",
+      "isin": null,
+      "name": "بانک گردشگری",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005459902",
+      "isin": null,
+      "name": "پاداش سرمایه بهگزین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006356909",
+      "isin": null,
+      "name": "پاداش سرمایه پارس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005133358",
+      "isin": null,
+      "name": "پاداش سهامداری توسعه یکم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005655137",
+      "isin": null,
+      "name": "پارند پایدار سپهر",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007057583",
+      "isin": null,
+      "name": "پشتوانه سکه طلای زرافشان امید ایرانیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006772515",
+      "isin": null,
+      "name": "پشتوانه طلای لوتوس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004692555",
+      "isin": null,
+      "name": "تجارت شاخصی کاردان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320593747",
+      "isin": null,
+      "name": "تجربه ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003767221",
+      "isin": null,
+      "name": "توسعه اطلس مفید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005366129",
+      "isin": null,
+      "name": "توسعه تعاون صبا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005465411",
+      "isin": null,
+      "name": "توسعه سرمایه نیکی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320541820",
+      "isin": null,
+      "name": "توسعه صادرات",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006917587",
+      "isin": null,
+      "name": "پاداش اعتماد تمدن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320753946",
+      "isin": null,
+      "name": "توسعه ممتاز",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010210008",
+      "isin": null,
+      "name": "ثبات ویستا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004845009",
+      "isin": null,
+      "name": "ثروت آفرین پارسیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010223685",
+      "isin": null,
+      "name": "ثروت داریوش",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009441727",
+      "isin": null,
+      "name": "خاتم ایساتیس پویا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008383540",
+      "isin": null,
+      "name": "دارا الگوریتم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010090643",
+      "isin": null,
+      "name": "در اوراق بهادار مبتنی بر گواهی سپرده سکه طلا کهربا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320863149",
+      "isin": null,
+      "name": "ره آورد آباد مسکن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004328258",
+      "isin": null,
+      "name": "زرین پارسیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009628406",
+      "isin": null,
+      "name": "زرین کوروش",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010078924",
+      "isin": null,
+      "name": "زمرد آگاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008471423",
+      "isin": null,
+      "name": "زمرد نو ویرا ذوب آهن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010318964",
+      "isin": null,
+      "name": "زیتون نماد پایا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009176044",
+      "isin": null,
+      "name": "سپر سرمایه بیدار",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003690790",
+      "isin": null,
+      "name": "سپهر اندیشه نوین",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320534132",
+      "isin": null,
+      "name": "سپهر اول بازار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004882549",
+      "isin": null,
+      "name": "سپهر خبرگان نفت",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009992532",
+      "isin": null,
+      "name": "سپهر سودمند سینا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003674888",
+      "isin": null,
+      "name": "سهامی سپند کاریزما",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008307703",
+      "isin": null,
+      "name": "سرو سودمند مدبران",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004669581",
+      "isin": null,
+      "name": "سهام بزرگ کاردان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003802361",
+      "isin": null,
+      "name": "سهم آشنا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009501987",
+      "isin": null,
+      "name": "شاخصی بازار آشنا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009631797",
+      "isin": null,
+      "name": "طلای سرخ نو ویرا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009631803",
+      "isin": null,
+      "name": "فراز داریک",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320515324",
+      "isin": null,
+      "name": "کارگزاری پارسیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009651914",
+      "isin": null,
+      "name": "گروه زعفران سحرخیز",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320665380",
+      "isin": null,
+      "name": "گسترش فردای ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004796156",
+      "isin": null,
+      "name": "گنجینه آینده روشن",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320885080",
+      "isin": null,
+      "name": "گنجینه رفاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320673174",
+      "isin": null,
+      "name": "گنجینه زرین شهر",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006540424",
+      "isin": null,
+      "name": "گنجینه یکم آوید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320823442",
+      "isin": null,
+      "name": "لوتوس پارسیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009982692",
+      "isin": null,
+      "name": "مختلط کاریزما",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009295467",
+      "isin": null,
+      "name": "مدیریت ثروت صندوق بازنشستگی کشوری",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320791830",
+      "isin": null,
+      "name": "مشترک آتیه نوین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008012265",
+      "isin": null,
+      "name": "مشترک آسمان امید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320882092",
+      "isin": null,
+      "name": "مشترک آسمان خاورمیانه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320813657",
+      "isin": null,
+      "name": "مشترک آسمان یکم",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320796951",
+      "isin": null,
+      "name": "مشترک آگاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004107956",
+      "isin": null,
+      "name": "مشترک ارزش کاوان آینده",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003814237",
+      "isin": null,
+      "name": "مشترک افق",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006239452",
+      "isin": null,
+      "name": "مشترک افق روشن کارگزاری بانک خاورمیانه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004975980",
+      "isin": null,
+      "name": "مشترک افق کارگزاری بانک خاورمیانه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320852937",
+      "isin": null,
+      "name": "مشترک امید توسعه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320902696",
+      "isin": null,
+      "name": "مشترک امین آوید",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320896530",
+      "isin": null,
+      "name": "مشترک اندیشه فردا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10840450870",
+      "isin": null,
+      "name": "مشترک ایساتیس پویای یزد",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320884704",
+      "isin": null,
+      "name": "مشترک بانک اقتصاد نوین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320744942",
+      "isin": null,
+      "name": "مشترک بانک مسکن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320872007",
+      "isin": null,
+      "name": "مشترک بورسیران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320745335",
+      "isin": null,
+      "name": "مشترک پارس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320819954",
+      "isin": null,
+      "name": "مشترک پویا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320881604",
+      "isin": null,
+      "name": "مشترک پیروزان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320681523",
+      "isin": null,
+      "name": "مشترک پیشتاز",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320411966",
+      "isin": null,
+      "name": "مشترک تدبیرگران فردا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003680344",
+      "isin": null,
+      "name": "مشترک دماسنج",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004265470",
+      "isin": null,
+      "name": "مشترک ذوب آهن نو ویرا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003894554",
+      "isin": null,
+      "name": "مشترک رشد سامان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320875280",
+      "isin": null,
+      "name": "مشترک سبحان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003926508",
+      "isin": null,
+      "name": "مشترک سپهر آتی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320463980",
+      "isin": null,
+      "name": "مشترک سینا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320497039",
+      "isin": null,
+      "name": "مشترک شاخصی کار آفرین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320810367",
+      "isin": null,
+      "name": "مشترک صبا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005874385",
+      "isin": null,
+      "name": "مشترک صبای هدف",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004175980",
+      "isin": null,
+      "name": "مشترک صنعت و معدن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320485013",
+      "isin": null,
+      "name": "مشترک عقیق",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320759027",
+      "isin": null,
+      "name": "مشترک فراز اندیش نوین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003882051",
+      "isin": null,
+      "name": "مشترک کارگزاری حافظ",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320851649",
+      "isin": null,
+      "name": "مشترک کوثر",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006264700",
+      "isin": null,
+      "name": "مشترک گنجینه ارمغان الماس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003739103",
+      "isin": null,
+      "name": "مشترک گنجینه مهر",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320623737",
+      "isin": null,
+      "name": "مشترک مانا الگوریتم",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005355098",
+      "isin": null,
+      "name": "مشترک مبین سرمایه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008931674",
+      "isin": null,
+      "name": "مشترک مدرسه کسب و کار صوفی رازی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004346333",
+      "isin": null,
+      "name": "مشترک میعاد ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320832729",
+      "isin": null,
+      "name": "مشترک نقش جهان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320759407",
+      "isin": null,
+      "name": "مشترک نو اندیشان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320793550",
+      "isin": null,
+      "name": "مشترک نوین پایدار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005404618",
+      "isin": null,
+      "name": "مشترک نوین نگر آسیا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004751018",
+      "isin": null,
+      "name": "مشترک نیکوکاری ندای امید",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004079516",
+      "isin": null,
+      "name": "مشترک نیکی گستران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004552303",
+      "isin": null,
+      "name": "مشترک یکم آبان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320580015",
+      "isin": null,
+      "name": "مشترک یکم سامان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320816060",
+      "isin": null,
+      "name": "نگین رفاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010227237",
+      "isin": null,
+      "name": "نوع دوم کارا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320674439",
+      "isin": null,
+      "name": "نهال سرمایه ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004565845",
+      "isin": null,
+      "name": "نیکوکاری ایتام برکت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005192791",
+      "isin": null,
+      "name": "نیکوکاری جایزه علمی فناوری پیامبر اعظم ص",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004410987",
+      "isin": null,
+      "name": "نیکوکاری دانشگاه الزهرا",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004069910",
+      "isin": null,
+      "name": "نیکوکاری دانشگاه تهران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005806050",
+      "isin": null,
+      "name": "نیکوکاری فردای روشن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006456525",
+      "isin": null,
+      "name": "نیکوکاری لوتوس رویان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005158292",
+      "isin": null,
+      "name": "نیکوکاری میراث ماندگار پاسارگاد",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004856587",
+      "isin": null,
+      "name": "هستی بخش آگاه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009565707",
+      "isin": null,
+      "name": "همای آگاه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004279139",
+      "isin": null,
+      "name": "همیان سپهر",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320503955",
+      "isin": null,
+      "name": "یکم کارگزاری بانک کشاورزی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320699261",
+      "isin": null,
+      "name": "یکم نیکوکاری آگاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006469030",
+      "isin": null,
+      "name": "آوای سهام کیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320687590",
+      "isin": null,
+      "name": "امین سامان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007605232",
+      "isin": null,
+      "name": "اندیشه ورزان صبا تامین",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010288936",
+      "isin": null,
+      "name": "اوج دماوند",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006847069",
+      "isin": null,
+      "name": "ارمغان فیروزه آسیا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006572983",
+      "isin": null,
+      "name": "با درآمد ثابت نگین سامان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009386500",
+      "isin": null,
+      "name": "پالایشی یکم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008516919",
+      "isin": null,
+      "name": "پیشگامان سرمایه نوآفرین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008624882",
+      "isin": null,
+      "name": "گنجینه داریوش",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004648693",
+      "isin": null,
+      "name": "اعتماد تمدن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004322423",
+      "isin": null,
+      "name": "ثابت حامی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007334008",
+      "isin": null,
+      "name": "ثابت نامی مفید",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320822169",
+      "isin": null,
+      "name": "ثروت آفرین تمدن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007236172",
+      "isin": null,
+      "name": "در اوراق بهادار مبتنی بر سکه طلای کیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007587916",
+      "isin": null,
+      "name": "طلای عیار مفید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006634736",
+      "isin": null,
+      "name": "سرآمد بازار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009880257",
+      "isin": null,
+      "name": "سپید دماوند",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320814789",
+      "isin": null,
+      "name": "فیروزه موفقیت",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320866405",
+      "isin": null,
+      "name": "مشترک البرز",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003902009",
+      "isin": null,
+      "name": "مشترک بانک خاورمیانه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320518842",
+      "isin": null,
+      "name": "مشترک پیشرو",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003674187",
+      "isin": null,
+      "name": "مشترک توسعه ملی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003772673",
+      "isin": null,
+      "name": "مشترک سپهر تدبیرگران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320871935",
+      "isin": null,
+      "name": "مشترک کارگزاری بانک ملی ایران",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320821795",
+      "isin": null,
+      "name": "مشترک کاریزما",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14005638996",
+      "isin": null,
+      "name": "مشترک گنجینه الماس پایدار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320855210",
+      "isin": null,
+      "name": "مشترک نوید انصار",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004329930",
+      "isin": null,
+      "name": "مشترک یکم اکسیر فارابی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320841718",
+      "isin": null,
+      "name": "مشترک یکم ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003738949",
+      "isin": null,
+      "name": "نیکوکاری همیار آشنا ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008995656",
+      "isin": null,
+      "name": "یاقوت آگاه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004684611",
+      "isin": null,
+      "name": "با درآمد ثابت کاردان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14006214672",
+      "isin": null,
+      "name": "با درآمد ثابت کیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003740775",
+      "isin": null,
+      "name": "بذر امید آفرین",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004183170",
+      "isin": null,
+      "name": "حکمت آشنا ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14004588579",
+      "isin": null,
+      "name": "شاخص سی شرکت بزرگ فیروزه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007955517",
+      "isin": null,
+      "name": "گنجینه الماس بیمه دی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003690241",
+      "isin": null,
+      "name": "مختلط گوهر نفیس تمدن",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "10320677144",
+      "isin": null,
+      "name": "مشترک کارگزاری کارآفرین",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009891554",
+      "isin": null,
+      "name": "ثروت هامرز",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010267370",
+      "isin": null,
+      "name": "سهام ویستا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14007243193",
+      "isin": null,
+      "name": "دوم اکسیر فارابی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009963618",
+      "isin": null,
+      "name": "کامیاب آشنا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010353062",
+      "isin": null,
+      "name": "ثروت افزون ثمین",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010475800",
+      "isin": null,
+      "name": "انار نماد ارزش",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010456836",
+      "isin": null,
+      "name": "در اوراق بهادار مبتنی بر طلای زرین آگاه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009804580",
+      "isin": null,
+      "name": "راهبرد ممتاز ابن سینا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008653360",
+      "isin": null,
+      "name": "ثروت ستارگان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010583415",
+      "isin": null,
+      "name": "مشترک آسمان سهند",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009108895",
+      "isin": null,
+      "name": "واسطه گری مالی یکم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010587880",
+      "isin": null,
+      "name": "در اوراق بهادار با درآمد ثابت آریا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010697308",
+      "isin": null,
+      "name": "صندوق در صندوق صنم",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010590305",
+      "isin": null,
+      "name": "نماد آشنا ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010657464",
+      "isin": null,
+      "name": "آوای تاراز زاگرس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010647153",
+      "isin": null,
+      "name": "اعتماد هامرز",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010613268",
+      "isin": null,
+      "name": "تعالی دانش مالی اسلامی",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010765902",
+      "isin": null,
+      "name": "شاخصی آرام مفید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010648986",
+      "isin": null,
+      "name": "صخره سرمایه و دانش",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010502397",
+      "isin": null,
+      "name": "گنبد مینای دماوند",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010680535",
+      "isin": null,
+      "name": "مروارید بها بازار",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010597675",
+      "isin": null,
+      "name": "ندای ثابت کیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010871080",
+      "isin": null,
+      "name": "ارزش پاداش",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010851102",
+      "isin": null,
+      "name": "سلام فارابی",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14008571109",
+      "isin": null,
+      "name": "رشد پایدار آبان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010657255",
+      "isin": null,
+      "name": "قابل معامله شاخصی کیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011127523",
+      "isin": null,
+      "name": "زرفام آشنا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011138552",
+      "isin": null,
+      "name": "مختص اوراق دولتی کاریزما",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011167063",
+      "isin": null,
+      "name": "نوع دوم افق آتی",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011215329",
+      "isin": null,
+      "name": "خزانه داریوش",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14009723450",
+      "isin": null,
+      "name": "ارزش کاوان ایرانیان",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011046787",
+      "isin": null,
+      "name": "قابل معامله سهامی درسا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011317745",
+      "isin": null,
+      "name": "ثابت آوند مفید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011299411",
+      "isin": null,
+      "name": "در اوراق بهادار با درآمد ثابت خلیج فارس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011053983",
+      "isin": null,
+      "name": "مختص اوراق دولتی نشان هامرز",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011136871",
+      "isin": null,
+      "name": "بازده بورس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14010970413",
+      "isin": null,
+      "name": "در سهام برلیان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011349871",
+      "isin": null,
+      "name": "شکوه اوج دماوند",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011299430",
+      "isin": null,
+      "name": "مختص اوراق دولتی خلیج فارس",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011312852",
+      "isin": null,
+      "name": "ترنج سودمند",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011424743",
+      "isin": null,
+      "name": "تضمین اصل سرمایه کاریزما",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011507325",
+      "isin": null,
+      "name": "تضمین اصل سرمایه مفید",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011333337",
+      "isin": null,
+      "name": "شکوه بامداد زاگرس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011393032",
+      "isin": null,
+      "name": "لبخند فارابی",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011454314",
+      "isin": null,
+      "name": "مختص اوراق دولتی ندای ماندگار دماوند",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011350181",
+      "isin": null,
+      "name": "ثروت هیوا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011471359",
+      "isin": null,
+      "name": "سهامی اهرمی مفید",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011456369",
+      "isin": null,
+      "name": "در اوراق بهادار مبتنی بر طلای صبا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011436433",
+      "isin": null,
+      "name": "مروارید آگاه",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011491343",
+      "isin": null,
+      "name": "نوع دوم رایکا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011422036",
+      "isin": null,
+      "name": "نوید دانایان پارس",
+      "isEtf": false,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011588546",
+      "isin": null,
+      "name": "دریای آبی فیروزه",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011463400",
+      "isin": null,
+      "name": "نوع دوم پایدار نو ویرا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011571127",
+      "isin": null,
+      "name": "بازده ثابت",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011451569",
+      "isin": null,
+      "name": "ترمه ایساتیس پویا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14003680306",
+      "isin": null,
+      "name": "کیمیا زرین کاردان",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011635737",
+      "isin": null,
+      "name": "پایا ثروت پویا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011600627",
+      "isin": null,
+      "name": "پرتو پایش پیشرو",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011674622",
+      "isin": null,
+      "name": "تمشک نماد رشد",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011473137",
+      "isin": null,
+      "name": "زرین نهال ثنا",
+      "isEtf": true,
+      "instrumentName": null
+    },
+    {
+      "natoinalCode": "14011561988",
+      "isin": null,
+      "name": "سهامی اکسیژن",
+      "isEtf": true,
+      "instrumentName": null
+    }
+  ]
+}

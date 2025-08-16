@@ -1,0 +1,20 @@
+@use "../shared/variables" as v;
+.virualizedInfinitScrollTable {
+  :global {
+    @import '../../../../node_modules/react-virtualized/styles';
+    .ReactVirtualized__Table__Grid {
+      direction: rtl !important;
+    }
+    .ReactVirtualized__Table__headerRow {
+      background-color: var(--hover);
+      padding-right: 0 !important;
+      padding-left: 17px;
+      border: solid 1px var(--border);
+      border-radius: 6px;
+    }
+    .ReactVirtualized__Table__row {
+      border-bottom: solid 1px var(--border);
+    }
+  }
+  @include v.vScroll(6px);
+}

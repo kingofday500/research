@@ -1,0 +1,123 @@
+@keyframes text-anime {
+  20% {
+    opacity: 0;
+  }
+
+  60% {
+    transform: translateY(-45%);
+  }
+
+  75% {
+    transform: translateY(-52%);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+.animated {
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+}
+
+
+
+@-webkit-keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+}
+
+
+///TODO 
+.animate_fadeInDown {
+  -webkit-animation-name: fadeInDown;
+  animation-name: fadeInDown;
+}
+
+
+.mode-switcher {
+  display: flex;
+  height: 3.125rem;
+  padding: 0.75rem 1rem;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.25rem;
+  flex: 1 0 0;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  max-width: 220px;
+  overflow: hidden;
+  @include boxStyle;
+
+  .text-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1 0 0;
+
+    .text {
+      text-align: right;
+      font-size: 1.125rem;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 1.625rem;
+      transition: all 1.5s;
+      //margin-bottom: 100px;
+
+      &.heatmap-text {
+        background: linear-gradient(90deg, #30cc5a 0.37%, #f63538 99.95%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      &.bubble-text {
+        background: linear-gradient(
+          90deg,
+          #9575cd 0.37%,
+          #26c6da 48.61%,
+          #ff9800 99.95%
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    }
+
+    .icons-wrapper {
+      display: inline-flex;
+      flex-direction: column;
+    }
+  }
+  @media (max-width: variables.$xl) {
+    display: none;
+  }
+}

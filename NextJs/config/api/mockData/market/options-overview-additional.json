@@ -1,0 +1,308 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "tradeCapital": {
+      "buy": [
+        {
+          "optionName": "هساپا411",
+          "pageUrl": "/stock/IRS4SIPA0111",
+          "value": 1200000000
+        },
+        {
+          "optionName": "هفملی503",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "value": 950000000
+        },
+        {
+          "optionName": "هخود405",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "value": 860000000
+        },
+        {
+          "optionName": "هشستا405",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "value": 810000000
+        },
+        {
+          "optionName": "هتجار406",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "value": 750000000
+        }
+      ],
+      "sell": [
+        {
+          "optionName": "هصادر406",
+          "pageUrl": "/stock/IRS4BSDR5911",
+          "value": 880000000
+        },
+        {
+          "optionName": "هذوب405",
+          "pageUrl": "/stock/IRS4ZOBI6511",
+          "value": 870000000
+        },
+        {
+          "optionName": "هکشو407",
+          "pageUrl": "/stock/IRS4PASH0471",
+          "value": 850000000
+        },
+        {
+          "optionName": "هساپا504",
+          "pageUrl": "/stock/IRS4SIPA0211",
+          "value": 800000000
+        },
+        {
+          "optionName": "خساپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "value": 670000000
+        }
+      ],
+      "instrument": [
+        {
+          "symbol": "سایپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "buySum": 1200000000,
+          "sellSum": 800000000
+        },
+        {
+          "symbol": "ملی",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "buySum": 950000000,
+          "sellSum": 870000000
+        },
+        {
+          "symbol": "خودرو",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "buySum": 860000000,
+          "sellSum": 850000000
+        },
+        {
+          "symbol": "شستا",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "buySum": 810000000,
+          "sellSum": 670000000
+        },
+        {
+          "symbol": "تجارت",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "buySum": 750000000,
+          "sellSum": 880000000
+        }
+      ]
+    },
+    "openPosition": {
+      "buy": [
+        {
+          "optionName": "هساپا411",
+          "pageUrl": "/stock/IRS4SIPA0111",
+          "value": 450000,
+          "diffPercentage": 12.5
+        },
+        {
+          "optionName": "هفملی503",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "value": 380000,
+          "diffPercentage": 9.8
+        },
+        {
+          "optionName": "هخود405",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "value": 300000,
+          "diffPercentage": 7.3
+        },
+        {
+          "optionName": "هشستا405",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "value": 250000,
+          "diffPercentage": 5.5
+        },
+        {
+          "optionName": "هتجار406",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "value": 200000,
+          "diffPercentage": 4.1
+        }
+      ],
+      "sell": [
+        {
+          "optionName": "هصادر406",
+          "pageUrl": "/stock/IRS4BSDR5911",
+          "value": -420000,
+          "diffPercentage": -11.2
+        },
+        {
+          "optionName": "هذوب405",
+          "pageUrl": "/stock/IRS4ZOBI6511",
+          "value": -390000,
+          "diffPercentage": -10.4
+        },
+        {
+          "optionName": "هکشو407",
+          "pageUrl": "/stock/IRS4PASH0471",
+          "value": -360000,
+          "diffPercentage": -9.5
+        },
+        {
+          "optionName": "هساپا504",
+          "pageUrl": "/stock/IRS4SIPA0211",
+          "value": -310000,
+          "diffPercentage": -8.1
+        },
+        {
+          "optionName": "خساپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "value": -270000,
+          "diffPercentage": -7.0
+        }
+      ],
+      "instrument": [
+        {
+          "symbol": "سایپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "value": 500000,
+          "diffPercentage": 10.0
+        },
+        {
+          "symbol": "ملی",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "value": 450000,
+          "diffPercentage": 9.2
+        },
+        {
+          "symbol": "خودرو",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "value": 400000,
+          "diffPercentage": 8.0
+        },
+        {
+          "symbol": "شستا",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "value": 300000,
+          "diffPercentage": 6.3
+        },
+        {
+          "symbol": "تجارت",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "value": 200000,
+          "diffPercentage": 4.4
+        }
+      ]
+    },
+    "tradeQuantity": {
+      "buy": [
+        {
+          "optionName": "هساپا411",
+          "pageUrl": "/stock/IRS4SIPA0111",
+          "value": 500000000
+        },
+        {
+          "optionName": "هفملی503",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "value": 420000000
+        },
+        {
+          "optionName": "هخود405",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "value": 400000000
+        },
+        {
+          "optionName": "هشستا405",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "value": 380000000
+        },
+        {
+          "optionName": "هتجار406",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "value": 350000000
+        }
+      ],
+      "sell": [
+        {
+          "optionName": "هصادر406",
+          "pageUrl": "/stock/IRS4BSDR5911",
+          "value": 440000000
+        },
+        {
+          "optionName": "هذوب405",
+          "pageUrl": "/stock/IRS4ZOBI6511",
+          "value": 430000000
+        },
+        {
+          "optionName": "هکشو407",
+          "pageUrl": "/stock/IRS4PASH0471",
+          "value": 410000000
+        },
+        {
+          "optionName": "هساپا504",
+          "pageUrl": "/stock/IRS4SIPA0211",
+          "value": 400000000
+        },
+        {
+          "optionName": "خساپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "value": 390000000
+        }
+      ],
+      "instrument": [
+        {
+          "optionName": "سایپا",
+          "pageUrl": "/stock/IRO1SIPA0001",
+          "value": 1000000000
+        },
+        {
+          "optionName": "ملی",
+          "pageUrl": "/stock/IRS4MSMI9001",
+          "value": 950000000
+        },
+        {
+          "optionName": "خودرو",
+          "pageUrl": "/stock/IRS4IKCO5511",
+          "value": 910000000
+        },
+        {
+          "optionName": "شستا",
+          "pageUrl": "/stock/IRS4TAMN6811",
+          "value": 880000000
+        },
+        {
+          "optionName": "تجارت",
+          "pageUrl": "/stock/IRS4BTEJ5611",
+          "value": 850000000
+        }
+      ]
+    },
+    "suspiciousValue": [
+      {
+        "optionName": "هکالا405",
+        "pageUrl": "/stock/IRS4KALA405",
+        "value": 150000000,
+        "tradeQuantity": 150003000
+      },
+      {
+        "optionName": "هشستا406",
+        "pageUrl": "/stock/IRS4TAMN6812",
+        "value": 130000000,
+        "tradeQuantity": 150000000
+      },
+      {
+        "optionName": "هساپا505",
+        "pageUrl": "/stock/IRS4SIPA0311",
+        "value": 125000000,
+        "tradeQuantity": 150000000
+      },
+      {
+        "optionName": "هصادر407",
+        "pageUrl": "/stock/IRS4BSDR6011",
+        "value": 118000000,
+        "tradeQuantity": 150000000
+      },
+      {
+        "optionName": "هزرین504",
+        "pageUrl": "/stock/IRS4ZRIN0411",
+        "value": 112000000,
+        "tradeQuantity": 150000000
+      }
+    ]
+  }
+}

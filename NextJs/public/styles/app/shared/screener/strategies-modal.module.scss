@@ -1,0 +1,81 @@
+@use '../variables';
+.strategiesModal {
+  .strategyTypes {
+    max-width: 1081px;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.75rem;
+    gap: 40px;
+
+    .strType {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      width: 260.33px;
+      height: 174px;
+
+      figure {
+        margin: 0;
+        padding: 0.5rem;
+        border-radius: 0.75rem;
+        width: 200px;
+        height: 200px;
+        text-align: center;
+
+        figcaption {
+          text-align: center;
+          font-size: 1rem;
+          font-style: normal;
+          font-weight: 700;
+        }
+        &.active {
+          background-color: var(--selected);
+          //color: var(--blue);
+        }
+        &:hover:not(.active) {
+          background-color: var(--hover);
+          color: var(--blue);
+        }
+      }
+    }
+  }
+  @media (max-width: variables.$xl) {
+    .strategyTypes {
+      padding: 0 0 1rem 0;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 1.25rem;
+      .strType {
+        flex: 0.5;
+        min-width: calc((100% - 1.25rem) / 2);
+        height: 145px;
+        figure {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 145px;
+          gap: 0.25rem;
+          padding-top: 0;
+          padding-bottom: 0;
+          figcaption {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+  @media (min-width: variables.$xl) {
+    img {
+      width: 100px;
+      height: 100px;
+    }
+  }
+}

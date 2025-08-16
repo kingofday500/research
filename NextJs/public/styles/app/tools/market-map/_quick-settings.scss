@@ -1,0 +1,60 @@
+@use '../../shared/variables';
+
+.quick-settings {
+  display: flex;
+  height: 3.125rem;
+  padding: 0.75rem;
+  align-items: center;
+  gap: 0.75rem;
+
+  :global(button) {
+    white-space: nowrap;
+  }
+
+  .btn-toggle-filters {
+    padding: 0.25rem;
+
+    &:hover:not(.active) {
+      background-color: var(--hover);
+    }
+
+    &.active {
+      background-color: var(--blue);
+
+      > svg {
+        color: var(--bg);
+      }
+
+      :global(.badge) {
+        border: solid 1px var(--bg);
+      }
+    }
+  }
+
+  .tab-buttons {
+    gap: 0.4rem;
+  }
+
+  @media (min-width: variables.$xl) {
+    @include boxStyle;
+  }
+  @media (max-width: variables.$xl) {
+    flex: 1;
+    overflow: hidden;
+    padding-right: 0;
+    padding-left: 0;
+
+    .tabs-lbl {
+      display: none;
+    }
+
+    .btn-toggle-filters {
+      order: 4;
+    }
+
+    .tab-buttons {
+      display: inline-block;
+      white-space: nowrap;
+    }
+  }
+}

@@ -1,0 +1,390 @@
+@use '../shared/variables';
+
+.marketOverview {
+  position: relative;
+
+  .tooltipWrapper {
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .tooltipWrapperDesktop {
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media (max-width: variables.$xl) {
+      display: none !important;
+    }
+  }
+
+  .titleWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .transactionLoading {
+    height: 252px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapperChartTodayInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .wrapperLoading {
+    height: calc(100vh - 250px);
+  }
+
+  .pageHeader {
+    position: absolute;
+    top: 1.5625rem;
+    right: 3.75rem;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  // .no-image-tag {
+  //   width: 25px;
+  //   height: 25px;
+  // }
+  .tabsWrapper {
+    display: flex;
+    position: sticky;
+    justify-content: center;
+    margin-bottom: 1.875rem;
+    background-color: var(--bg);
+    padding-top: 20px;
+
+    .mainTabs {
+      padding: 0.3125rem;
+      border: solid 0.0625rem var(--border);
+      border-radius: 0.375rem;
+
+      :global {
+        .btn {
+          h1 {
+            font-size: inherit;
+            font-weight: 400;
+          }
+        }
+      }
+
+      @media (max-width: variables.$xl) {
+        padding: 0rem;
+        background-color: var(--bg);
+        border-radius: 6.25rem;
+        justify-content: space-between;
+        width: 100%;
+
+        button {
+          width: 100%;
+          height: 2.5rem;
+          padding: 0.75px 0px 0.75px 0px;
+          border-radius: 6.25rem;
+
+          :hover {
+            background-color: unset;
+          }
+
+          h1 {
+            font-size: 0.875rem;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+  }
+
+  &.bodyScrolled {
+    .tabsWrapper {
+      top: 60px;
+      border-top: 1px solid var(--border);
+      background-color: var(--bg);
+      z-index: 11;
+      box-shadow: 0 0.125rem 0.625rem 0 rgba(0, 0, 0, 0.2);
+      padding: 0.75rem 3.75rem;
+    }
+  }
+
+  .stockTab,
+  .fundsTab,
+  .industryTab,
+  .optionTab {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .optionTab {}
+
+  .industryTab {
+    :global(.industryCashflowSelect) {
+      width: 365px;
+    }
+  }
+
+  .marketEffectIndex {
+    :global {
+      .tab-content {
+        .items {
+          max-height: 252px;
+          overflow: auto;
+        }
+      }
+    }
+  }
+
+  .switchWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 1.25rem;
+
+    @media (max-width: variables.$xl) {
+      .extraButton {
+        margin-inline-start: auto;
+      }
+    }
+  }
+
+  .negativePositiveSymbols {
+    li {
+      text-align: center;
+    }
+
+    .legendsHeader {
+      font-size: 0.75rem;
+      font-weight: 400;
+      width: 420px;
+
+      @media (max-width: variables.$xl) {
+        display: none;
+      }
+    }
+
+    .wrapperChartLegend {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .bars {
+      li {
+        &:first-child {
+          border-radius: 3px 0px 0px 3px;
+        }
+
+        &:last-child {
+          border-radius: 0px 3px 3px 0px;
+        }
+      }
+    }
+
+    [class^='legends_custom-legends'],
+    [class*='legends_custom-legends'] {
+      justify-content: center;
+    }
+
+    @media (max-width: variables.$xl) {
+
+      [class^='legends_custom-legends'],
+      [class*='legends_custom-legends'] {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 2px;
+
+        :global(#legend-items) {
+          flex: 1;
+          white-space: nowrap;
+        }
+
+        button {
+          width: 100%;
+          padding: 0px;
+          color: var(--textBtn);
+          font-size: 0.8125rem;
+        }
+      }
+
+      margin-top: 1.25rem;
+
+      // .btn-legend {
+      //   padding: 5px;
+      // }
+    }
+  }
+
+  :global {
+    .select-control {
+      width: 100%;
+    }
+
+    .btn.active {
+      svg path {
+        stroke: var(--bg);
+      }
+    }
+
+    .tooltip-wrapper {
+      svg {
+        vertical-align: middle;
+      }
+    }
+  }
+
+  @media (max-width: variables.$xl) {
+    :global {
+      h3 {
+        font-size: 1rem;
+        font-weight: 700;
+      }
+
+      .tab-nav-list button {
+        flex: 1;
+        padding: 9px 10px;
+      }
+
+      // .card{
+      //   box-shadow: 0px 4px 15px rgba(0, 0, 0, 0);
+      // }
+    }
+
+    .pageHeader {
+      display: none;
+      position: static;
+      margin: 10px auto;
+    }
+
+    .tabsWrapper {
+      background-color: var(--disabledBg) !important;
+      padding: 1.25rem 0.75rem !important;
+      border: none !important;
+      margin-bottom: 0 !important;
+    }
+
+    &.bodyScrolled {
+      .tabsWrapper {
+        top: 60px;
+        box-shadow: 0 0.125rem 0.625rem 0 rgba(0, 0, 0, 0.2);
+      }
+    }
+
+    .wrapperChart,
+    .wrapperTable {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+
+
+      .wrapperItems {
+
+        tbody {
+          tr:nth-of-type(n + 6) {
+            display: none !important;
+          }
+        }
+      }
+
+
+    }
+
+    .industryTab {
+      .pulseOfMarketWrapperTable {
+        .progressCellWrapper {
+          min-width: 120px;
+        }
+      }
+    }
+
+    .chartTabs {
+      margin-top: 1.5rem;
+      justify-content: center;
+
+      :global(.btn.tab:not(.active)) {
+        background-color: var(--hover);
+      }
+    }
+
+    .indexImpact {
+      margin-top: 1rem;
+
+      .headerWrapper {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+
+    .tabsContainer {
+      .topInfoWrapper {
+        margin-top: 0.625rem;
+      }
+
+      :global {
+        .tab-nav-list {
+          justify-content: space-around;
+        }
+      }
+    }
+
+    .contentContainer {
+      padding-top: 0;
+    }
+
+    .queueTableWrapper {
+
+
+      th,
+      td {
+        display: table-cell;
+      }
+
+      thead {
+        th:nth-of-type(n + 6) {
+          display: none;
+        }
+
+        th {
+
+          &:nth-child(4),
+          th:nth-of-type(n + 5) {
+            display: none;
+          }
+        }
+      }
+
+      tr {
+
+        td:nth-of-type(n + 6) {
+          display: none;
+        }
+
+        td {
+
+          &:nth-child(4),
+          td:nth-of-type(n + 5) {
+            display: none;
+          }
+        }
+      }
+
+    }
+  }
+
+  @media (max-width: 1920px) {
+
+    .stockTab,
+    .fundsTab,
+    .industryTab {
+      gap: 32px;
+    }
+  }
+}

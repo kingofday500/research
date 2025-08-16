@@ -1,0 +1,101 @@
+{
+  "isSuccess": true,
+  "errorMessage": "",
+  "data": {
+    "news": [
+      {
+        "category": "stock",
+        "subCategory": "latest",
+        "title": "تیتر خبر",
+        "image": "/img/newspic.png",
+        "tag": "نام نماد یا صنعت",
+        "date": "2023-01-14T09:00:00.000Z",
+        "source": "بورس نیوز",
+        "briefDescription": "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد."
+      }
+    ],
+    "usefulWebsites": [
+      {
+        "image": "/img/newspic.png",
+        "title": "سایت بانک مرکزی",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "سایت مجلس",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "دنیای اقتصاد",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "بورسان",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "خبر فوری",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "بتا سهم",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "بورس 24",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "دنیای بورس",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      },
+      {
+        "image": "/img/newspic.png",
+        "title": "بورس نیوز",
+        "link": "#",
+        "tag": null,
+        "date": null,
+        "source": null,
+        "description": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+@use '../../shared/variables';
+
+.titleHeader {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+
+  .navigate_screener {
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--blue);
+    text-decoration: unset;
+    padding: 0.375rem 0.625rem;
+    border-radius: 0.375rem;
+
+    &:hover {
+      background-color: var(--hover);
+    }
+  }
+  .title {
+    font-size: 0.875rem;
+    color: var(--blue);
+  }
+}

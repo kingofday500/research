@@ -1,0 +1,92 @@
+{
+  "errorMessage": "",
+  "isSuccess": true,
+  "statusCode": 200,
+  "data": {
+    "items": [
+      {
+        "marketName": "فرابورس",
+        "publisherName": "داروسازی شهید قاضی",
+        "isin": "IRO3GPHP0001",
+        "instrumentName": "دقاضی",
+        "industryName": "بهداشتی",
+        "sectorName": "مواد و محصولات دارویی",
+        "industryId": "Health care",
+        "sectorId": "43",
+        "icon": "",
+        "marketId": 2,
+        "tradeCapital": 1085303750,
+        "marketCapital": 44455000000000,
+        "tradeQuantity": 41293,
+        "closingPriceToday": 26150,
+        "lastPriceChangePercent": 0,
+        "value": 0.000024217179667255952,
+        "value2": 0,
+        "size": 1085303750,
+        "bubbleLegendId": "Health care",
+        "symbol": "دقاضی",
+        "type": "0-1-1",
+        "closingPriceYesterday": 26150,
+        "pageUrl": null
+      }
+    ],
+    "bubbleLegends": [
+      {
+        "key": "industrials",
+        "value": "صنعتی"
+      },
+      {
+        "key": "Materials",
+        "value": "مواد پایه"
+      },
+      {
+        "key": "Consumer Discretionary",
+        "value": "مصرفی دوره ای"
+      },
+      {
+        "key": "financials",
+        "value": "خدمات مالی"
+      },
+      {
+        "key": "Communication Services",
+        "value": "خدمات ارتباطی"
+      },
+      {
+        "key": "Information Technology",
+        "value": "تکنولوژی"
+      },
+      {
+        "key": "Real state",
+        "value": "املاک و مستغلات"
+      },
+      {
+        "key": "ETF",
+        "value": "صندوق های قابل معامله"
+      },
+      {
+        "key": "Consumer Staples",
+        "value": "مصرفی غیردوره ای"
+      },
+      {
+        "key": "Energy",
+        "value": "انرژی"
+      },
+      {
+        "key": "Health care",
+        "value": "بهداشتی"
+      },
+      {
+        "key": "Utilities",
+        "value": "خدمات رفاهی"
+      },
+      {
+        "key": "Bonds",
+        "value": "اوراق بدهی"
+      },
+      {
+        "key": "#####",
+        "value": "نامعلوم"
+      }
+    ]
+  }
+}
